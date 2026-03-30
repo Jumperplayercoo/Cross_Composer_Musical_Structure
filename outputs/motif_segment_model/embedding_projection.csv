@@ -1,0 +1,51 @@
+segment_id,piece_id,period,split,composer_name,canonical_composer,level,family,window_start,window_end,start_seconds,end_seconds,n_windows,pca_x,pca_y
+corpus__monteverdi__madrigal_3_10_mxl::ensemble::000,corpus__monteverdi__madrigal_3_10_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,0,6,0.0,16.0,7,-0.04119726,-0.4421839
+corpus__monteverdi__madrigal_3_10_mxl::ensemble::001,corpus__monteverdi__madrigal_3_10_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,7,18,14.0,40.0,12,-0.56905824,0.11416664
+corpus__monteverdi__madrigal_3_10_mxl::ensemble::002,corpus__monteverdi__madrigal_3_10_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,19,26,38.0,56.0,8,0.22278719,-0.48995686
+corpus__monteverdi__madrigal_3_10_mxl::ensemble::003,corpus__monteverdi__madrigal_3_10_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,27,38,54.0,80.0,12,0.2789793,-0.47361922
+corpus__monteverdi__madrigal_3_10_mxl::ensemble::004,corpus__monteverdi__madrigal_3_10_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,39,50,78.0,104.0,12,-0.14480798,-0.474202
+corpus__monteverdi__madrigal_3_10_mxl::ensemble::005,corpus__monteverdi__madrigal_3_10_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,51,80,102.0,164.0,30,0.008247637,-0.3773003
+corpus__monteverdi__madrigal_3_10_mxl::ensemble::006,corpus__monteverdi__madrigal_3_10_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,81,81,162.0,166.0,1,0.024477338,0.080673404
+corpus__monteverdi__madrigal_3_11_mxl::ensemble::000,corpus__monteverdi__madrigal_3_11_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,0,18,0.0,40.0,19,-0.5183735,-0.20295158
+corpus__monteverdi__madrigal_3_11_mxl::ensemble::001,corpus__monteverdi__madrigal_3_11_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,19,34,38.0,72.0,16,-0.6790203,0.43997666
+corpus__monteverdi__madrigal_3_11_mxl::ensemble::002,corpus__monteverdi__madrigal_3_11_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,35,46,70.0,96.0,12,-0.43138534,0.86366737
+corpus__monteverdi__madrigal_3_11_mxl::ensemble::003,corpus__monteverdi__madrigal_3_11_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,47,58,94.0,120.0,12,0.2729052,0.76083136
+corpus__monteverdi__madrigal_3_11_mxl::ensemble::004,corpus__monteverdi__madrigal_3_11_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,59,82,118.0,168.0,24,-0.26635802,0.41532528
+corpus__monteverdi__madrigal_3_11_mxl::ensemble::005,corpus__monteverdi__madrigal_3_11_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,83,83,166.0,170.0,1,-0.29445443,0.2952786
+corpus__monteverdi__madrigal_3_12_mxl::ensemble::000,corpus__monteverdi__madrigal_3_12_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,0,23,0.0,50.0,24,-0.21162367,-0.087480284
+corpus__monteverdi__madrigal_3_12_mxl::ensemble::001,corpus__monteverdi__madrigal_3_12_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,24,38,48.0,80.0,15,-0.7167766,0.16334528
+corpus__monteverdi__madrigal_3_12_mxl::ensemble::002,corpus__monteverdi__madrigal_3_12_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,39,68,78.0,140.0,30,-0.57909775,0.46301472
+corpus__monteverdi__madrigal_3_12_mxl::ensemble::003,corpus__monteverdi__madrigal_3_12_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,69,103,138.0,210.0,35,0.37928525,0.05741131
+corpus__monteverdi__madrigal_3_12_mxl::ensemble::004,corpus__monteverdi__madrigal_3_12_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,104,116,208.0,236.0,13,-0.70902973,0.31406826
+corpus__monteverdi__madrigal_3_12_mxl::ensemble::005,corpus__monteverdi__madrigal_3_12_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,117,117,234.0,238.0,1,-0.45736352,0.44809228
+corpus__monteverdi__madrigal_3_1_mxl::ensemble::000,corpus__monteverdi__madrigal_3_1_mxl,Baroque,val_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,0,38,0.0,80.0,39,0.07860822,-0.21629167
+corpus__monteverdi__madrigal_3_1_mxl::ensemble::001,corpus__monteverdi__madrigal_3_1_mxl,Baroque,val_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,39,48,78.0,100.0,10,0.10804034,-0.6242128
+corpus__monteverdi__madrigal_3_1_mxl::ensemble::002,corpus__monteverdi__madrigal_3_1_mxl,Baroque,val_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,49,68,98.0,140.0,20,-0.5191357,-0.44164836
+corpus__monteverdi__madrigal_3_1_mxl::ensemble::003,corpus__monteverdi__madrigal_3_1_mxl,Baroque,val_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,69,83,138.0,170.0,15,-0.1594752,-0.6162954
+corpus__monteverdi__madrigal_3_1_mxl::ensemble::004,corpus__monteverdi__madrigal_3_1_mxl,Baroque,val_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,84,99,168.0,202.0,16,0.3754354,-0.2518325
+corpus__monteverdi__madrigal_3_1_mxl::ensemble::005,corpus__monteverdi__madrigal_3_1_mxl,Baroque,val_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,100,100,200.0,204.0,1,-0.080667205,-0.4165464
+corpus__bach__bwv101_7_mxl::ensemble::000,corpus__bach__bwv101_7_mxl,Baroque,val_in_domain,Johann Sebastian Bach,Johann Sebastian Bach,ensemble,,0,9,0.0,22.0,10,0.6166561,-0.11432917
+corpus__bach__bwv101_7_mxl::ensemble::001,corpus__bach__bwv101_7_mxl,Baroque,val_in_domain,Johann Sebastian Bach,Johann Sebastian Bach,ensemble,,10,10,20.0,24.0,1,0.22556178,0.016088814
+corpus__bach__bwv102_7_mxl::ensemble::000,corpus__bach__bwv102_7_mxl,Baroque,train_in_domain,Johann Sebastian Bach,Johann Sebastian Bach,ensemble,,0,9,0.0,22.0,10,0.62261903,0.0042269756
+corpus__bach__bwv102_7_mxl::ensemble::001,corpus__bach__bwv102_7_mxl,Baroque,train_in_domain,Johann Sebastian Bach,Johann Sebastian Bach,ensemble,,10,10,20.0,24.0,1,0.38597897,0.17863366
+corpus__bach__bwv10_7_mxl::ensemble::000,corpus__bach__bwv10_7_mxl,Baroque,train_in_domain,Johann Sebastian Bach,Johann Sebastian Bach,ensemble,,0,19,0.0,42.0,20,-0.28785104,-0.31382844
+corpus__bach__bwv10_7_mxl::ensemble::001,corpus__bach__bwv10_7_mxl,Baroque,train_in_domain,Johann Sebastian Bach,Johann Sebastian Bach,ensemble,,20,20,40.0,44.0,1,-0.4785598,-0.16560993
+corpus__bach__bwv1_6_mxl::ensemble::000,corpus__bach__bwv1_6_mxl,Baroque,train_in_domain,Johann Sebastian Bach,Johann Sebastian Bach,ensemble,,0,15,0.0,34.0,16,0.6702886,0.3077278
+corpus__bach__bwv1_6_mxl::ensemble::001,corpus__bach__bwv1_6_mxl,Baroque,train_in_domain,Johann Sebastian Bach,Johann Sebastian Bach,ensemble,,16,29,32.0,62.0,14,0.58257055,0.4141758
+corpus__bach__bwv1_6_mxl::ensemble::002,corpus__bach__bwv1_6_mxl,Baroque,train_in_domain,Johann Sebastian Bach,Johann Sebastian Bach,ensemble,,30,30,60.0,64.0,1,0.05439737,0.038892813
+haydn__opus1no1__movement1_mxl::ensemble::000,haydn__opus1no1__movement1_mxl,Classical,transfer_Classical,Joseph Haydn,Joseph Haydn,ensemble,,0,44,0.0,92.0,45,0.65354466,0.44619668
+haydn__opus1no1__movement1_mxl::ensemble::001,haydn__opus1no1__movement1_mxl,Classical,transfer_Classical,Joseph Haydn,Joseph Haydn,ensemble,,45,45,90.0,94.0,1,0.5285019,0.4307684
+haydn__opus1no1__movement2_mxl::ensemble::000,haydn__opus1no1__movement2_mxl,Classical,transfer_Classical,Joseph Haydn,Joseph Haydn,ensemble,,0,18,0.0,40.0,19,0.10511628,-0.32591033
+haydn__opus1no1__movement2_mxl::ensemble::001,haydn__opus1no1__movement2_mxl,Classical,transfer_Classical,Joseph Haydn,Joseph Haydn,ensemble,,19,58,38.0,120.0,40,0.13394423,-0.38044092
+haydn__opus1no1__movement2_mxl::ensemble::002,haydn__opus1no1__movement2_mxl,Classical,transfer_Classical,Joseph Haydn,Joseph Haydn,ensemble,,59,109,118.0,222.0,51,-0.2796003,-0.07421727
+haydn__opus1no1__movement2_mxl::ensemble::003,haydn__opus1no1__movement2_mxl,Classical,transfer_Classical,Joseph Haydn,Joseph Haydn,ensemble,,110,110,220.0,224.0,1,-0.2986612,-0.19578093
+haydn__opus1no1__movement3_mxl::ensemble::000,haydn__opus1no1__movement3_mxl,Classical,transfer_Classical,Joseph Haydn,Joseph Haydn,ensemble,,0,6,0.0,16.0,7,-0.039605677,0.36397797
+haydn__opus1no1__movement3_mxl::ensemble::001,haydn__opus1no1__movement3_mxl,Classical,transfer_Classical,Joseph Haydn,Joseph Haydn,ensemble,,7,30,14.0,64.0,24,-0.23112728,0.2867359
+haydn__opus1no1__movement3_mxl::ensemble::002,haydn__opus1no1__movement3_mxl,Classical,transfer_Classical,Joseph Haydn,Joseph Haydn,ensemble,,31,46,62.0,96.0,16,0.48660493,0.45087832
+haydn__opus1no1__movement3_mxl::ensemble::003,haydn__opus1no1__movement3_mxl,Classical,transfer_Classical,Joseph Haydn,Joseph Haydn,ensemble,,47,70,94.0,144.0,24,0.5914188,0.42638192
+haydn__opus1no1__movement3_mxl::ensemble::004,haydn__opus1no1__movement3_mxl,Classical,transfer_Classical,Joseph Haydn,Joseph Haydn,ensemble,,71,82,142.0,168.0,12,0.2824089,0.08232387
+haydn__opus1no1__movement3_mxl::ensemble::005,haydn__opus1no1__movement3_mxl,Classical,transfer_Classical,Joseph Haydn,Joseph Haydn,ensemble,,83,83,166.0,170.0,1,0.10165828,0.12145323
+haydn__opus1no1__movement4_mxl::ensemble::000,haydn__opus1no1__movement4_mxl,Classical,transfer_Classical,Joseph Haydn,Joseph Haydn,ensemble,,0,54,0.0,112.0,55,0.15915613,-0.40421647
+haydn__opus1no1__movement4_mxl::ensemble::001,haydn__opus1no1__movement4_mxl,Classical,transfer_Classical,Joseph Haydn,Joseph Haydn,ensemble,,55,74,110.0,152.0,20,0.13748625,-0.4656476
+haydn__opus1no1__movement4_mxl::ensemble::002,haydn__opus1no1__movement4_mxl,Classical,transfer_Classical,Joseph Haydn,Joseph Haydn,ensemble,,75,93,150.0,190.0,19,0.12104646,-0.47868738
+haydn__opus1no1__movement4_mxl::ensemble::003,haydn__opus1no1__movement4_mxl,Classical,transfer_Classical,Joseph Haydn,Joseph Haydn,ensemble,,94,94,188.0,192.0,1,-0.21449584,0.048875656

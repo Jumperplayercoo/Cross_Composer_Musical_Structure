@@ -1,0 +1,29 @@
+{
+  "train_in_domain": {
+    "model_mse": 0.13621515035629272,
+    "model_mae": 0.2351377308368683,
+    "model_cosine": 0.8513104319572449,
+    "baseline_mse": 0.22825047373771667,
+    "baseline_mae": 0.2682056725025177,
+    "baseline_cosine": 0.7845004796981812,
+    "n_samples": 323.0
+  },
+  "transfer_Classical": {
+    "model_mse": 10.043708801269531,
+    "model_mae": 1.2107808589935303,
+    "model_cosine": 0.6198011636734009,
+    "baseline_mse": 1.0466729402542114,
+    "baseline_mae": 0.38573598861694336,
+    "baseline_cosine": 0.8874618411064148,
+    "n_samples": 320.0
+  },
+  "val_in_domain": {
+    "model_mse": 0.14677372574806213,
+    "model_mae": 0.23224247992038727,
+    "model_cosine": 0.7860125303268433,
+    "baseline_mse": 0.1817655861377716,
+    "baseline_mae": 0.22217248380184174,
+    "baseline_cosine": 0.7534508109092712,
+    "n_samples": 104.0
+  }
+}

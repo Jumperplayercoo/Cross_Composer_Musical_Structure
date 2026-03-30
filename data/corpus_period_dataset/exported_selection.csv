@@ -1,0 +1,14 @@
+piece_id,source_path,source_name,canonical_composer,period,period_role,midi_filename
+corpus__monteverdi__madrigal_3_10_mxl,C:\Users\Benjamin_Z\AppData\Roaming\Python\Python312\site-packages\music21\corpus\monteverdi\madrigal.3.10.mxl,monteverdi,Claudio Monteverdi,Baroque,train,corpus__monteverdi__madrigal_3_10_mxl.mid
+corpus__monteverdi__madrigal_3_11_mxl,C:\Users\Benjamin_Z\AppData\Roaming\Python\Python312\site-packages\music21\corpus\monteverdi\madrigal.3.11.mxl,monteverdi,Claudio Monteverdi,Baroque,train,corpus__monteverdi__madrigal_3_11_mxl.mid
+corpus__monteverdi__madrigal_3_12_mxl,C:\Users\Benjamin_Z\AppData\Roaming\Python\Python312\site-packages\music21\corpus\monteverdi\madrigal.3.12.mxl,monteverdi,Claudio Monteverdi,Baroque,train,corpus__monteverdi__madrigal_3_12_mxl.mid
+corpus__monteverdi__madrigal_3_1_mxl,C:\Users\Benjamin_Z\AppData\Roaming\Python\Python312\site-packages\music21\corpus\monteverdi\madrigal.3.1.mxl,monteverdi,Claudio Monteverdi,Baroque,train,corpus__monteverdi__madrigal_3_1_mxl.mid
+corpus__bach__bwv101_7_mxl,C:\Users\Benjamin_Z\AppData\Roaming\Python\Python312\site-packages\music21\corpus\bach\bwv101.7.mxl,bach,Johann Sebastian Bach,Baroque,train,corpus__bach__bwv101_7_mxl.mid
+corpus__bach__bwv102_7_mxl,C:\Users\Benjamin_Z\AppData\Roaming\Python\Python312\site-packages\music21\corpus\bach\bwv102.7.mxl,bach,Johann Sebastian Bach,Baroque,train,corpus__bach__bwv102_7_mxl.mid
+corpus__bach__bwv10_7_mxl,C:\Users\Benjamin_Z\AppData\Roaming\Python\Python312\site-packages\music21\corpus\bach\bwv10.7.mxl,bach,Johann Sebastian Bach,Baroque,train,corpus__bach__bwv10_7_mxl.mid
+corpus__bach__bwv1_6_mxl,C:\Users\Benjamin_Z\AppData\Roaming\Python\Python312\site-packages\music21\corpus\bach\bwv1.6.mxl,bach,Johann Sebastian Bach,Baroque,train,corpus__bach__bwv1_6_mxl.mid
+haydn__opus1no1__movement1_mxl,C:\Users\Benjamin_Z\AppData\Roaming\Python\Python312\site-packages\music21\corpus\haydn\opus1no1\movement1.mxl,haydn,Joseph Haydn,Classical,transfer_test,haydn__opus1no1__movement1_mxl.mid
+haydn__opus1no1__movement2_mxl,C:\Users\Benjamin_Z\AppData\Roaming\Python\Python312\site-packages\music21\corpus\haydn\opus1no1\movement2.mxl,haydn,Joseph Haydn,Classical,transfer_test,haydn__opus1no1__movement2_mxl.mid
+haydn__opus1no1__movement3_mxl,C:\Users\Benjamin_Z\AppData\Roaming\Python\Python312\site-packages\music21\corpus\haydn\opus1no1\movement3.mxl,haydn,Joseph Haydn,Classical,transfer_test,haydn__opus1no1__movement3_mxl.mid
+haydn__opus1no1__movement4_mxl,C:\Users\Benjamin_Z\AppData\Roaming\Python\Python312\site-packages\music21\corpus\haydn\opus1no1\movement4.mxl,haydn,Joseph Haydn,Classical,transfer_test,haydn__opus1no1__movement4_mxl.mid
+corpus__beethoven__opus133_mxl,C:\Users\Benjamin_Z\AppData\Roaming\Python\Python312\site-packages\music21\corpus\beethoven\opus133.mxl,beethoven,Ludwig van Beethoven,Classical,transfer_test,corpus__beethoven__opus133_mxl.mid

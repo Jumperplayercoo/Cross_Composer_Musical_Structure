@@ -1,0 +1,27 @@
+{
+  "input_midi": "data\\pdmx\\sample_mid\\QmUeCiRT39pBHBovAr7zC9z5URsTE3qZN7tjm9rSMKt8Mt.mid",
+  "n_notes": 2738,
+  "n_nodes": 2738,
+  "n_edges": 15928,
+  "window_count": 35,
+  "overlap_threshold": 0.2,
+  "near_onset_seconds": 0.03,
+  "window_seconds": 4.0,
+  "hop_seconds": 2.0,
+  "segmentation_method": "pelt",
+  "top_orchestration_families": {
+    "Woodwinds": 1349,
+    "Strings": 1089,
+    "Brass": 125,
+    "Percussion": 123,
+    "Keyboard": 52
+  },
+  "artifacts": {
+    "nodes_csv": "outputs\\pdmx_ravel_sample_pelt\\note_nodes.csv",
+    "edges_csv": "outputs\\pdmx_ravel_sample_pelt\\note_edges.csv",
+    "graphml": "outputs\\pdmx_ravel_sample_pelt\\temporal_graph.graphml",
+    "window_features_csv": "outputs\\pdmx_ravel_sample_pelt\\window_features.csv",
+    "segmentation_json": "outputs\\pdmx_ravel_sample_pelt\\segmentation.json",
+    "trend_plot": "outputs\\pdmx_ravel_sample_pelt\\temporal_graph_trends.png"
+  }
+}

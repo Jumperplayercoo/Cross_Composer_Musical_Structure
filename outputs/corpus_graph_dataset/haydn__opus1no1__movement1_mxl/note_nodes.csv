@@ -1,0 +1,1893 @@
+note_id,instrument_index,instrument_name,is_drum,midi_program,gm_family,orchestration_family,pitch,velocity,start,end,duration
+0,0,Violin I,False,48,Ensemble,Voices/Ensemble,58,90,0.0,0.125,0.125
+1,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,0.0,0.125,0.125
+2,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,0.0,0.125,0.125
+3,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,0.0,0.125,0.125
+4,0,Violin I,False,48,Ensemble,Voices/Ensemble,58,90,0.125,0.375,0.25
+5,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,0.125,0.375,0.25
+6,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,0.125,0.375,0.25
+7,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,0.125,0.375,0.25
+8,0,Violin I,False,48,Ensemble,Voices/Ensemble,62,90,0.375,0.5,0.125
+9,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,0.375,0.5,0.125
+10,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,0.375,0.5,0.125
+11,3,Cello,False,48,Ensemble,Voices/Ensemble,50,90,0.375,0.5,0.125
+12,0,Violin I,False,48,Ensemble,Voices/Ensemble,62,90,0.5,0.75,0.25
+13,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,0.5,0.75,0.25
+14,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,0.5,0.75,0.25
+15,3,Cello,False,48,Ensemble,Voices/Ensemble,50,90,0.5,0.75,0.25
+16,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,0.75,0.875,0.125
+17,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,0.75,0.875,0.125
+18,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,0.75,0.875,0.125
+19,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,0.75,0.875,0.125
+20,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,0.875,1.125,0.25
+21,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,0.875,1.125,0.25
+22,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,0.875,1.125,0.25
+23,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,0.875,1.125,0.25
+24,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,1.125,1.25,0.125
+25,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,1.125,1.25,0.125
+26,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,1.125,1.25,0.125
+27,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,1.125,1.25,0.125
+28,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,1.25,1.5,0.25
+29,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,1.25,1.5,0.25
+30,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,1.25,1.5,0.25
+31,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,1.25,1.5,0.25
+32,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,1.5,1.625,0.125
+33,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,1.5,1.625,0.125
+34,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,1.625,1.75,0.125
+35,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,1.625,1.875,0.25
+36,0,Violin I,False,48,Ensemble,Voices/Ensemble,82,90,1.75,1.875,0.125
+37,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,96,1.875,2.0,0.125
+38,1,Violin II,False,48,Ensemble,Voices/Ensemble,75,90,1.875,2.0,0.125
+39,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,2.0,2.25,0.25
+40,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,2.0,2.25,0.25
+41,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,2.25,2.375,0.125
+42,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,2.25,2.375,0.125
+43,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,2.25,2.375,0.125
+44,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,2.375,2.5,0.125
+45,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,2.375,2.5,0.125
+46,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,2.375,2.5,0.125
+47,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,2.5,2.625,0.125
+48,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,2.5,2.625,0.125
+49,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,2.5,2.625,0.125
+50,1,Violin II,False,48,Ensemble,Voices/Ensemble,75,90,2.625,2.75,0.125
+51,2,Viola,False,48,Ensemble,Voices/Ensemble,72,90,2.625,2.75,0.125
+52,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,2.625,2.75,0.125
+53,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,2.75,3.0,0.25
+54,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,2.75,3.0,0.25
+55,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,2.75,3.0,0.25
+56,0,Violin I,False,48,Ensemble,Voices/Ensemble,58,90,3.0,3.125,0.125
+57,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,3.0,3.125,0.125
+58,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,3.0,3.125,0.125
+59,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,3.0,3.125,0.125
+60,0,Violin I,False,48,Ensemble,Voices/Ensemble,58,90,3.125,3.375,0.25
+61,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,3.125,3.375,0.25
+62,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,3.125,3.375,0.25
+63,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,3.125,3.375,0.25
+64,0,Violin I,False,48,Ensemble,Voices/Ensemble,62,90,3.375,3.5,0.125
+65,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,3.375,3.5,0.125
+66,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,3.375,3.5,0.125
+67,3,Cello,False,48,Ensemble,Voices/Ensemble,50,90,3.375,3.5,0.125
+68,0,Violin I,False,48,Ensemble,Voices/Ensemble,62,90,3.5,3.75,0.25
+69,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,3.5,3.75,0.25
+70,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,3.5,3.75,0.25
+71,3,Cello,False,48,Ensemble,Voices/Ensemble,50,90,3.5,3.75,0.25
+72,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,3.75,3.875,0.125
+73,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,3.75,3.875,0.125
+74,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,3.75,3.875,0.125
+75,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,3.75,3.875,0.125
+76,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,3.875,4.125,0.25
+77,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,3.875,4.125,0.25
+78,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,3.875,4.125,0.25
+79,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,3.875,4.125,0.25
+80,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,4.125,4.25,0.125
+81,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,4.125,4.25,0.125
+82,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,4.125,4.25,0.125
+83,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,4.125,4.25,0.125
+84,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,4.25,4.5,0.25
+85,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,4.25,4.5,0.25
+86,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,4.25,4.5,0.25
+87,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,4.25,4.5,0.25
+88,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,90,4.5,4.625,0.125
+89,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,4.5,4.625,0.125
+90,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,4.625,4.75,0.125
+91,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,90,4.625,4.875,0.25
+92,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,4.75,4.875,0.125
+93,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,96,4.875,5.0,0.125
+94,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,4.875,5.0,0.125
+95,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,5.0,5.25,0.25
+96,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,90,5.0,5.25,0.25
+97,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,5.25,5.375,0.125
+98,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,5.25,5.375,0.125
+99,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,5.25,5.375,0.125
+100,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,5.375,5.5,0.125
+101,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,5.375,5.5,0.125
+102,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,5.375,5.5,0.125
+103,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,5.5,5.625,0.125
+104,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,5.5,5.625,0.125
+105,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,5.5,5.625,0.125
+106,1,Violin II,False,48,Ensemble,Voices/Ensemble,75,90,5.625,5.75,0.125
+107,2,Viola,False,48,Ensemble,Voices/Ensemble,72,90,5.625,5.75,0.125
+108,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,5.625,5.75,0.125
+109,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,5.75,6.0,0.25
+110,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,5.75,6.0,0.25
+111,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,5.75,6.0,0.25
+112,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,90,6.0,6.125,0.125
+113,0,Violin I,False,48,Ensemble,Voices/Ensemble,82,90,6.125,6.25,0.125
+114,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,6.125,6.25,0.125
+115,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,6.25,6.375,0.125
+116,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,6.25,6.375,0.125
+117,0,Violin I,False,48,Ensemble,Voices/Ensemble,76,96,6.375,6.5,0.125
+118,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,96,6.375,6.5,0.125
+119,2,Viola,False,48,Ensemble,Voices/Ensemble,70,96,6.375,6.5,0.125
+120,3,Cello,False,48,Ensemble,Voices/Ensemble,60,96,6.375,6.5,0.125
+121,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,6.5,6.625,0.125
+122,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,6.5,6.625,0.125
+123,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,6.5,6.625,0.125
+124,3,Cello,False,48,Ensemble,Voices/Ensemble,57,90,6.5,6.625,0.125
+125,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,6.625,6.75,0.125
+126,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,90,6.625,6.75,0.125
+127,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,6.625,6.75,0.125
+128,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,6.625,6.75,0.125
+129,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,96,6.75,6.875,0.125
+130,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,6.875,7.0,0.125
+131,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,6.875,7.0,0.125
+132,0,Violin I,False,48,Ensemble,Voices/Ensemble,76,90,7.0,7.125,0.125
+133,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,90,7.0,7.125,0.125
+134,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,7.125,7.25,0.125
+135,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,96,7.125,7.25,0.125
+136,2,Viola,False,48,Ensemble,Voices/Ensemble,67,96,7.125,7.25,0.125
+137,3,Cello,False,48,Ensemble,Voices/Ensemble,48,96,7.125,7.25,0.125
+138,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,7.25,7.375,0.125
+139,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,7.25,7.5,0.25
+140,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,7.25,7.375,0.125
+141,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,7.25,7.375,0.125
+142,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,7.375,7.5,0.125
+143,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,7.375,7.5,0.125
+144,3,Cello,False,48,Ensemble,Voices/Ensemble,57,90,7.375,7.5,0.125
+145,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,96,7.5,7.625,0.125
+146,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,90,7.625,7.75,0.125
+147,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,7.625,7.75,0.125
+148,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,7.625,8.0,0.375
+149,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,7.625,8.0,0.375
+150,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,7.75,7.875,0.125
+151,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,90,7.75,7.875,0.125
+152,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,96,7.875,8.0,0.125
+153,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,96,7.875,8.0,0.125
+154,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,8.0,8.125,0.125
+155,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,8.0,8.125,0.125
+156,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,8.0,8.375,0.375
+157,3,Cello,False,48,Ensemble,Voices/Ensemble,57,90,8.0,8.375,0.375
+158,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,8.125,8.25,0.125
+159,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,90,8.125,8.25,0.125
+160,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,96,8.25,8.375,0.125
+161,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,96,8.25,8.375,0.125
+162,0,Violin I,False,48,Ensemble,Voices/Ensemble,64,90,8.375,8.5,0.125
+163,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,8.375,8.625,0.25
+164,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,8.375,8.625,0.25
+165,3,Cello,False,48,Ensemble,Voices/Ensemble,55,90,8.375,8.625,0.25
+166,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,8.5,8.625,0.125
+167,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,8.625,8.75,0.125
+168,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,8.625,8.75,0.125
+169,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,8.625,8.75,0.125
+170,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,8.75,8.875,0.125
+171,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,8.75,9.0,0.25
+172,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,8.75,9.0,0.25
+173,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,8.875,9.0,0.125
+174,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,96,9.0,9.125,0.125
+175,0,Violin I,False,48,Ensemble,Voices/Ensemble,82,90,9.125,9.25,0.125
+176,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,9.125,9.5,0.375
+177,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,9.125,9.25,0.125
+178,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,9.25,9.375,0.125
+179,3,Cello,False,48,Ensemble,Voices/Ensemble,60,90,9.25,9.375,0.125
+180,0,Violin I,False,48,Ensemble,Voices/Ensemble,76,96,9.375,9.5,0.125
+181,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,9.375,9.5,0.125
+182,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,9.5,9.625,0.125
+183,1,Violin II,False,48,Ensemble,Voices/Ensemble,60,90,9.5,9.625,0.125
+184,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,9.5,9.625,0.125
+185,3,Cello,False,48,Ensemble,Voices/Ensemble,57,90,9.5,9.625,0.125
+186,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,9.625,9.75,0.125
+187,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,90,9.625,9.75,0.125
+188,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,9.625,9.75,0.125
+189,3,Cello,False,48,Ensemble,Voices/Ensemble,55,90,9.625,9.75,0.125
+190,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,96,9.75,9.875,0.125
+191,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,96,9.75,9.875,0.125
+192,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,9.75,9.875,0.125
+193,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,9.75,9.875,0.125
+194,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,9.875,10.0,0.125
+195,1,Violin II,False,48,Ensemble,Voices/Ensemble,60,90,9.875,10.0,0.125
+196,2,Viola,False,48,Ensemble,Voices/Ensemble,64,90,9.875,10.0,0.125
+197,3,Cello,False,48,Ensemble,Voices/Ensemble,52,90,9.875,10.0,0.125
+198,0,Violin I,False,48,Ensemble,Voices/Ensemble,76,90,10.0,10.125,0.125
+199,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,90,10.0,10.125,0.125
+200,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,10.0,10.125,0.125
+201,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,10.0,10.125,0.125
+202,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,10.125,10.25,0.125
+203,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,96,10.125,10.25,0.125
+204,2,Viola,False,48,Ensemble,Voices/Ensemble,64,90,10.125,10.25,0.125
+205,3,Cello,False,48,Ensemble,Voices/Ensemble,52,90,10.125,10.25,0.125
+206,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,10.25,10.375,0.125
+207,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,10.25,10.375,0.125
+208,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,10.25,10.5,0.25
+209,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,10.25,10.5,0.25
+210,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,10.375,10.5,0.125
+211,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,90,10.375,10.5,0.125
+212,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,96,10.5,10.625,0.125
+213,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,96,10.5,10.625,0.125
+214,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,96,10.625,10.75,0.125
+215,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,96,10.625,10.75,0.125
+216,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,90,10.75,10.875,0.125
+217,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,10.75,10.875,0.125
+218,0,Violin I,False,48,Ensemble,Voices/Ensemble,76,90,10.875,11.0,0.125
+219,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,10.875,11.0,0.125
+220,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,96,11.0,11.125,0.125
+221,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,96,11.0,11.125,0.125
+222,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,11.125,11.25,0.125
+223,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,11.125,11.25,0.125
+224,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,11.25,11.375,0.125
+225,1,Violin II,False,48,Ensemble,Voices/Ensemble,76,90,11.25,11.375,0.125
+226,0,Violin I,False,48,Ensemble,Voices/Ensemble,81,96,11.375,11.5,0.125
+227,1,Violin II,False,48,Ensemble,Voices/Ensemble,77,96,11.375,11.5,0.125
+228,0,Violin I,False,48,Ensemble,Voices/Ensemble,81,90,11.5,11.625,0.125
+229,1,Violin II,False,48,Ensemble,Voices/Ensemble,77,90,11.5,11.625,0.125
+230,0,Violin I,False,48,Ensemble,Voices/Ensemble,82,90,11.625,11.75,0.125
+231,1,Violin II,False,48,Ensemble,Voices/Ensemble,79,90,11.625,11.75,0.125
+232,0,Violin I,False,48,Ensemble,Voices/Ensemble,84,90,11.75,12.0,0.25
+233,1,Violin II,False,48,Ensemble,Voices/Ensemble,81,90,11.75,12.0,0.25
+234,0,Violin I,False,48,Ensemble,Voices/Ensemble,82,90,12.125,12.1875,0.0625
+235,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,96,12.125,12.25,0.125
+236,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,12.125,12.25,0.125
+237,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,12.125,12.25,0.125
+238,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,12.1875,12.25,0.0625
+239,0,Violin I,False,48,Ensemble,Voices/Ensemble,76,90,12.25,12.3125,0.0625
+240,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,96,12.25,12.375,0.125
+241,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,12.25,12.375,0.125
+242,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,12.25,12.375,0.125
+243,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,96,12.3125,12.375,0.0625
+244,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,12.375,12.4375,0.0625
+245,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,96,12.375,12.5,0.125
+246,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,12.375,12.5,0.125
+247,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,12.375,12.5,0.125
+248,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,96,12.4375,12.5,0.0625
+249,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,12.5,12.75,0.25
+250,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,96,12.5,12.625,0.125
+251,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,12.5,12.625,0.125
+252,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,12.5,12.875,0.375
+253,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,12.625,12.6875,0.0625
+254,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,12.625,12.75,0.125
+255,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,90,12.6875,12.75,0.0625
+256,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,90,12.75,12.8125,0.0625
+257,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,12.8125,12.875,0.0625
+258,0,Violin I,False,48,Ensemble,Voices/Ensemble,82,90,12.875,12.9375,0.0625
+259,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,96,12.875,13.0,0.125
+260,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,12.875,13.0,0.125
+261,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,12.875,13.25,0.375
+262,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,12.9375,13.0,0.0625
+263,0,Violin I,False,48,Ensemble,Voices/Ensemble,76,90,13.0,13.0625,0.0625
+264,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,96,13.0,13.125,0.125
+265,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,13.0,13.125,0.125
+266,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,96,13.0625,13.125,0.0625
+267,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,13.125,13.1875,0.0625
+268,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,96,13.125,13.25,0.125
+269,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,13.125,13.25,0.125
+270,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,96,13.1875,13.25,0.0625
+271,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,13.25,13.5,0.25
+272,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,96,13.25,13.375,0.125
+273,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,13.25,13.375,0.125
+274,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,13.25,13.625,0.375
+275,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,13.375,13.4375,0.0625
+276,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,13.375,13.5,0.125
+277,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,90,13.4375,13.5,0.0625
+278,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,90,13.5,13.5625,0.0625
+279,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,13.5,13.625,0.125
+280,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,13.5625,13.625,0.0625
+281,0,Violin I,False,48,Ensemble,Voices/Ensemble,82,90,13.625,13.6875,0.0625
+282,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,90,13.625,13.75,0.125
+283,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,13.625,13.75,0.125
+284,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,13.625,14.0,0.375
+285,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,13.6875,13.75,0.0625
+286,0,Violin I,False,48,Ensemble,Voices/Ensemble,76,90,13.75,13.8125,0.0625
+287,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,90,13.75,13.875,0.125
+288,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,13.75,13.875,0.125
+289,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,96,13.8125,13.875,0.0625
+290,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,13.875,13.9375,0.0625
+291,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,90,13.875,14.0,0.125
+292,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,13.875,14.0,0.125
+293,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,96,13.9375,14.0,0.0625
+294,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,14.0,14.0625,0.0625
+295,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,14.0,14.125,0.125
+296,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,14.0,14.125,0.125
+297,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,14.0,14.375,0.375
+298,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,14.0625,14.125,0.0625
+299,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,14.125,14.1875,0.0625
+300,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,14.125,14.25,0.125
+301,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,14.125,14.25,0.125
+302,0,Violin I,False,48,Ensemble,Voices/Ensemble,75,90,14.1875,14.25,0.0625
+303,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,14.25,14.3125,0.0625
+304,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,14.25,14.375,0.125
+305,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,14.25,14.375,0.125
+306,0,Violin I,False,48,Ensemble,Voices/Ensemble,81,90,14.3125,14.375,0.0625
+307,0,Violin I,False,48,Ensemble,Voices/Ensemble,82,90,14.375,14.4375,0.0625
+308,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,90,14.375,14.5,0.125
+309,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,14.375,14.5,0.125
+310,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,14.375,14.5,0.125
+311,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,14.4375,14.5,0.0625
+312,0,Violin I,False,48,Ensemble,Voices/Ensemble,76,90,14.5,14.5625,0.0625
+313,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,90,14.5,14.625,0.125
+314,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,14.5,14.625,0.125
+315,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,14.5,14.625,0.125
+316,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,96,14.5625,14.625,0.0625
+317,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,14.625,14.6875,0.0625
+318,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,90,14.625,14.75,0.125
+319,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,14.625,14.75,0.125
+320,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,14.625,14.75,0.125
+321,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,96,14.6875,14.75,0.0625
+322,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,14.75,15.0,0.25
+323,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,14.75,15.0,0.25
+324,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,14.75,14.875,0.125
+325,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,14.75,15.0,0.25
+326,0,Violin I,False,48,Ensemble,Voices/Ensemble,57,90,15.0,15.125,0.125
+327,1,Violin II,False,48,Ensemble,Voices/Ensemble,57,90,15.0,15.125,0.125
+328,2,Viola,False,48,Ensemble,Voices/Ensemble,57,90,15.0,15.125,0.125
+329,3,Cello,False,48,Ensemble,Voices/Ensemble,45,90,15.0,15.125,0.125
+330,0,Violin I,False,48,Ensemble,Voices/Ensemble,58,96,15.125,15.25,0.125
+331,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,96,15.125,15.25,0.125
+332,2,Viola,False,48,Ensemble,Voices/Ensemble,58,96,15.125,15.25,0.125
+333,3,Cello,False,48,Ensemble,Voices/Ensemble,46,96,15.125,15.25,0.125
+334,0,Violin I,False,48,Ensemble,Voices/Ensemble,58,90,15.25,15.375,0.125
+335,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,15.25,15.375,0.125
+336,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,15.25,15.375,0.125
+337,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,15.25,15.375,0.125
+338,0,Violin I,False,48,Ensemble,Voices/Ensemble,60,90,15.375,15.5,0.125
+339,1,Violin II,False,48,Ensemble,Voices/Ensemble,60,90,15.375,15.5,0.125
+340,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,15.375,15.5,0.125
+341,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,15.375,15.5,0.125
+342,0,Violin I,False,48,Ensemble,Voices/Ensemble,62,90,15.5,15.625,0.125
+343,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,15.5,15.625,0.125
+344,3,Cello,False,48,Ensemble,Voices/Ensemble,50,90,15.5,15.625,0.125
+345,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,15.625,15.75,0.125
+346,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,15.625,15.75,0.125
+347,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,15.625,15.75,0.125
+348,0,Violin I,False,48,Ensemble,Voices/Ensemble,57,96,15.75,15.875,0.125
+349,1,Violin II,False,48,Ensemble,Voices/Ensemble,57,96,15.75,15.875,0.125
+350,3,Cello,False,48,Ensemble,Voices/Ensemble,45,96,15.75,15.875,0.125
+351,0,Violin I,False,48,Ensemble,Voices/Ensemble,58,90,15.875,16.0,0.125
+352,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,15.875,16.0,0.125
+353,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,15.875,16.125,0.25
+354,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,15.875,16.125,0.25
+355,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,90,16.0,16.125,0.125
+356,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,90,16.0,16.125,0.125
+357,0,Violin I,False,48,Ensemble,Voices/Ensemble,64,96,16.125,16.25,0.125
+358,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,96,16.125,16.25,0.125
+359,2,Viola,False,48,Ensemble,Voices/Ensemble,55,90,16.125,16.25,0.125
+360,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,16.125,16.25,0.125
+361,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,16.25,16.375,0.125
+362,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,16.25,16.375,0.125
+363,2,Viola,False,48,Ensemble,Voices/Ensemble,57,90,16.25,16.375,0.125
+364,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,16.25,16.375,0.125
+365,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,90,16.5,16.625,0.125
+366,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,90,16.5,16.625,0.125
+367,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,16.5,16.625,0.125
+368,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,16.5,16.625,0.125
+369,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,16.625,16.75,0.125
+370,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,16.625,16.75,0.125
+371,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,16.625,16.75,0.125
+372,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,16.625,16.75,0.125
+373,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,90,16.875,17.0,0.125
+374,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,90,16.875,17.0,0.125
+375,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,16.875,17.0,0.125
+376,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,16.875,17.0,0.125
+377,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,96,17.0,17.125,0.125
+378,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,96,17.0,17.125,0.125
+379,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,17.0,17.25,0.25
+380,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,17.0,17.25,0.25
+381,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,96,17.125,17.25,0.125
+382,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,96,17.125,17.25,0.125
+383,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,90,17.25,17.375,0.125
+384,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,90,17.25,17.375,0.125
+385,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,17.25,17.375,0.125
+386,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,17.25,17.375,0.125
+387,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,17.375,17.625,0.25
+388,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,17.375,17.625,0.25
+389,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,17.375,17.625,0.25
+390,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,17.375,17.625,0.25
+391,0,Violin I,False,48,Ensemble,Voices/Ensemble,58,90,18.0,18.125,0.125
+392,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,18.0,18.125,0.125
+393,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,18.0,18.125,0.125
+394,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,18.0,18.125,0.125
+395,0,Violin I,False,48,Ensemble,Voices/Ensemble,58,90,18.125,18.375,0.25
+396,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,18.125,18.375,0.25
+397,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,18.125,18.375,0.25
+398,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,18.125,18.375,0.25
+399,0,Violin I,False,48,Ensemble,Voices/Ensemble,62,90,18.375,18.5,0.125
+400,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,18.375,18.5,0.125
+401,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,18.375,18.5,0.125
+402,3,Cello,False,48,Ensemble,Voices/Ensemble,50,90,18.375,18.5,0.125
+403,0,Violin I,False,48,Ensemble,Voices/Ensemble,62,90,18.5,18.75,0.25
+404,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,18.5,18.75,0.25
+405,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,18.5,18.75,0.25
+406,3,Cello,False,48,Ensemble,Voices/Ensemble,50,90,18.5,18.75,0.25
+407,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,18.75,18.875,0.125
+408,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,18.75,18.875,0.125
+409,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,18.75,18.875,0.125
+410,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,18.75,18.875,0.125
+411,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,18.875,19.125,0.25
+412,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,18.875,19.125,0.25
+413,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,18.875,19.125,0.25
+414,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,18.875,19.125,0.25
+415,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,19.125,19.25,0.125
+416,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,19.125,19.25,0.125
+417,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,19.125,19.25,0.125
+418,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,19.125,19.25,0.125
+419,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,19.25,19.5,0.25
+420,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,19.25,19.5,0.25
+421,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,19.25,19.5,0.25
+422,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,19.25,19.5,0.25
+423,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,19.5,19.625,0.125
+424,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,19.5,19.625,0.125
+425,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,19.625,19.75,0.125
+426,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,19.625,19.875,0.25
+427,0,Violin I,False,48,Ensemble,Voices/Ensemble,82,90,19.75,19.875,0.125
+428,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,96,19.875,20.0,0.125
+429,1,Violin II,False,48,Ensemble,Voices/Ensemble,75,90,19.875,20.0,0.125
+430,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,20.0,20.25,0.25
+431,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,20.0,20.25,0.25
+432,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,20.25,20.375,0.125
+433,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,20.25,20.375,0.125
+434,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,20.25,20.375,0.125
+435,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,20.375,20.5,0.125
+436,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,20.375,20.5,0.125
+437,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,20.375,20.5,0.125
+438,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,20.5,20.625,0.125
+439,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,20.5,20.625,0.125
+440,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,20.5,20.625,0.125
+441,1,Violin II,False,48,Ensemble,Voices/Ensemble,75,90,20.625,20.75,0.125
+442,2,Viola,False,48,Ensemble,Voices/Ensemble,72,90,20.625,20.75,0.125
+443,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,20.625,20.75,0.125
+444,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,20.75,21.0,0.25
+445,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,20.75,21.0,0.25
+446,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,20.75,21.0,0.25
+447,0,Violin I,False,48,Ensemble,Voices/Ensemble,58,90,21.0,21.125,0.125
+448,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,21.0,21.125,0.125
+449,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,21.0,21.125,0.125
+450,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,21.0,21.125,0.125
+451,0,Violin I,False,48,Ensemble,Voices/Ensemble,58,90,21.125,21.375,0.25
+452,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,21.125,21.375,0.25
+453,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,21.125,21.375,0.25
+454,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,21.125,21.375,0.25
+455,0,Violin I,False,48,Ensemble,Voices/Ensemble,62,90,21.375,21.5,0.125
+456,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,21.375,21.5,0.125
+457,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,21.375,21.5,0.125
+458,3,Cello,False,48,Ensemble,Voices/Ensemble,50,90,21.375,21.5,0.125
+459,0,Violin I,False,48,Ensemble,Voices/Ensemble,62,90,21.5,21.75,0.25
+460,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,21.5,21.75,0.25
+461,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,21.5,21.75,0.25
+462,3,Cello,False,48,Ensemble,Voices/Ensemble,50,90,21.5,21.75,0.25
+463,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,21.75,21.875,0.125
+464,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,21.75,21.875,0.125
+465,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,21.75,21.875,0.125
+466,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,21.75,21.875,0.125
+467,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,21.875,22.125,0.25
+468,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,21.875,22.125,0.25
+469,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,21.875,22.125,0.25
+470,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,21.875,22.125,0.25
+471,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,22.125,22.25,0.125
+472,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,22.125,22.25,0.125
+473,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,22.125,22.25,0.125
+474,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,22.125,22.25,0.125
+475,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,22.25,22.5,0.25
+476,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,22.25,22.5,0.25
+477,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,22.25,22.5,0.25
+478,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,22.25,22.5,0.25
+479,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,90,22.5,22.625,0.125
+480,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,22.5,22.625,0.125
+481,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,22.625,22.75,0.125
+482,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,90,22.625,22.875,0.25
+483,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,22.75,22.875,0.125
+484,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,96,22.875,23.0,0.125
+485,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,22.875,23.0,0.125
+486,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,23.0,23.25,0.25
+487,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,90,23.0,23.25,0.25
+488,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,23.25,23.375,0.125
+489,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,23.25,23.375,0.125
+490,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,23.25,23.375,0.125
+491,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,23.375,23.5,0.125
+492,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,23.375,23.5,0.125
+493,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,23.375,23.5,0.125
+494,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,23.5,23.625,0.125
+495,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,23.5,23.625,0.125
+496,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,23.5,23.625,0.125
+497,1,Violin II,False,48,Ensemble,Voices/Ensemble,75,90,23.625,23.75,0.125
+498,2,Viola,False,48,Ensemble,Voices/Ensemble,72,90,23.625,23.75,0.125
+499,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,23.625,23.75,0.125
+500,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,23.75,24.0,0.25
+501,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,23.75,24.0,0.25
+502,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,23.75,24.0,0.25
+503,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,90,24.0,24.125,0.125
+504,0,Violin I,False,48,Ensemble,Voices/Ensemble,82,90,24.125,24.25,0.125
+505,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,24.125,24.25,0.125
+506,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,24.25,24.375,0.125
+507,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,24.25,24.375,0.125
+508,0,Violin I,False,48,Ensemble,Voices/Ensemble,76,96,24.375,24.5,0.125
+509,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,96,24.375,24.5,0.125
+510,2,Viola,False,48,Ensemble,Voices/Ensemble,70,96,24.375,24.5,0.125
+511,3,Cello,False,48,Ensemble,Voices/Ensemble,60,96,24.375,24.5,0.125
+512,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,24.5,24.625,0.125
+513,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,24.5,24.625,0.125
+514,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,24.5,24.625,0.125
+515,3,Cello,False,48,Ensemble,Voices/Ensemble,57,90,24.5,24.625,0.125
+516,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,24.625,24.75,0.125
+517,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,90,24.625,24.75,0.125
+518,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,24.625,24.75,0.125
+519,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,24.625,24.75,0.125
+520,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,96,24.75,24.875,0.125
+521,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,24.875,25.0,0.125
+522,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,24.875,25.0,0.125
+523,0,Violin I,False,48,Ensemble,Voices/Ensemble,76,90,25.0,25.125,0.125
+524,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,90,25.0,25.125,0.125
+525,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,25.125,25.25,0.125
+526,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,96,25.125,25.25,0.125
+527,2,Viola,False,48,Ensemble,Voices/Ensemble,67,96,25.125,25.25,0.125
+528,3,Cello,False,48,Ensemble,Voices/Ensemble,48,96,25.125,25.25,0.125
+529,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,25.25,25.375,0.125
+530,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,25.25,25.5,0.25
+531,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,25.25,25.375,0.125
+532,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,25.25,25.375,0.125
+533,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,25.375,25.5,0.125
+534,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,25.375,25.5,0.125
+535,3,Cello,False,48,Ensemble,Voices/Ensemble,57,90,25.375,25.5,0.125
+536,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,96,25.5,25.625,0.125
+537,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,90,25.625,25.75,0.125
+538,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,25.625,25.75,0.125
+539,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,25.625,26.0,0.375
+540,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,25.625,26.0,0.375
+541,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,25.75,25.875,0.125
+542,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,90,25.75,25.875,0.125
+543,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,96,25.875,26.0,0.125
+544,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,96,25.875,26.0,0.125
+545,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,26.0,26.125,0.125
+546,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,26.0,26.125,0.125
+547,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,26.0,26.375,0.375
+548,3,Cello,False,48,Ensemble,Voices/Ensemble,57,90,26.0,26.375,0.375
+549,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,26.125,26.25,0.125
+550,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,90,26.125,26.25,0.125
+551,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,96,26.25,26.375,0.125
+552,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,96,26.25,26.375,0.125
+553,0,Violin I,False,48,Ensemble,Voices/Ensemble,64,90,26.375,26.5,0.125
+554,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,26.375,26.625,0.25
+555,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,26.375,26.625,0.25
+556,3,Cello,False,48,Ensemble,Voices/Ensemble,55,90,26.375,26.625,0.25
+557,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,26.5,26.625,0.125
+558,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,26.625,26.75,0.125
+559,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,26.625,26.75,0.125
+560,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,26.625,26.75,0.125
+561,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,26.75,26.875,0.125
+562,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,26.75,27.0,0.25
+563,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,26.75,27.0,0.25
+564,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,26.875,27.0,0.125
+565,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,96,27.0,27.125,0.125
+566,0,Violin I,False,48,Ensemble,Voices/Ensemble,82,90,27.125,27.25,0.125
+567,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,27.125,27.5,0.375
+568,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,27.125,27.25,0.125
+569,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,27.25,27.375,0.125
+570,3,Cello,False,48,Ensemble,Voices/Ensemble,60,90,27.25,27.375,0.125
+571,0,Violin I,False,48,Ensemble,Voices/Ensemble,76,96,27.375,27.5,0.125
+572,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,27.375,27.5,0.125
+573,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,27.5,27.625,0.125
+574,1,Violin II,False,48,Ensemble,Voices/Ensemble,60,90,27.5,27.625,0.125
+575,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,27.5,27.625,0.125
+576,3,Cello,False,48,Ensemble,Voices/Ensemble,57,90,27.5,27.625,0.125
+577,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,27.625,27.75,0.125
+578,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,90,27.625,27.75,0.125
+579,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,27.625,27.75,0.125
+580,3,Cello,False,48,Ensemble,Voices/Ensemble,55,90,27.625,27.75,0.125
+581,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,96,27.75,27.875,0.125
+582,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,96,27.75,27.875,0.125
+583,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,27.75,27.875,0.125
+584,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,27.75,27.875,0.125
+585,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,27.875,28.0,0.125
+586,1,Violin II,False,48,Ensemble,Voices/Ensemble,60,90,27.875,28.0,0.125
+587,2,Viola,False,48,Ensemble,Voices/Ensemble,64,90,27.875,28.0,0.125
+588,3,Cello,False,48,Ensemble,Voices/Ensemble,52,90,27.875,28.0,0.125
+589,0,Violin I,False,48,Ensemble,Voices/Ensemble,76,90,28.0,28.125,0.125
+590,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,90,28.0,28.125,0.125
+591,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,28.0,28.125,0.125
+592,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,28.0,28.125,0.125
+593,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,28.125,28.25,0.125
+594,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,96,28.125,28.25,0.125
+595,2,Viola,False,48,Ensemble,Voices/Ensemble,64,90,28.125,28.25,0.125
+596,3,Cello,False,48,Ensemble,Voices/Ensemble,52,90,28.125,28.25,0.125
+597,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,28.25,28.375,0.125
+598,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,28.25,28.375,0.125
+599,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,28.25,28.5,0.25
+600,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,28.25,28.5,0.25
+601,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,28.375,28.5,0.125
+602,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,90,28.375,28.5,0.125
+603,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,96,28.5,28.625,0.125
+604,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,96,28.5,28.625,0.125
+605,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,96,28.625,28.75,0.125
+606,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,96,28.625,28.75,0.125
+607,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,90,28.75,28.875,0.125
+608,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,28.75,28.875,0.125
+609,0,Violin I,False,48,Ensemble,Voices/Ensemble,76,90,28.875,29.0,0.125
+610,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,28.875,29.0,0.125
+611,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,96,29.0,29.125,0.125
+612,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,96,29.0,29.125,0.125
+613,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,29.125,29.25,0.125
+614,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,29.125,29.25,0.125
+615,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,29.25,29.375,0.125
+616,1,Violin II,False,48,Ensemble,Voices/Ensemble,76,90,29.25,29.375,0.125
+617,0,Violin I,False,48,Ensemble,Voices/Ensemble,81,96,29.375,29.5,0.125
+618,1,Violin II,False,48,Ensemble,Voices/Ensemble,77,96,29.375,29.5,0.125
+619,0,Violin I,False,48,Ensemble,Voices/Ensemble,81,90,29.5,29.625,0.125
+620,1,Violin II,False,48,Ensemble,Voices/Ensemble,77,90,29.5,29.625,0.125
+621,0,Violin I,False,48,Ensemble,Voices/Ensemble,82,90,29.625,29.75,0.125
+622,1,Violin II,False,48,Ensemble,Voices/Ensemble,79,90,29.625,29.75,0.125
+623,0,Violin I,False,48,Ensemble,Voices/Ensemble,84,90,29.75,30.0,0.25
+624,1,Violin II,False,48,Ensemble,Voices/Ensemble,81,90,29.75,30.0,0.25
+625,0,Violin I,False,48,Ensemble,Voices/Ensemble,82,90,30.125,30.1875,0.0625
+626,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,96,30.125,30.25,0.125
+627,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,30.125,30.25,0.125
+628,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,30.125,30.25,0.125
+629,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,30.1875,30.25,0.0625
+630,0,Violin I,False,48,Ensemble,Voices/Ensemble,76,90,30.25,30.3125,0.0625
+631,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,96,30.25,30.375,0.125
+632,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,30.25,30.375,0.125
+633,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,30.25,30.375,0.125
+634,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,96,30.3125,30.375,0.0625
+635,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,30.375,30.4375,0.0625
+636,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,96,30.375,30.5,0.125
+637,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,30.375,30.5,0.125
+638,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,30.375,30.5,0.125
+639,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,96,30.4375,30.5,0.0625
+640,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,30.5,30.75,0.25
+641,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,96,30.5,30.625,0.125
+642,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,30.5,30.625,0.125
+643,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,30.5,30.875,0.375
+644,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,30.625,30.6875,0.0625
+645,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,30.625,30.75,0.125
+646,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,90,30.6875,30.75,0.0625
+647,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,90,30.75,30.8125,0.0625
+648,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,30.8125,30.875,0.0625
+649,0,Violin I,False,48,Ensemble,Voices/Ensemble,82,90,30.875,30.9375,0.0625
+650,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,96,30.875,31.0,0.125
+651,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,30.875,31.0,0.125
+652,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,30.875,31.25,0.375
+653,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,30.9375,31.0,0.0625
+654,0,Violin I,False,48,Ensemble,Voices/Ensemble,76,90,31.0,31.0625,0.0625
+655,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,96,31.0,31.125,0.125
+656,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,31.0,31.125,0.125
+657,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,96,31.0625,31.125,0.0625
+658,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,31.125,31.1875,0.0625
+659,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,96,31.125,31.25,0.125
+660,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,31.125,31.25,0.125
+661,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,96,31.1875,31.25,0.0625
+662,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,31.25,31.5,0.25
+663,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,96,31.25,31.375,0.125
+664,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,31.25,31.375,0.125
+665,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,31.25,31.625,0.375
+666,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,31.375,31.4375,0.0625
+667,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,31.375,31.5,0.125
+668,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,90,31.4375,31.5,0.0625
+669,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,90,31.5,31.5625,0.0625
+670,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,31.5,31.625,0.125
+671,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,31.5625,31.625,0.0625
+672,0,Violin I,False,48,Ensemble,Voices/Ensemble,82,90,31.625,31.6875,0.0625
+673,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,90,31.625,31.75,0.125
+674,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,31.625,31.75,0.125
+675,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,31.625,32.0,0.375
+676,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,31.6875,31.75,0.0625
+677,0,Violin I,False,48,Ensemble,Voices/Ensemble,76,90,31.75,31.8125,0.0625
+678,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,90,31.75,31.875,0.125
+679,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,31.75,31.875,0.125
+680,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,96,31.8125,31.875,0.0625
+681,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,31.875,31.9375,0.0625
+682,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,90,31.875,32.0,0.125
+683,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,31.875,32.0,0.125
+684,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,96,31.9375,32.0,0.0625
+685,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,32.0,32.0625,0.0625
+686,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,32.0,32.125,0.125
+687,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,32.0,32.125,0.125
+688,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,32.0,32.375,0.375
+689,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,32.0625,32.125,0.0625
+690,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,32.125,32.1875,0.0625
+691,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,32.125,32.25,0.125
+692,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,32.125,32.25,0.125
+693,0,Violin I,False,48,Ensemble,Voices/Ensemble,75,90,32.1875,32.25,0.0625
+694,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,32.25,32.3125,0.0625
+695,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,32.25,32.375,0.125
+696,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,32.25,32.375,0.125
+697,0,Violin I,False,48,Ensemble,Voices/Ensemble,81,90,32.3125,32.375,0.0625
+698,0,Violin I,False,48,Ensemble,Voices/Ensemble,82,90,32.375,32.4375,0.0625
+699,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,90,32.375,32.5,0.125
+700,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,32.375,32.5,0.125
+701,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,32.375,32.5,0.125
+702,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,32.4375,32.5,0.0625
+703,0,Violin I,False,48,Ensemble,Voices/Ensemble,76,90,32.5,32.5625,0.0625
+704,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,90,32.5,32.625,0.125
+705,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,32.5,32.625,0.125
+706,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,32.5,32.625,0.125
+707,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,96,32.5625,32.625,0.0625
+708,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,32.625,32.6875,0.0625
+709,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,90,32.625,32.75,0.125
+710,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,32.625,32.75,0.125
+711,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,32.625,32.75,0.125
+712,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,96,32.6875,32.75,0.0625
+713,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,32.75,33.0,0.25
+714,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,32.75,33.0,0.25
+715,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,32.75,32.875,0.125
+716,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,32.75,33.0,0.25
+717,0,Violin I,False,48,Ensemble,Voices/Ensemble,57,90,33.0,33.125,0.125
+718,1,Violin II,False,48,Ensemble,Voices/Ensemble,57,90,33.0,33.125,0.125
+719,2,Viola,False,48,Ensemble,Voices/Ensemble,57,90,33.0,33.125,0.125
+720,3,Cello,False,48,Ensemble,Voices/Ensemble,45,90,33.0,33.125,0.125
+721,0,Violin I,False,48,Ensemble,Voices/Ensemble,58,96,33.125,33.25,0.125
+722,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,96,33.125,33.25,0.125
+723,2,Viola,False,48,Ensemble,Voices/Ensemble,58,96,33.125,33.25,0.125
+724,3,Cello,False,48,Ensemble,Voices/Ensemble,46,96,33.125,33.25,0.125
+725,0,Violin I,False,48,Ensemble,Voices/Ensemble,58,90,33.25,33.375,0.125
+726,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,33.25,33.375,0.125
+727,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,33.25,33.375,0.125
+728,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,33.25,33.375,0.125
+729,0,Violin I,False,48,Ensemble,Voices/Ensemble,60,90,33.375,33.5,0.125
+730,1,Violin II,False,48,Ensemble,Voices/Ensemble,60,90,33.375,33.5,0.125
+731,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,33.375,33.5,0.125
+732,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,33.375,33.5,0.125
+733,0,Violin I,False,48,Ensemble,Voices/Ensemble,62,90,33.5,33.625,0.125
+734,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,33.5,33.625,0.125
+735,3,Cello,False,48,Ensemble,Voices/Ensemble,50,90,33.5,33.625,0.125
+736,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,33.625,33.75,0.125
+737,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,33.625,33.75,0.125
+738,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,33.625,33.75,0.125
+739,0,Violin I,False,48,Ensemble,Voices/Ensemble,57,96,33.75,33.875,0.125
+740,1,Violin II,False,48,Ensemble,Voices/Ensemble,57,96,33.75,33.875,0.125
+741,3,Cello,False,48,Ensemble,Voices/Ensemble,45,96,33.75,33.875,0.125
+742,0,Violin I,False,48,Ensemble,Voices/Ensemble,58,90,33.875,34.0,0.125
+743,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,33.875,34.0,0.125
+744,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,33.875,34.125,0.25
+745,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,33.875,34.125,0.25
+746,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,90,34.0,34.125,0.125
+747,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,90,34.0,34.125,0.125
+748,0,Violin I,False,48,Ensemble,Voices/Ensemble,64,96,34.125,34.25,0.125
+749,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,96,34.125,34.25,0.125
+750,2,Viola,False,48,Ensemble,Voices/Ensemble,55,90,34.125,34.25,0.125
+751,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,34.125,34.25,0.125
+752,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,34.25,34.375,0.125
+753,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,34.25,34.375,0.125
+754,2,Viola,False,48,Ensemble,Voices/Ensemble,57,90,34.25,34.375,0.125
+755,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,34.25,34.375,0.125
+756,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,90,34.5,34.625,0.125
+757,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,90,34.5,34.625,0.125
+758,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,34.5,34.625,0.125
+759,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,34.5,34.625,0.125
+760,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,34.625,34.75,0.125
+761,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,34.625,34.75,0.125
+762,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,34.625,34.75,0.125
+763,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,34.625,34.75,0.125
+764,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,90,34.875,35.0,0.125
+765,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,90,34.875,35.0,0.125
+766,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,34.875,35.0,0.125
+767,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,34.875,35.0,0.125
+768,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,96,35.0,35.125,0.125
+769,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,96,35.0,35.125,0.125
+770,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,35.0,35.25,0.25
+771,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,35.0,35.25,0.25
+772,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,96,35.125,35.25,0.125
+773,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,96,35.125,35.25,0.125
+774,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,90,35.25,35.375,0.125
+775,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,90,35.25,35.375,0.125
+776,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,35.25,35.375,0.125
+777,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,35.25,35.375,0.125
+778,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,35.375,35.625,0.25
+779,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,35.375,35.625,0.25
+780,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,35.375,35.625,0.25
+781,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,35.375,35.625,0.25
+782,0,Violin I,False,48,Ensemble,Voices/Ensemble,86,90,36.0,36.125,0.125
+783,0,Violin I,False,48,Ensemble,Voices/Ensemble,86,90,36.125,36.1875,0.0625
+784,0,Violin I,False,48,Ensemble,Voices/Ensemble,83,90,36.1875,36.25,0.0625
+785,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,36.25,36.3125,0.0625
+786,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,96,36.3125,36.375,0.0625
+787,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,96,36.375,36.4375,0.0625
+788,0,Violin I,False,48,Ensemble,Voices/Ensemble,71,96,36.4375,36.5,0.0625
+789,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,90,36.5,36.75,0.25
+790,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,36.75,36.875,0.125
+791,2,Viola,False,48,Ensemble,Voices/Ensemble,59,90,36.75,36.875,0.125
+792,3,Cello,False,48,Ensemble,Voices/Ensemble,55,90,36.75,36.875,0.125
+793,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,36.875,37.0,0.125
+794,2,Viola,False,48,Ensemble,Voices/Ensemble,59,90,36.875,37.0,0.125
+795,3,Cello,False,48,Ensemble,Voices/Ensemble,55,90,36.875,37.0,0.125
+796,1,Violin II,False,48,Ensemble,Voices/Ensemble,63,90,37.0,37.125,0.125
+797,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,37.0,37.125,0.125
+798,3,Cello,False,48,Ensemble,Voices/Ensemble,55,90,37.0,37.125,0.125
+799,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,37.125,37.25,0.125
+800,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,37.125,37.25,0.125
+801,3,Cello,False,48,Ensemble,Voices/Ensemble,55,90,37.125,37.25,0.125
+802,1,Violin II,False,48,Ensemble,Voices/Ensemble,63,90,37.25,37.5,0.25
+803,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,37.25,37.5,0.25
+804,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,37.25,37.5,0.25
+805,0,Violin I,False,48,Ensemble,Voices/Ensemble,84,90,37.5,37.625,0.125
+806,0,Violin I,False,48,Ensemble,Voices/Ensemble,84,90,37.625,37.6875,0.0625
+807,0,Violin I,False,48,Ensemble,Voices/Ensemble,81,90,37.6875,37.75,0.0625
+808,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,37.75,37.8125,0.0625
+809,0,Violin I,False,48,Ensemble,Voices/Ensemble,75,96,37.8125,37.875,0.0625
+810,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,96,37.875,37.9375,0.0625
+811,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,96,37.9375,38.0,0.0625
+812,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,38.0,38.25,0.25
+813,1,Violin II,False,48,Ensemble,Voices/Ensemble,60,90,38.25,38.375,0.125
+814,2,Viola,False,48,Ensemble,Voices/Ensemble,57,90,38.25,38.375,0.125
+815,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,38.25,38.375,0.125
+816,1,Violin II,False,48,Ensemble,Voices/Ensemble,60,90,38.375,38.5,0.125
+817,2,Viola,False,48,Ensemble,Voices/Ensemble,57,90,38.375,38.5,0.125
+818,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,38.375,38.5,0.125
+819,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,38.5,38.625,0.125
+820,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,38.5,38.625,0.125
+821,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,38.5,38.625,0.125
+822,1,Violin II,False,48,Ensemble,Voices/Ensemble,63,90,38.625,38.75,0.125
+823,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,38.625,38.75,0.125
+824,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,38.625,38.75,0.125
+825,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,38.75,39.0,0.25
+826,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,38.75,39.0,0.25
+827,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,38.75,39.0,0.25
+828,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,39.0,39.125,0.125
+829,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,39.0,39.125,0.125
+830,3,Cello,False,48,Ensemble,Voices/Ensemble,50,90,39.0,39.125,0.125
+831,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,90,39.125,39.25,0.125
+832,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,39.125,39.25,0.125
+833,3,Cello,False,48,Ensemble,Voices/Ensemble,51,90,39.125,39.5,0.375
+834,0,Violin I,False,48,Ensemble,Voices/Ensemble,63,90,39.25,39.375,0.125
+835,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,39.25,39.375,0.125
+836,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,96,39.375,39.5,0.125
+837,2,Viola,False,48,Ensemble,Voices/Ensemble,60,96,39.375,39.5,0.125
+838,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,90,39.5,39.625,0.125
+839,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,39.5,39.625,0.125
+840,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,39.5,39.875,0.375
+841,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,39.625,39.75,0.125
+842,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,39.625,39.75,0.125
+843,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,96,39.75,39.875,0.125
+844,2,Viola,False,48,Ensemble,Voices/Ensemble,62,96,39.75,39.875,0.125
+845,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,39.875,40.0,0.125
+846,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,39.875,40.0,0.125
+847,3,Cello,False,48,Ensemble,Voices/Ensemble,55,90,39.875,40.25,0.375
+848,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,90,40.0,40.125,0.125
+849,2,Viola,False,48,Ensemble,Voices/Ensemble,63,90,40.0,40.125,0.125
+850,1,Violin II,False,48,Ensemble,Voices/Ensemble,75,96,40.125,40.25,0.125
+851,2,Viola,False,48,Ensemble,Voices/Ensemble,63,96,40.125,40.25,0.125
+852,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,40.25,40.375,0.125
+853,2,Viola,False,48,Ensemble,Voices/Ensemble,63,90,40.25,40.375,0.125
+854,3,Cello,False,48,Ensemble,Voices/Ensemble,57,90,40.25,40.625,0.375
+855,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,90,40.375,40.5,0.125
+856,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,40.375,40.5,0.125
+857,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,40.5,40.625,0.125
+858,2,Viola,False,48,Ensemble,Voices/Ensemble,60,96,40.5,40.625,0.125
+859,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,96,40.625,40.75,0.125
+860,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,40.625,40.875,0.25
+861,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,40.625,40.875,0.25
+862,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,96,40.75,40.875,0.125
+863,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,96,40.875,41.0,0.125
+864,0,Violin I,False,48,Ensemble,Voices/Ensemble,82,90,41.0,41.125,0.125
+865,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,41.125,41.25,0.125
+866,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,41.25,41.375,0.125
+867,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,41.25,41.375,0.125
+868,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,41.25,41.375,0.125
+869,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,41.375,41.5,0.125
+870,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,41.375,41.5,0.125
+871,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,41.375,41.5,0.125
+872,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,41.5,41.625,0.125
+873,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,41.5,41.625,0.125
+874,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,41.5,41.625,0.125
+875,1,Violin II,False,48,Ensemble,Voices/Ensemble,75,90,41.625,41.75,0.125
+876,2,Viola,False,48,Ensemble,Voices/Ensemble,72,90,41.625,41.75,0.125
+877,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,41.625,41.75,0.125
+878,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,41.75,42.0,0.25
+879,1,Violin II,False,48,Ensemble,Voices/Ensemble,75,90,41.75,43.125,1.375
+880,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,41.75,42.0,0.25
+881,2,Viola,False,48,Ensemble,Voices/Ensemble,72,90,41.75,43.125,1.375
+882,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,41.75,42.0,0.25
+883,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,42.0,42.125,0.125
+884,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,42.125,42.25,0.125
+885,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,42.125,42.25,0.125
+886,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,42.25,42.3125,0.0625
+887,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,42.3125,42.375,0.0625
+888,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,42.375,42.4375,0.0625
+889,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,42.4375,42.5,0.0625
+890,0,Violin I,False,48,Ensemble,Voices/Ensemble,82,90,42.5,42.625,0.125
+891,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,42.625,42.75,0.125
+892,1,Violin II,False,48,Ensemble,Voices/Ensemble,77,90,42.75,42.875,0.125
+893,2,Viola,False,48,Ensemble,Voices/Ensemble,74,90,42.75,42.875,0.125
+894,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,42.75,42.875,0.125
+895,1,Violin II,False,48,Ensemble,Voices/Ensemble,77,90,42.875,43.0,0.125
+896,2,Viola,False,48,Ensemble,Voices/Ensemble,74,90,42.875,43.0,0.125
+897,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,42.875,43.0,0.125
+898,1,Violin II,False,48,Ensemble,Voices/Ensemble,75,90,43.0,43.125,0.125
+899,2,Viola,False,48,Ensemble,Voices/Ensemble,72,90,43.0,43.125,0.125
+900,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,43.0,43.125,0.125
+901,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,43.125,43.25,0.125
+902,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,43.125,43.25,0.125
+903,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,43.125,43.25,0.125
+904,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,43.25,43.5,0.25
+905,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,43.25,43.5,0.25
+906,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,43.25,43.5,0.25
+907,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,96,43.5,43.625,0.125
+908,0,Violin I,False,48,Ensemble,Voices/Ensemble,78,90,43.625,43.75,0.125
+909,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,43.75,43.875,0.125
+910,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,96,43.875,44.0,0.125
+911,2,Viola,False,48,Ensemble,Voices/Ensemble,69,96,43.875,44.0,0.125
+912,3,Cello,False,48,Ensemble,Voices/Ensemble,53,96,43.875,44.0,0.125
+913,1,Violin II,False,48,Ensemble,Voices/Ensemble,73,90,44.0,44.125,0.125
+914,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,44.0,44.125,0.125
+915,3,Cello,False,48,Ensemble,Voices/Ensemble,52,90,44.0,44.125,0.125
+916,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,44.125,44.25,0.125
+917,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,44.125,44.25,0.125
+918,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,44.125,44.25,0.125
+919,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,96,44.25,44.375,0.125
+920,0,Violin I,False,48,Ensemble,Voices/Ensemble,78,90,44.375,44.5,0.125
+921,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,44.5,44.625,0.125
+922,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,96,44.625,44.75,0.125
+923,2,Viola,False,48,Ensemble,Voices/Ensemble,69,96,44.625,44.75,0.125
+924,3,Cello,False,48,Ensemble,Voices/Ensemble,53,96,44.625,44.75,0.125
+925,1,Violin II,False,48,Ensemble,Voices/Ensemble,73,90,44.75,44.875,0.125
+926,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,44.75,44.875,0.125
+927,3,Cello,False,48,Ensemble,Voices/Ensemble,52,90,44.75,44.875,0.125
+928,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,44.875,45.0,0.125
+929,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,44.875,45.0,0.125
+930,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,44.875,45.0,0.125
+931,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,45.0,45.125,0.125
+932,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,96,45.0,45.125,0.125
+933,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,45.0,45.125,0.125
+934,3,Cello,False,48,Ensemble,Voices/Ensemble,53,96,45.0,45.125,0.125
+935,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,45.125,45.375,0.25
+936,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,45.125,45.375,0.25
+937,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,45.125,45.375,0.25
+938,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,45.125,45.375,0.25
+939,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,45.375,45.5,0.125
+940,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,45.375,45.5,0.125
+941,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,45.375,45.5,0.125
+942,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,45.375,45.5,0.125
+943,0,Violin I,False,48,Ensemble,Voices/Ensemble,61,90,45.5,45.75,0.25
+944,1,Violin II,False,48,Ensemble,Voices/Ensemble,61,90,45.5,45.75,0.25
+945,2,Viola,False,48,Ensemble,Voices/Ensemble,61,90,45.5,45.75,0.25
+946,3,Cello,False,48,Ensemble,Voices/Ensemble,49,90,45.5,45.75,0.25
+947,0,Violin I,False,48,Ensemble,Voices/Ensemble,58,90,45.75,45.875,0.125
+948,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,45.75,45.875,0.125
+949,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,45.75,45.875,0.125
+950,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,45.75,45.875,0.125
+951,0,Violin I,False,48,Ensemble,Voices/Ensemble,66,90,45.875,46.0,0.125
+952,1,Violin II,False,48,Ensemble,Voices/Ensemble,66,90,45.875,46.0,0.125
+953,2,Viola,False,48,Ensemble,Voices/Ensemble,66,90,45.875,46.0,0.125
+954,3,Cello,False,48,Ensemble,Voices/Ensemble,54,90,45.875,46.0,0.125
+955,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,46.0,46.125,0.125
+956,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,46.0,46.125,0.125
+957,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,46.0,46.125,0.125
+958,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,46.0,46.125,0.125
+959,0,Violin I,False,48,Ensemble,Voices/Ensemble,64,96,46.125,46.25,0.125
+960,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,96,46.125,46.25,0.125
+961,2,Viola,False,48,Ensemble,Voices/Ensemble,64,96,46.125,46.25,0.125
+962,3,Cello,False,48,Ensemble,Voices/Ensemble,52,96,46.125,46.25,0.125
+963,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,46.25,46.5,0.25
+964,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,46.25,46.5,0.25
+965,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,46.25,46.5,0.25
+966,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,46.25,46.5,0.25
+967,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,46.5,46.625,0.125
+968,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,90,46.5,46.625,0.125
+969,2,Viola,False,48,Ensemble,Voices/Ensemble,61,90,46.5,46.625,0.125
+970,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,46.625,46.75,0.125
+971,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,46.625,46.875,0.25
+972,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,46.625,46.875,0.25
+973,3,Cello,False,48,Ensemble,Voices/Ensemble,41,90,46.625,46.875,0.25
+974,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,46.75,46.875,0.125
+975,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,46.875,47.0,0.125
+976,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,90,46.875,47.0,0.125
+977,2,Viola,False,48,Ensemble,Voices/Ensemble,61,90,46.875,47.0,0.125
+978,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,47.0,47.125,0.125
+979,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,47.0,47.25,0.25
+980,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,47.0,47.25,0.25
+981,3,Cello,False,48,Ensemble,Voices/Ensemble,41,90,47.0,47.25,0.25
+982,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,47.125,47.25,0.125
+983,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,47.25,47.375,0.125
+984,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,90,47.25,47.375,0.125
+985,2,Viola,False,48,Ensemble,Voices/Ensemble,61,90,47.25,47.375,0.125
+986,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,47.375,47.625,0.25
+987,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,47.375,47.625,0.25
+988,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,47.375,47.625,0.25
+989,3,Cello,False,48,Ensemble,Voices/Ensemble,41,90,47.375,47.625,0.25
+990,0,Violin I,False,48,Ensemble,Voices/Ensemble,58,90,48.0,48.125,0.125
+991,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,48.0,48.125,0.125
+992,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,48.0,48.125,0.125
+993,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,48.0,48.125,0.125
+994,0,Violin I,False,48,Ensemble,Voices/Ensemble,58,90,48.125,48.375,0.25
+995,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,48.125,48.375,0.25
+996,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,48.125,48.375,0.25
+997,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,48.125,48.375,0.25
+998,0,Violin I,False,48,Ensemble,Voices/Ensemble,62,90,48.375,48.5,0.125
+999,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,48.375,48.5,0.125
+1000,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,48.375,48.5,0.125
+1001,3,Cello,False,48,Ensemble,Voices/Ensemble,50,90,48.375,48.5,0.125
+1002,0,Violin I,False,48,Ensemble,Voices/Ensemble,62,90,48.5,48.75,0.25
+1003,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,48.5,48.75,0.25
+1004,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,48.5,48.75,0.25
+1005,3,Cello,False,48,Ensemble,Voices/Ensemble,50,90,48.5,48.75,0.25
+1006,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,48.75,48.875,0.125
+1007,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,48.75,48.875,0.125
+1008,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,48.75,48.875,0.125
+1009,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,48.75,48.875,0.125
+1010,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,48.875,49.125,0.25
+1011,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,48.875,49.125,0.25
+1012,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,48.875,49.125,0.25
+1013,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,48.875,49.125,0.25
+1014,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,49.125,49.25,0.125
+1015,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,49.125,49.25,0.125
+1016,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,49.125,49.25,0.125
+1017,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,49.125,49.25,0.125
+1018,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,49.25,49.5,0.25
+1019,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,49.25,49.5,0.25
+1020,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,49.25,49.5,0.25
+1021,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,49.25,49.5,0.25
+1022,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,49.5,49.625,0.125
+1023,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,49.5,49.625,0.125
+1024,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,49.625,49.75,0.125
+1025,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,49.625,49.875,0.25
+1026,0,Violin I,False,48,Ensemble,Voices/Ensemble,82,90,49.75,49.875,0.125
+1027,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,96,49.875,50.0,0.125
+1028,1,Violin II,False,48,Ensemble,Voices/Ensemble,75,90,49.875,50.0,0.125
+1029,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,50.0,50.25,0.25
+1030,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,50.0,50.25,0.25
+1031,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,50.25,50.375,0.125
+1032,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,50.25,50.375,0.125
+1033,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,50.25,50.375,0.125
+1034,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,50.375,50.5,0.125
+1035,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,50.375,50.5,0.125
+1036,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,50.375,50.5,0.125
+1037,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,50.5,50.625,0.125
+1038,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,50.5,50.625,0.125
+1039,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,50.5,50.625,0.125
+1040,1,Violin II,False,48,Ensemble,Voices/Ensemble,75,90,50.625,50.75,0.125
+1041,2,Viola,False,48,Ensemble,Voices/Ensemble,72,90,50.625,50.75,0.125
+1042,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,50.625,50.75,0.125
+1043,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,50.75,51.0,0.25
+1044,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,50.75,51.0,0.25
+1045,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,50.75,51.0,0.25
+1046,0,Violin I,False,48,Ensemble,Voices/Ensemble,57,90,51.0,51.125,0.125
+1047,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,51.0,51.125,0.125
+1048,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,51.0,51.125,0.125
+1049,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,51.0,51.125,0.125
+1050,0,Violin I,False,48,Ensemble,Voices/Ensemble,58,90,51.125,51.375,0.25
+1051,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,51.125,51.375,0.25
+1052,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,51.125,51.375,0.25
+1053,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,51.125,51.375,0.25
+1054,0,Violin I,False,48,Ensemble,Voices/Ensemble,63,90,51.375,51.5,0.125
+1055,1,Violin II,False,48,Ensemble,Voices/Ensemble,63,90,51.375,51.5,0.125
+1056,2,Viola,False,48,Ensemble,Voices/Ensemble,63,90,51.375,51.5,0.125
+1057,3,Cello,False,48,Ensemble,Voices/Ensemble,51,90,51.375,51.5,0.125
+1058,0,Violin I,False,48,Ensemble,Voices/Ensemble,63,90,51.5,51.75,0.25
+1059,1,Violin II,False,48,Ensemble,Voices/Ensemble,63,90,51.5,51.75,0.25
+1060,2,Viola,False,48,Ensemble,Voices/Ensemble,63,90,51.5,51.75,0.25
+1061,3,Cello,False,48,Ensemble,Voices/Ensemble,51,90,51.5,51.75,0.25
+1062,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,90,51.75,51.875,0.125
+1063,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,90,51.75,51.875,0.125
+1064,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,51.75,51.875,0.125
+1065,3,Cello,False,48,Ensemble,Voices/Ensemble,55,90,51.75,51.875,0.125
+1066,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,90,51.875,52.125,0.25
+1067,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,90,51.875,52.125,0.25
+1068,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,51.875,52.125,0.25
+1069,3,Cello,False,48,Ensemble,Voices/Ensemble,55,90,51.875,52.125,0.25
+1070,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,52.125,52.25,0.125
+1071,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,52.125,52.25,0.125
+1072,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,52.125,52.25,0.125
+1073,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,52.125,52.25,0.125
+1074,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,52.25,52.5,0.25
+1075,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,52.25,52.5,0.25
+1076,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,52.25,52.5,0.25
+1077,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,52.25,52.5,0.25
+1078,1,Violin II,False,48,Ensemble,Voices/Ensemble,75,90,52.5,52.625,0.125
+1079,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,52.625,52.75,0.125
+1080,1,Violin II,False,48,Ensemble,Voices/Ensemble,75,90,52.625,52.75,0.125
+1081,0,Violin I,False,48,Ensemble,Voices/Ensemble,82,90,52.75,52.875,0.125
+1082,1,Violin II,False,48,Ensemble,Voices/Ensemble,79,90,52.75,52.875,0.125
+1083,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,96,52.875,53.0,0.125
+1084,1,Violin II,False,48,Ensemble,Voices/Ensemble,75,96,52.875,53.0,0.125
+1085,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,53.0,53.25,0.25
+1086,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,53.0,53.25,0.25
+1087,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,53.25,53.375,0.125
+1088,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,53.25,53.375,0.125
+1089,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,53.375,53.5,0.125
+1090,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,53.375,53.5,0.125
+1091,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,53.375,53.5,0.125
+1092,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,53.5,53.625,0.125
+1093,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,53.5,53.625,0.125
+1094,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,53.5,53.625,0.125
+1095,1,Violin II,False,48,Ensemble,Voices/Ensemble,75,90,53.625,53.75,0.125
+1096,2,Viola,False,48,Ensemble,Voices/Ensemble,72,90,53.625,53.75,0.125
+1097,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,53.625,53.75,0.125
+1098,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,53.75,54.0,0.25
+1099,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,53.75,54.0,0.25
+1100,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,53.75,54.0,0.25
+1101,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,90,54.0,54.125,0.125
+1102,0,Violin I,False,48,Ensemble,Voices/Ensemble,82,90,54.125,54.25,0.125
+1103,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,54.125,54.5,0.375
+1104,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,54.125,54.5,0.375
+1105,3,Cello,False,48,Ensemble,Voices/Ensemble,60,90,54.125,54.5,0.375
+1106,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,54.25,54.375,0.125
+1107,0,Violin I,False,48,Ensemble,Voices/Ensemble,76,96,54.375,54.5,0.125
+1108,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,54.5,54.625,0.125
+1109,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,90,54.5,54.875,0.375
+1110,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,54.5,54.875,0.375
+1111,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,54.5,54.875,0.375
+1112,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,54.625,54.75,0.125
+1113,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,96,54.75,54.875,0.125
+1114,0,Violin I,False,48,Ensemble,Voices/Ensemble,80,90,54.875,55.0,0.125
+1115,1,Violin II,False,48,Ensemble,Voices/Ensemble,68,90,54.875,55.25,0.375
+1116,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,54.875,55.25,0.375
+1117,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,54.875,55.25,0.375
+1118,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,55.0,55.125,0.125
+1119,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,96,55.125,55.25,0.125
+1120,0,Violin I,False,48,Ensemble,Voices/Ensemble,75,90,55.25,55.375,0.125
+1121,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,90,55.25,55.625,0.375
+1122,2,Viola,False,48,Ensemble,Voices/Ensemble,63,90,55.25,55.625,0.375
+1123,3,Cello,False,48,Ensemble,Voices/Ensemble,51,90,55.25,55.625,0.375
+1124,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,55.375,55.5,0.125
+1125,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,55.5,55.625,0.125
+1126,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,55.625,55.75,0.125
+1127,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,90,55.625,55.75,0.125
+1128,2,Viola,False,48,Ensemble,Voices/Ensemble,75,90,55.625,56.0,0.375
+1129,3,Cello,False,48,Ensemble,Voices/Ensemble,63,90,55.625,56.0,0.375
+1130,0,Violin I,False,48,Ensemble,Voices/Ensemble,75,90,55.75,55.875,0.125
+1131,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,55.75,55.875,0.125
+1132,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,96,55.875,56.0,0.125
+1133,1,Violin II,False,48,Ensemble,Voices/Ensemble,75,96,55.875,56.0,0.125
+1134,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,56.0,56.125,0.125
+1135,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,56.0,56.125,0.125
+1136,2,Viola,False,48,Ensemble,Voices/Ensemble,74,90,56.0,56.375,0.375
+1137,3,Cello,False,48,Ensemble,Voices/Ensemble,62,90,56.0,56.375,0.375
+1138,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,90,56.125,56.25,0.125
+1139,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,56.125,56.25,0.125
+1140,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,56.25,56.375,0.125
+1141,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,96,56.25,56.375,0.125
+1142,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,56.375,56.5,0.125
+1143,1,Violin II,False,48,Ensemble,Voices/Ensemble,63,90,56.375,56.5,0.125
+1144,2,Viola,False,48,Ensemble,Voices/Ensemble,72,90,56.375,56.625,0.25
+1145,3,Cello,False,48,Ensemble,Voices/Ensemble,60,90,56.375,56.625,0.25
+1146,0,Violin I,False,48,Ensemble,Voices/Ensemble,75,90,56.5,56.625,0.125
+1147,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,90,56.5,56.625,0.125
+1148,0,Violin I,False,48,Ensemble,Voices/Ensemble,75,90,56.625,56.75,0.125
+1149,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,90,56.625,56.75,0.125
+1150,2,Viola,False,48,Ensemble,Voices/Ensemble,72,90,56.625,56.75,0.125
+1151,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,56.625,56.75,0.125
+1152,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,90,56.75,56.875,0.125
+1153,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,56.75,57.0,0.25
+1154,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,56.75,57.0,0.25
+1155,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,56.75,57.0,0.25
+1156,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,56.875,57.0,0.125
+1157,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,96,57.0,57.125,0.125
+1158,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,57.0,57.125,0.125
+1159,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,96,57.125,57.25,0.125
+1160,1,Violin II,False,48,Ensemble,Voices/Ensemble,63,96,57.125,57.25,0.125
+1161,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,90,57.25,57.375,0.125
+1162,1,Violin II,False,48,Ensemble,Voices/Ensemble,63,90,57.25,57.375,0.125
+1163,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,57.375,57.5,0.125
+1164,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,57.375,57.5,0.125
+1165,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,57.5,57.625,0.125
+1166,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,96,57.5,57.625,0.125
+1167,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,57.625,57.75,0.125
+1168,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,90,57.625,57.75,0.125
+1169,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,57.75,57.875,0.125
+1170,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,90,57.75,57.875,0.125
+1171,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,96,57.875,58.0,0.125
+1172,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,96,57.875,58.0,0.125
+1173,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,90,58.0,58.125,0.125
+1174,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,58.0,58.125,0.125
+1175,0,Violin I,False,48,Ensemble,Voices/Ensemble,75,90,58.125,58.25,0.125
+1176,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,58.125,58.25,0.125
+1177,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,58.25,58.5,0.25
+1178,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,58.25,58.5,0.25
+1179,0,Violin I,False,48,Ensemble,Voices/Ensemble,75,90,58.625,58.6875,0.0625
+1180,1,Violin II,False,48,Ensemble,Voices/Ensemble,57,96,58.625,58.75,0.125
+1181,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,58.625,58.75,0.125
+1182,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,58.625,58.75,0.125
+1183,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,58.6875,58.75,0.0625
+1184,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,58.75,58.8125,0.0625
+1185,1,Violin II,False,48,Ensemble,Voices/Ensemble,57,96,58.75,58.875,0.125
+1186,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,58.75,58.875,0.125
+1187,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,58.75,58.875,0.125
+1188,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,96,58.8125,58.875,0.0625
+1189,0,Violin I,False,48,Ensemble,Voices/Ensemble,63,96,58.875,58.9375,0.0625
+1190,1,Violin II,False,48,Ensemble,Voices/Ensemble,57,96,58.875,59.0,0.125
+1191,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,58.875,59.0,0.125
+1192,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,58.875,59.0,0.125
+1193,0,Violin I,False,48,Ensemble,Voices/Ensemble,60,96,58.9375,59.0,0.0625
+1194,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,59.0,59.125,0.125
+1195,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,59.0,59.125,0.125
+1196,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,59.0,59.375,0.375
+1197,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,59.125,59.1875,0.0625
+1198,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,59.125,59.25,0.125
+1199,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,59.1875,59.25,0.0625
+1200,1,Violin II,False,48,Ensemble,Voices/Ensemble,60,90,59.25,59.3125,0.0625
+1201,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,59.25,59.375,0.125
+1202,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,59.3125,59.375,0.0625
+1203,0,Violin I,False,48,Ensemble,Voices/Ensemble,75,90,59.375,59.4375,0.0625
+1204,1,Violin II,False,48,Ensemble,Voices/Ensemble,57,90,59.375,59.75,0.375
+1205,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,59.375,59.5,0.125
+1206,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,59.375,59.5,0.125
+1207,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,59.4375,59.5,0.0625
+1208,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,59.5,59.5625,0.0625
+1209,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,59.5,59.625,0.125
+1210,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,59.5,59.625,0.125
+1211,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,96,59.5625,59.625,0.0625
+1212,0,Violin I,False,48,Ensemble,Voices/Ensemble,63,96,59.625,59.6875,0.0625
+1213,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,59.625,59.75,0.125
+1214,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,59.625,59.75,0.125
+1215,0,Violin I,False,48,Ensemble,Voices/Ensemble,60,96,59.6875,59.75,0.0625
+1216,0,Violin I,False,48,Ensemble,Voices/Ensemble,58,90,59.75,60.0,0.25
+1217,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,59.75,59.875,0.125
+1218,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,59.75,59.875,0.125
+1219,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,59.75,59.875,0.125
+1220,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,59.875,59.9375,0.0625
+1221,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,59.875,60.0,0.125
+1222,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,59.875,60.0,0.125
+1223,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,59.9375,60.0,0.0625
+1224,1,Violin II,False,48,Ensemble,Voices/Ensemble,60,90,60.0,60.0625,0.0625
+1225,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,60.0,60.125,0.125
+1226,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,60.0,60.125,0.125
+1227,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,60.0625,60.125,0.0625
+1228,0,Violin I,False,48,Ensemble,Voices/Ensemble,75,90,60.125,60.1875,0.0625
+1229,1,Violin II,False,48,Ensemble,Voices/Ensemble,57,90,60.125,60.5,0.375
+1230,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,60.125,60.25,0.125
+1231,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,60.125,60.25,0.125
+1232,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,60.1875,60.25,0.0625
+1233,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,60.25,60.3125,0.0625
+1234,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,60.25,60.375,0.125
+1235,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,60.25,60.375,0.125
+1236,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,96,60.3125,60.375,0.0625
+1237,0,Violin I,False,48,Ensemble,Voices/Ensemble,63,96,60.375,60.4375,0.0625
+1238,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,60.375,60.5,0.125
+1239,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,60.375,60.5,0.125
+1240,0,Violin I,False,48,Ensemble,Voices/Ensemble,60,96,60.4375,60.5,0.0625
+1241,0,Violin I,False,48,Ensemble,Voices/Ensemble,58,90,60.5,60.5625,0.0625
+1242,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,60.5,60.875,0.375
+1243,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,60.5,60.625,0.125
+1244,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,60.5,60.875,0.375
+1245,0,Violin I,False,48,Ensemble,Voices/Ensemble,62,90,60.5625,60.625,0.0625
+1246,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,60.625,60.6875,0.0625
+1247,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,60.625,60.75,0.125
+1248,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,96,60.6875,60.75,0.0625
+1249,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,60.75,60.8125,0.0625
+1250,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,60.75,60.875,0.125
+1251,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,96,60.8125,60.875,0.0625
+1252,0,Violin I,False,48,Ensemble,Voices/Ensemble,75,90,60.875,60.9375,0.0625
+1253,1,Violin II,False,48,Ensemble,Voices/Ensemble,57,90,60.875,61.25,0.375
+1254,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,60.875,61.0,0.125
+1255,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,60.875,61.0,0.125
+1256,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,60.9375,61.0,0.0625
+1257,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,61.0,61.0625,0.0625
+1258,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,61.0,61.125,0.125
+1259,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,61.0,61.125,0.125
+1260,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,96,61.0625,61.125,0.0625
+1261,0,Violin I,False,48,Ensemble,Voices/Ensemble,63,96,61.125,61.1875,0.0625
+1262,2,Viola,False,48,Ensemble,Voices/Ensemble,53,90,61.125,61.25,0.125
+1263,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,61.125,61.25,0.125
+1264,0,Violin I,False,48,Ensemble,Voices/Ensemble,60,96,61.1875,61.25,0.0625
+1265,0,Violin I,False,48,Ensemble,Voices/Ensemble,58,90,61.25,61.5,0.25
+1266,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,61.25,61.5,0.25
+1267,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,61.25,61.5,0.25
+1268,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,61.25,61.5,0.25
+1269,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,61.5,61.625,0.125
+1270,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,61.5,61.625,0.125
+1271,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,61.5,61.625,0.125
+1272,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,61.5,61.625,0.125
+1273,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,96,61.625,61.75,0.125
+1274,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,96,61.625,61.75,0.125
+1275,2,Viola,False,48,Ensemble,Voices/Ensemble,67,96,61.625,61.75,0.125
+1276,3,Cello,False,48,Ensemble,Voices/Ensemble,55,96,61.625,61.75,0.125
+1277,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,90,61.75,61.875,0.125
+1278,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,90,61.75,61.875,0.125
+1279,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,61.75,61.875,0.125
+1280,3,Cello,False,48,Ensemble,Voices/Ensemble,55,90,61.75,61.875,0.125
+1281,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,61.875,62.0,0.125
+1282,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,90,61.875,62.0,0.125
+1283,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,61.875,62.0,0.125
+1284,3,Cello,False,48,Ensemble,Voices/Ensemble,57,90,61.875,62.0,0.125
+1285,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,62.0,62.125,0.125
+1286,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,62.0,62.125,0.125
+1287,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,62.0,62.125,0.125
+1288,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,62.0,62.125,0.125
+1289,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,90,62.125,62.25,0.125
+1290,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,62.125,62.25,0.125
+1291,2,Viola,False,48,Ensemble,Voices/Ensemble,74,90,62.125,62.25,0.125
+1292,3,Cello,False,48,Ensemble,Voices/Ensemble,62,90,62.125,62.25,0.125
+1293,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,96,62.25,62.375,0.125
+1294,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,96,62.25,62.375,0.125
+1295,2,Viola,False,48,Ensemble,Voices/Ensemble,62,96,62.25,62.375,0.125
+1296,3,Cello,False,48,Ensemble,Voices/Ensemble,50,96,62.25,62.375,0.125
+1297,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,90,62.375,62.5,0.125
+1298,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,90,62.375,62.5,0.125
+1299,2,Viola,False,48,Ensemble,Voices/Ensemble,63,90,62.375,62.625,0.25
+1300,3,Cello,False,48,Ensemble,Voices/Ensemble,51,90,62.375,62.625,0.25
+1301,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,62.5,62.625,0.125
+1302,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,62.5,62.625,0.125
+1303,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,96,62.625,62.75,0.125
+1304,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,96,62.625,62.75,0.125
+1305,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,62.625,62.75,0.125
+1306,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,62.625,62.75,0.125
+1307,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,62.75,62.875,0.125
+1308,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,62.75,62.875,0.125
+1309,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,62.75,62.875,0.125
+1310,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,62.75,62.875,0.125
+1311,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,63.0,63.125,0.125
+1312,1,Violin II,False,48,Ensemble,Voices/Ensemble,57,90,63.0,63.125,0.125
+1313,2,Viola,False,48,Ensemble,Voices/Ensemble,53,90,63.0,63.125,0.125
+1314,3,Cello,False,48,Ensemble,Voices/Ensemble,41,90,63.0,63.125,0.125
+1315,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,63.125,63.25,0.125
+1316,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,63.125,63.25,0.125
+1317,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,63.125,63.25,0.125
+1318,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,63.125,63.25,0.125
+1319,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,63.375,63.5,0.125
+1320,1,Violin II,False,48,Ensemble,Voices/Ensemble,57,90,63.375,63.5,0.125
+1321,2,Viola,False,48,Ensemble,Voices/Ensemble,53,90,63.375,63.5,0.125
+1322,3,Cello,False,48,Ensemble,Voices/Ensemble,41,90,63.375,63.5,0.125
+1323,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,63.5,63.625,0.125
+1324,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,96,63.5,63.625,0.125
+1325,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,63.5,63.75,0.25
+1326,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,63.5,63.75,0.25
+1327,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,63.625,63.75,0.125
+1328,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,96,63.625,63.75,0.125
+1329,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,63.75,63.875,0.125
+1330,1,Violin II,False,48,Ensemble,Voices/Ensemble,57,90,63.75,63.875,0.125
+1331,2,Viola,False,48,Ensemble,Voices/Ensemble,53,90,63.75,63.875,0.125
+1332,3,Cello,False,48,Ensemble,Voices/Ensemble,41,90,63.75,63.875,0.125
+1333,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,63.875,64.125,0.25
+1334,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,63.875,64.125,0.25
+1335,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,63.875,64.125,0.25
+1336,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,63.875,64.125,0.25
+1337,0,Violin I,False,48,Ensemble,Voices/Ensemble,86,90,64.5,64.625,0.125
+1338,0,Violin I,False,48,Ensemble,Voices/Ensemble,86,90,64.625,64.6875,0.0625
+1339,0,Violin I,False,48,Ensemble,Voices/Ensemble,83,90,64.6875,64.75,0.0625
+1340,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,64.75,64.8125,0.0625
+1341,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,96,64.8125,64.875,0.0625
+1342,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,96,64.875,64.9375,0.0625
+1343,0,Violin I,False,48,Ensemble,Voices/Ensemble,71,96,64.9375,65.0,0.0625
+1344,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,90,65.0,65.25,0.25
+1345,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,65.25,65.375,0.125
+1346,2,Viola,False,48,Ensemble,Voices/Ensemble,59,90,65.25,65.375,0.125
+1347,3,Cello,False,48,Ensemble,Voices/Ensemble,55,90,65.25,65.375,0.125
+1348,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,65.375,65.5,0.125
+1349,2,Viola,False,48,Ensemble,Voices/Ensemble,59,90,65.375,65.5,0.125
+1350,3,Cello,False,48,Ensemble,Voices/Ensemble,55,90,65.375,65.5,0.125
+1351,1,Violin II,False,48,Ensemble,Voices/Ensemble,63,90,65.5,65.625,0.125
+1352,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,65.5,65.625,0.125
+1353,3,Cello,False,48,Ensemble,Voices/Ensemble,55,90,65.5,65.625,0.125
+1354,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,65.625,65.75,0.125
+1355,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,65.625,65.75,0.125
+1356,3,Cello,False,48,Ensemble,Voices/Ensemble,55,90,65.625,65.75,0.125
+1357,1,Violin II,False,48,Ensemble,Voices/Ensemble,63,90,65.75,66.0,0.25
+1358,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,65.75,66.0,0.25
+1359,3,Cello,False,48,Ensemble,Voices/Ensemble,48,90,65.75,66.0,0.25
+1360,0,Violin I,False,48,Ensemble,Voices/Ensemble,84,90,66.0,66.125,0.125
+1361,0,Violin I,False,48,Ensemble,Voices/Ensemble,84,90,66.125,66.1875,0.0625
+1362,0,Violin I,False,48,Ensemble,Voices/Ensemble,81,90,66.1875,66.25,0.0625
+1363,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,66.25,66.3125,0.0625
+1364,0,Violin I,False,48,Ensemble,Voices/Ensemble,75,96,66.3125,66.375,0.0625
+1365,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,96,66.375,66.4375,0.0625
+1366,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,96,66.4375,66.5,0.0625
+1367,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,66.5,66.75,0.25
+1368,1,Violin II,False,48,Ensemble,Voices/Ensemble,60,90,66.75,66.875,0.125
+1369,2,Viola,False,48,Ensemble,Voices/Ensemble,57,90,66.75,66.875,0.125
+1370,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,66.75,66.875,0.125
+1371,1,Violin II,False,48,Ensemble,Voices/Ensemble,60,90,66.875,67.0,0.125
+1372,2,Viola,False,48,Ensemble,Voices/Ensemble,57,90,66.875,67.0,0.125
+1373,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,66.875,67.0,0.125
+1374,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,67.0,67.125,0.125
+1375,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,67.0,67.125,0.125
+1376,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,67.0,67.125,0.125
+1377,1,Violin II,False,48,Ensemble,Voices/Ensemble,63,90,67.125,67.25,0.125
+1378,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,67.125,67.25,0.125
+1379,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,67.125,67.25,0.125
+1380,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,67.25,67.5,0.25
+1381,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,67.25,67.5,0.25
+1382,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,67.25,67.5,0.25
+1383,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,67.5,67.625,0.125
+1384,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,67.5,67.625,0.125
+1385,3,Cello,False,48,Ensemble,Voices/Ensemble,50,90,67.5,67.625,0.125
+1386,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,90,67.625,67.75,0.125
+1387,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,67.625,67.75,0.125
+1388,3,Cello,False,48,Ensemble,Voices/Ensemble,51,90,67.625,68.0,0.375
+1389,0,Violin I,False,48,Ensemble,Voices/Ensemble,63,90,67.75,67.875,0.125
+1390,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,67.75,67.875,0.125
+1391,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,96,67.875,68.0,0.125
+1392,2,Viola,False,48,Ensemble,Voices/Ensemble,60,96,67.875,68.0,0.125
+1393,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,90,68.0,68.125,0.125
+1394,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,68.0,68.125,0.125
+1395,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,68.0,68.375,0.375
+1396,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,68.125,68.25,0.125
+1397,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,68.125,68.25,0.125
+1398,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,96,68.25,68.375,0.125
+1399,2,Viola,False,48,Ensemble,Voices/Ensemble,62,96,68.25,68.375,0.125
+1400,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,68.375,68.5,0.125
+1401,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,68.375,68.5,0.125
+1402,3,Cello,False,48,Ensemble,Voices/Ensemble,55,90,68.375,68.75,0.375
+1403,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,90,68.5,68.625,0.125
+1404,2,Viola,False,48,Ensemble,Voices/Ensemble,63,90,68.5,68.625,0.125
+1405,1,Violin II,False,48,Ensemble,Voices/Ensemble,75,96,68.625,68.75,0.125
+1406,2,Viola,False,48,Ensemble,Voices/Ensemble,63,96,68.625,68.75,0.125
+1407,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,68.75,68.875,0.125
+1408,2,Viola,False,48,Ensemble,Voices/Ensemble,63,90,68.75,68.875,0.125
+1409,3,Cello,False,48,Ensemble,Voices/Ensemble,57,90,68.75,69.125,0.375
+1410,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,90,68.875,69.0,0.125
+1411,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,68.875,69.0,0.125
+1412,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,69.0,69.125,0.125
+1413,2,Viola,False,48,Ensemble,Voices/Ensemble,60,96,69.0,69.125,0.125
+1414,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,96,69.125,69.25,0.125
+1415,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,69.125,69.375,0.25
+1416,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,69.125,69.375,0.25
+1417,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,96,69.25,69.375,0.125
+1418,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,96,69.375,69.5,0.125
+1419,0,Violin I,False,48,Ensemble,Voices/Ensemble,82,90,69.5,69.625,0.125
+1420,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,69.625,69.75,0.125
+1421,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,69.75,69.875,0.125
+1422,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,69.75,69.875,0.125
+1423,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,69.75,69.875,0.125
+1424,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,69.875,70.0,0.125
+1425,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,69.875,70.0,0.125
+1426,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,69.875,70.0,0.125
+1427,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,70.0,70.125,0.125
+1428,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,70.0,70.125,0.125
+1429,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,70.0,70.125,0.125
+1430,1,Violin II,False,48,Ensemble,Voices/Ensemble,75,90,70.125,70.25,0.125
+1431,2,Viola,False,48,Ensemble,Voices/Ensemble,72,90,70.125,70.25,0.125
+1432,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,70.125,70.25,0.125
+1433,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,70.25,70.5,0.25
+1434,1,Violin II,False,48,Ensemble,Voices/Ensemble,75,90,70.25,71.625,1.375
+1435,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,70.25,70.5,0.25
+1436,2,Viola,False,48,Ensemble,Voices/Ensemble,72,90,70.25,71.625,1.375
+1437,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,70.25,70.5,0.25
+1438,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,70.5,70.625,0.125
+1439,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,70.625,70.75,0.125
+1440,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,70.625,70.75,0.125
+1441,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,70.75,70.8125,0.0625
+1442,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,70.8125,70.875,0.0625
+1443,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,70.875,70.9375,0.0625
+1444,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,70.9375,71.0,0.0625
+1445,0,Violin I,False,48,Ensemble,Voices/Ensemble,82,90,71.0,71.125,0.125
+1446,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,71.125,71.25,0.125
+1447,1,Violin II,False,48,Ensemble,Voices/Ensemble,77,90,71.25,71.375,0.125
+1448,2,Viola,False,48,Ensemble,Voices/Ensemble,74,90,71.25,71.375,0.125
+1449,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,71.25,71.375,0.125
+1450,1,Violin II,False,48,Ensemble,Voices/Ensemble,77,90,71.375,71.5,0.125
+1451,2,Viola,False,48,Ensemble,Voices/Ensemble,74,90,71.375,71.5,0.125
+1452,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,71.375,71.5,0.125
+1453,1,Violin II,False,48,Ensemble,Voices/Ensemble,75,90,71.5,71.625,0.125
+1454,2,Viola,False,48,Ensemble,Voices/Ensemble,72,90,71.5,71.625,0.125
+1455,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,71.5,71.625,0.125
+1456,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,71.625,71.75,0.125
+1457,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,71.625,71.75,0.125
+1458,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,71.625,71.75,0.125
+1459,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,71.75,72.0,0.25
+1460,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,71.75,72.0,0.25
+1461,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,71.75,72.0,0.25
+1462,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,96,72.0,72.125,0.125
+1463,0,Violin I,False,48,Ensemble,Voices/Ensemble,78,90,72.125,72.25,0.125
+1464,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,72.25,72.375,0.125
+1465,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,96,72.375,72.5,0.125
+1466,2,Viola,False,48,Ensemble,Voices/Ensemble,69,96,72.375,72.5,0.125
+1467,3,Cello,False,48,Ensemble,Voices/Ensemble,53,96,72.375,72.5,0.125
+1468,1,Violin II,False,48,Ensemble,Voices/Ensemble,73,90,72.5,72.625,0.125
+1469,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,72.5,72.625,0.125
+1470,3,Cello,False,48,Ensemble,Voices/Ensemble,52,90,72.5,72.625,0.125
+1471,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,72.625,72.75,0.125
+1472,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,72.625,72.75,0.125
+1473,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,72.625,72.75,0.125
+1474,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,96,72.75,72.875,0.125
+1475,0,Violin I,False,48,Ensemble,Voices/Ensemble,78,90,72.875,73.0,0.125
+1476,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,73.0,73.125,0.125
+1477,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,96,73.125,73.25,0.125
+1478,2,Viola,False,48,Ensemble,Voices/Ensemble,69,96,73.125,73.25,0.125
+1479,3,Cello,False,48,Ensemble,Voices/Ensemble,53,96,73.125,73.25,0.125
+1480,1,Violin II,False,48,Ensemble,Voices/Ensemble,73,90,73.25,73.375,0.125
+1481,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,73.25,73.375,0.125
+1482,3,Cello,False,48,Ensemble,Voices/Ensemble,52,90,73.25,73.375,0.125
+1483,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,73.375,73.5,0.125
+1484,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,73.375,73.5,0.125
+1485,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,73.375,73.5,0.125
+1486,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,73.5,73.625,0.125
+1487,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,96,73.5,73.625,0.125
+1488,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,73.5,73.625,0.125
+1489,3,Cello,False,48,Ensemble,Voices/Ensemble,53,96,73.5,73.625,0.125
+1490,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,73.625,73.875,0.25
+1491,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,73.625,73.875,0.25
+1492,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,73.625,73.875,0.25
+1493,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,73.625,73.875,0.25
+1494,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,73.875,74.0,0.125
+1495,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,73.875,74.0,0.125
+1496,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,73.875,74.0,0.125
+1497,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,73.875,74.0,0.125
+1498,0,Violin I,False,48,Ensemble,Voices/Ensemble,61,90,74.0,74.25,0.25
+1499,1,Violin II,False,48,Ensemble,Voices/Ensemble,61,90,74.0,74.25,0.25
+1500,2,Viola,False,48,Ensemble,Voices/Ensemble,61,90,74.0,74.25,0.25
+1501,3,Cello,False,48,Ensemble,Voices/Ensemble,49,90,74.0,74.25,0.25
+1502,0,Violin I,False,48,Ensemble,Voices/Ensemble,58,90,74.25,74.375,0.125
+1503,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,74.25,74.375,0.125
+1504,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,74.25,74.375,0.125
+1505,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,74.25,74.375,0.125
+1506,0,Violin I,False,48,Ensemble,Voices/Ensemble,66,90,74.375,74.5,0.125
+1507,1,Violin II,False,48,Ensemble,Voices/Ensemble,66,90,74.375,74.5,0.125
+1508,2,Viola,False,48,Ensemble,Voices/Ensemble,66,90,74.375,74.5,0.125
+1509,3,Cello,False,48,Ensemble,Voices/Ensemble,54,90,74.375,74.5,0.125
+1510,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,74.5,74.625,0.125
+1511,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,74.5,74.625,0.125
+1512,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,74.5,74.625,0.125
+1513,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,74.5,74.625,0.125
+1514,0,Violin I,False,48,Ensemble,Voices/Ensemble,64,96,74.625,74.75,0.125
+1515,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,96,74.625,74.75,0.125
+1516,2,Viola,False,48,Ensemble,Voices/Ensemble,64,96,74.625,74.75,0.125
+1517,3,Cello,False,48,Ensemble,Voices/Ensemble,52,96,74.625,74.75,0.125
+1518,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,74.75,75.0,0.25
+1519,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,74.75,75.0,0.25
+1520,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,74.75,75.0,0.25
+1521,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,74.75,75.0,0.25
+1522,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,75.0,75.125,0.125
+1523,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,90,75.0,75.125,0.125
+1524,2,Viola,False,48,Ensemble,Voices/Ensemble,61,90,75.0,75.125,0.125
+1525,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,75.125,75.25,0.125
+1526,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,75.125,75.375,0.25
+1527,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,75.125,75.375,0.25
+1528,3,Cello,False,48,Ensemble,Voices/Ensemble,41,90,75.125,75.375,0.25
+1529,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,75.25,75.375,0.125
+1530,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,75.375,75.5,0.125
+1531,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,90,75.375,75.5,0.125
+1532,2,Viola,False,48,Ensemble,Voices/Ensemble,61,90,75.375,75.5,0.125
+1533,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,75.5,75.625,0.125
+1534,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,75.5,75.75,0.25
+1535,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,75.5,75.75,0.25
+1536,3,Cello,False,48,Ensemble,Voices/Ensemble,41,90,75.5,75.75,0.25
+1537,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,75.625,75.75,0.125
+1538,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,75.75,75.875,0.125
+1539,1,Violin II,False,48,Ensemble,Voices/Ensemble,64,90,75.75,75.875,0.125
+1540,2,Viola,False,48,Ensemble,Voices/Ensemble,61,90,75.75,75.875,0.125
+1541,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,75.875,76.125,0.25
+1542,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,75.875,76.125,0.25
+1543,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,75.875,76.125,0.25
+1544,3,Cello,False,48,Ensemble,Voices/Ensemble,41,90,75.875,76.125,0.25
+1545,0,Violin I,False,48,Ensemble,Voices/Ensemble,58,90,76.5,76.625,0.125
+1546,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,76.5,76.625,0.125
+1547,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,76.5,76.625,0.125
+1548,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,76.5,76.625,0.125
+1549,0,Violin I,False,48,Ensemble,Voices/Ensemble,58,90,76.625,76.875,0.25
+1550,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,76.625,76.875,0.25
+1551,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,76.625,76.875,0.25
+1552,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,76.625,76.875,0.25
+1553,0,Violin I,False,48,Ensemble,Voices/Ensemble,62,90,76.875,77.0,0.125
+1554,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,76.875,77.0,0.125
+1555,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,76.875,77.0,0.125
+1556,3,Cello,False,48,Ensemble,Voices/Ensemble,50,90,76.875,77.0,0.125
+1557,0,Violin I,False,48,Ensemble,Voices/Ensemble,62,90,77.0,77.25,0.25
+1558,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,77.0,77.25,0.25
+1559,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,77.0,77.25,0.25
+1560,3,Cello,False,48,Ensemble,Voices/Ensemble,50,90,77.0,77.25,0.25
+1561,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,77.25,77.375,0.125
+1562,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,77.25,77.375,0.125
+1563,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,77.25,77.375,0.125
+1564,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,77.25,77.375,0.125
+1565,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,77.375,77.625,0.25
+1566,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,77.375,77.625,0.25
+1567,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,77.375,77.625,0.25
+1568,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,77.375,77.625,0.25
+1569,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,77.625,77.75,0.125
+1570,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,77.625,77.75,0.125
+1571,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,77.625,77.75,0.125
+1572,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,77.625,77.75,0.125
+1573,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,77.75,78.0,0.25
+1574,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,77.75,78.0,0.25
+1575,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,77.75,78.0,0.25
+1576,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,77.75,78.0,0.25
+1577,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,78.0,78.125,0.125
+1578,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,78.0,78.125,0.125
+1579,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,78.125,78.25,0.125
+1580,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,78.125,78.375,0.25
+1581,0,Violin I,False,48,Ensemble,Voices/Ensemble,82,90,78.25,78.375,0.125
+1582,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,96,78.375,78.5,0.125
+1583,1,Violin II,False,48,Ensemble,Voices/Ensemble,75,90,78.375,78.5,0.125
+1584,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,78.5,78.75,0.25
+1585,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,78.5,78.75,0.25
+1586,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,78.75,78.875,0.125
+1587,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,78.75,78.875,0.125
+1588,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,78.75,78.875,0.125
+1589,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,78.875,79.0,0.125
+1590,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,78.875,79.0,0.125
+1591,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,78.875,79.0,0.125
+1592,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,79.0,79.125,0.125
+1593,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,79.0,79.125,0.125
+1594,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,79.0,79.125,0.125
+1595,1,Violin II,False,48,Ensemble,Voices/Ensemble,75,90,79.125,79.25,0.125
+1596,2,Viola,False,48,Ensemble,Voices/Ensemble,72,90,79.125,79.25,0.125
+1597,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,79.125,79.25,0.125
+1598,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,79.25,79.5,0.25
+1599,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,79.25,79.5,0.25
+1600,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,79.25,79.5,0.25
+1601,0,Violin I,False,48,Ensemble,Voices/Ensemble,57,90,79.5,79.625,0.125
+1602,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,79.5,79.625,0.125
+1603,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,79.5,79.625,0.125
+1604,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,79.5,79.625,0.125
+1605,0,Violin I,False,48,Ensemble,Voices/Ensemble,58,90,79.625,79.875,0.25
+1606,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,79.625,79.875,0.25
+1607,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,79.625,79.875,0.25
+1608,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,79.625,79.875,0.25
+1609,0,Violin I,False,48,Ensemble,Voices/Ensemble,63,90,79.875,80.0,0.125
+1610,1,Violin II,False,48,Ensemble,Voices/Ensemble,63,90,79.875,80.0,0.125
+1611,2,Viola,False,48,Ensemble,Voices/Ensemble,63,90,79.875,80.0,0.125
+1612,3,Cello,False,48,Ensemble,Voices/Ensemble,51,90,79.875,80.0,0.125
+1613,0,Violin I,False,48,Ensemble,Voices/Ensemble,63,90,80.0,80.25,0.25
+1614,1,Violin II,False,48,Ensemble,Voices/Ensemble,63,90,80.0,80.25,0.25
+1615,2,Viola,False,48,Ensemble,Voices/Ensemble,63,90,80.0,80.25,0.25
+1616,3,Cello,False,48,Ensemble,Voices/Ensemble,51,90,80.0,80.25,0.25
+1617,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,90,80.25,80.375,0.125
+1618,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,90,80.25,80.375,0.125
+1619,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,80.25,80.375,0.125
+1620,3,Cello,False,48,Ensemble,Voices/Ensemble,55,90,80.25,80.375,0.125
+1621,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,90,80.375,80.625,0.25
+1622,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,90,80.375,80.625,0.25
+1623,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,80.375,80.625,0.25
+1624,3,Cello,False,48,Ensemble,Voices/Ensemble,55,90,80.375,80.625,0.25
+1625,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,80.625,80.75,0.125
+1626,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,80.625,80.75,0.125
+1627,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,80.625,80.75,0.125
+1628,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,80.625,80.75,0.125
+1629,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,80.75,81.0,0.25
+1630,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,80.75,81.0,0.25
+1631,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,80.75,81.0,0.25
+1632,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,80.75,81.0,0.25
+1633,1,Violin II,False,48,Ensemble,Voices/Ensemble,75,90,81.0,81.125,0.125
+1634,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,81.125,81.25,0.125
+1635,1,Violin II,False,48,Ensemble,Voices/Ensemble,75,90,81.125,81.25,0.125
+1636,0,Violin I,False,48,Ensemble,Voices/Ensemble,82,90,81.25,81.375,0.125
+1637,1,Violin II,False,48,Ensemble,Voices/Ensemble,79,90,81.25,81.375,0.125
+1638,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,96,81.375,81.5,0.125
+1639,1,Violin II,False,48,Ensemble,Voices/Ensemble,75,96,81.375,81.5,0.125
+1640,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,81.5,81.75,0.25
+1641,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,81.5,81.75,0.25
+1642,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,81.75,81.875,0.125
+1643,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,81.75,81.875,0.125
+1644,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,81.875,82.0,0.125
+1645,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,81.875,82.0,0.125
+1646,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,81.875,82.0,0.125
+1647,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,82.0,82.125,0.125
+1648,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,82.0,82.125,0.125
+1649,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,82.0,82.125,0.125
+1650,1,Violin II,False,48,Ensemble,Voices/Ensemble,75,90,82.125,82.25,0.125
+1651,2,Viola,False,48,Ensemble,Voices/Ensemble,72,90,82.125,82.25,0.125
+1652,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,82.125,82.25,0.125
+1653,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,82.25,82.5,0.25
+1654,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,82.25,82.5,0.25
+1655,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,82.25,82.5,0.25
+1656,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,90,82.5,82.625,0.125
+1657,0,Violin I,False,48,Ensemble,Voices/Ensemble,82,90,82.625,82.75,0.125
+1658,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,82.625,83.0,0.375
+1659,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,82.625,83.0,0.375
+1660,3,Cello,False,48,Ensemble,Voices/Ensemble,60,90,82.625,83.0,0.375
+1661,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,82.75,82.875,0.125
+1662,0,Violin I,False,48,Ensemble,Voices/Ensemble,76,96,82.875,83.0,0.125
+1663,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,83.0,83.125,0.125
+1664,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,90,83.0,83.375,0.375
+1665,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,83.0,83.375,0.375
+1666,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,83.0,83.375,0.375
+1667,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,83.125,83.25,0.125
+1668,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,96,83.25,83.375,0.125
+1669,0,Violin I,False,48,Ensemble,Voices/Ensemble,80,90,83.375,83.5,0.125
+1670,1,Violin II,False,48,Ensemble,Voices/Ensemble,68,90,83.375,83.75,0.375
+1671,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,83.375,83.75,0.375
+1672,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,83.375,83.75,0.375
+1673,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,83.5,83.625,0.125
+1674,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,96,83.625,83.75,0.125
+1675,0,Violin I,False,48,Ensemble,Voices/Ensemble,75,90,83.75,83.875,0.125
+1676,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,90,83.75,84.125,0.375
+1677,2,Viola,False,48,Ensemble,Voices/Ensemble,63,90,83.75,84.125,0.375
+1678,3,Cello,False,48,Ensemble,Voices/Ensemble,51,90,83.75,84.125,0.375
+1679,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,83.875,84.0,0.125
+1680,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,84.0,84.125,0.125
+1681,0,Violin I,False,48,Ensemble,Voices/Ensemble,79,90,84.125,84.25,0.125
+1682,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,90,84.125,84.25,0.125
+1683,2,Viola,False,48,Ensemble,Voices/Ensemble,75,90,84.125,84.5,0.375
+1684,3,Cello,False,48,Ensemble,Voices/Ensemble,63,90,84.125,84.5,0.375
+1685,0,Violin I,False,48,Ensemble,Voices/Ensemble,75,90,84.25,84.375,0.125
+1686,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,84.25,84.375,0.125
+1687,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,96,84.375,84.5,0.125
+1688,1,Violin II,False,48,Ensemble,Voices/Ensemble,75,96,84.375,84.5,0.125
+1689,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,84.5,84.625,0.125
+1690,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,84.5,84.625,0.125
+1691,2,Viola,False,48,Ensemble,Voices/Ensemble,74,90,84.5,84.875,0.375
+1692,3,Cello,False,48,Ensemble,Voices/Ensemble,62,90,84.5,84.875,0.375
+1693,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,90,84.625,84.75,0.125
+1694,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,84.625,84.75,0.125
+1695,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,84.75,84.875,0.125
+1696,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,96,84.75,84.875,0.125
+1697,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,84.875,85.0,0.125
+1698,1,Violin II,False,48,Ensemble,Voices/Ensemble,63,90,84.875,85.0,0.125
+1699,2,Viola,False,48,Ensemble,Voices/Ensemble,72,90,84.875,85.125,0.25
+1700,3,Cello,False,48,Ensemble,Voices/Ensemble,60,90,84.875,85.125,0.25
+1701,0,Violin I,False,48,Ensemble,Voices/Ensemble,75,90,85.0,85.125,0.125
+1702,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,90,85.0,85.125,0.125
+1703,0,Violin I,False,48,Ensemble,Voices/Ensemble,75,90,85.125,85.25,0.125
+1704,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,90,85.125,85.25,0.125
+1705,2,Viola,False,48,Ensemble,Voices/Ensemble,72,90,85.125,85.25,0.125
+1706,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,85.125,85.25,0.125
+1707,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,90,85.25,85.375,0.125
+1708,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,85.25,85.5,0.25
+1709,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,85.25,85.5,0.25
+1710,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,85.25,85.5,0.25
+1711,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,85.375,85.5,0.125
+1712,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,96,85.5,85.625,0.125
+1713,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,85.5,85.625,0.125
+1714,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,96,85.625,85.75,0.125
+1715,1,Violin II,False,48,Ensemble,Voices/Ensemble,63,96,85.625,85.75,0.125
+1716,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,90,85.75,85.875,0.125
+1717,1,Violin II,False,48,Ensemble,Voices/Ensemble,63,90,85.75,85.875,0.125
+1718,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,85.875,86.0,0.125
+1719,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,85.875,86.0,0.125
+1720,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,86.0,86.125,0.125
+1721,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,96,86.0,86.125,0.125
+1722,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,86.125,86.25,0.125
+1723,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,90,86.125,86.25,0.125
+1724,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,86.25,86.375,0.125
+1725,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,90,86.25,86.375,0.125
+1726,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,96,86.375,86.5,0.125
+1727,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,96,86.375,86.5,0.125
+1728,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,90,86.5,86.625,0.125
+1729,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,86.5,86.625,0.125
+1730,0,Violin I,False,48,Ensemble,Voices/Ensemble,75,90,86.625,86.75,0.125
+1731,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,86.625,86.75,0.125
+1732,0,Violin I,False,48,Ensemble,Voices/Ensemble,77,90,86.75,87.0,0.25
+1733,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,86.75,87.0,0.25
+1734,0,Violin I,False,48,Ensemble,Voices/Ensemble,75,90,87.125,87.1875,0.0625
+1735,1,Violin II,False,48,Ensemble,Voices/Ensemble,57,96,87.125,87.25,0.125
+1736,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,87.125,87.25,0.125
+1737,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,87.125,87.25,0.125
+1738,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,87.1875,87.25,0.0625
+1739,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,87.25,87.3125,0.0625
+1740,1,Violin II,False,48,Ensemble,Voices/Ensemble,57,96,87.25,87.375,0.125
+1741,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,87.25,87.375,0.125
+1742,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,87.25,87.375,0.125
+1743,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,96,87.3125,87.375,0.0625
+1744,0,Violin I,False,48,Ensemble,Voices/Ensemble,63,96,87.375,87.4375,0.0625
+1745,1,Violin II,False,48,Ensemble,Voices/Ensemble,57,96,87.375,87.5,0.125
+1746,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,87.375,87.5,0.125
+1747,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,87.375,87.5,0.125
+1748,0,Violin I,False,48,Ensemble,Voices/Ensemble,60,96,87.4375,87.5,0.0625
+1749,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,87.5,87.625,0.125
+1750,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,87.5,87.625,0.125
+1751,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,87.5,87.875,0.375
+1752,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,87.625,87.6875,0.0625
+1753,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,87.625,87.75,0.125
+1754,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,87.6875,87.75,0.0625
+1755,1,Violin II,False,48,Ensemble,Voices/Ensemble,60,90,87.75,87.8125,0.0625
+1756,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,87.75,87.875,0.125
+1757,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,87.8125,87.875,0.0625
+1758,0,Violin I,False,48,Ensemble,Voices/Ensemble,75,90,87.875,87.9375,0.0625
+1759,1,Violin II,False,48,Ensemble,Voices/Ensemble,57,90,87.875,88.25,0.375
+1760,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,87.875,88.0,0.125
+1761,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,87.875,88.0,0.125
+1762,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,87.9375,88.0,0.0625
+1763,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,88.0,88.0625,0.0625
+1764,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,88.0,88.125,0.125
+1765,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,88.0,88.125,0.125
+1766,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,96,88.0625,88.125,0.0625
+1767,0,Violin I,False,48,Ensemble,Voices/Ensemble,63,96,88.125,88.1875,0.0625
+1768,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,88.125,88.25,0.125
+1769,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,88.125,88.25,0.125
+1770,0,Violin I,False,48,Ensemble,Voices/Ensemble,60,96,88.1875,88.25,0.0625
+1771,0,Violin I,False,48,Ensemble,Voices/Ensemble,58,90,88.25,88.5,0.25
+1772,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,88.25,88.375,0.125
+1773,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,88.25,88.375,0.125
+1774,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,88.25,88.375,0.125
+1775,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,88.375,88.4375,0.0625
+1776,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,88.375,88.5,0.125
+1777,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,88.375,88.5,0.125
+1778,1,Violin II,False,48,Ensemble,Voices/Ensemble,62,90,88.4375,88.5,0.0625
+1779,1,Violin II,False,48,Ensemble,Voices/Ensemble,60,90,88.5,88.5625,0.0625
+1780,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,88.5,88.625,0.125
+1781,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,88.5,88.625,0.125
+1782,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,88.5625,88.625,0.0625
+1783,0,Violin I,False,48,Ensemble,Voices/Ensemble,75,90,88.625,88.6875,0.0625
+1784,1,Violin II,False,48,Ensemble,Voices/Ensemble,57,90,88.625,89.0,0.375
+1785,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,88.625,88.75,0.125
+1786,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,88.625,88.75,0.125
+1787,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,88.6875,88.75,0.0625
+1788,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,88.75,88.8125,0.0625
+1789,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,88.75,88.875,0.125
+1790,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,88.75,88.875,0.125
+1791,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,96,88.8125,88.875,0.0625
+1792,0,Violin I,False,48,Ensemble,Voices/Ensemble,63,96,88.875,88.9375,0.0625
+1793,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,88.875,89.0,0.125
+1794,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,88.875,89.0,0.125
+1795,0,Violin I,False,48,Ensemble,Voices/Ensemble,60,96,88.9375,89.0,0.0625
+1796,0,Violin I,False,48,Ensemble,Voices/Ensemble,58,90,89.0,89.0625,0.0625
+1797,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,89.0,89.375,0.375
+1798,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,89.0,89.125,0.125
+1799,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,89.0,89.375,0.375
+1800,0,Violin I,False,48,Ensemble,Voices/Ensemble,62,90,89.0625,89.125,0.0625
+1801,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,89.125,89.1875,0.0625
+1802,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,89.125,89.25,0.125
+1803,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,96,89.1875,89.25,0.0625
+1804,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,89.25,89.3125,0.0625
+1805,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,89.25,89.375,0.125
+1806,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,96,89.3125,89.375,0.0625
+1807,0,Violin I,False,48,Ensemble,Voices/Ensemble,75,90,89.375,89.4375,0.0625
+1808,1,Violin II,False,48,Ensemble,Voices/Ensemble,57,90,89.375,89.75,0.375
+1809,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,89.375,89.5,0.125
+1810,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,89.375,89.5,0.125
+1811,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,89.4375,89.5,0.0625
+1812,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,89.5,89.5625,0.0625
+1813,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,89.5,89.625,0.125
+1814,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,89.5,89.625,0.125
+1815,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,96,89.5625,89.625,0.0625
+1816,0,Violin I,False,48,Ensemble,Voices/Ensemble,63,96,89.625,89.6875,0.0625
+1817,2,Viola,False,48,Ensemble,Voices/Ensemble,53,90,89.625,89.75,0.125
+1818,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,89.625,89.75,0.125
+1819,0,Violin I,False,48,Ensemble,Voices/Ensemble,60,96,89.6875,89.75,0.0625
+1820,0,Violin I,False,48,Ensemble,Voices/Ensemble,58,90,89.75,90.0,0.25
+1821,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,89.75,90.0,0.25
+1822,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,89.75,90.0,0.25
+1823,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,89.75,90.0,0.25
+1824,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,90,90.0,90.125,0.125
+1825,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,90,90.0,90.125,0.125
+1826,2,Viola,False,48,Ensemble,Voices/Ensemble,65,90,90.0,90.125,0.125
+1827,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,90.0,90.125,0.125
+1828,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,96,90.125,90.25,0.125
+1829,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,96,90.125,90.25,0.125
+1830,2,Viola,False,48,Ensemble,Voices/Ensemble,67,96,90.125,90.25,0.125
+1831,3,Cello,False,48,Ensemble,Voices/Ensemble,55,96,90.125,90.25,0.125
+1832,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,90,90.25,90.375,0.125
+1833,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,90,90.25,90.375,0.125
+1834,2,Viola,False,48,Ensemble,Voices/Ensemble,67,90,90.25,90.375,0.125
+1835,3,Cello,False,48,Ensemble,Voices/Ensemble,55,90,90.25,90.375,0.125
+1836,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,90,90.375,90.5,0.125
+1837,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,90,90.375,90.5,0.125
+1838,2,Viola,False,48,Ensemble,Voices/Ensemble,69,90,90.375,90.5,0.125
+1839,3,Cello,False,48,Ensemble,Voices/Ensemble,57,90,90.375,90.5,0.125
+1840,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,90.5,90.625,0.125
+1841,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,90.5,90.625,0.125
+1842,2,Viola,False,48,Ensemble,Voices/Ensemble,70,90,90.5,90.625,0.125
+1843,3,Cello,False,48,Ensemble,Voices/Ensemble,58,90,90.5,90.625,0.125
+1844,0,Violin I,False,48,Ensemble,Voices/Ensemble,74,90,90.625,90.75,0.125
+1845,1,Violin II,False,48,Ensemble,Voices/Ensemble,74,90,90.625,90.75,0.125
+1846,2,Viola,False,48,Ensemble,Voices/Ensemble,74,90,90.625,90.75,0.125
+1847,3,Cello,False,48,Ensemble,Voices/Ensemble,62,90,90.625,90.75,0.125
+1848,0,Violin I,False,48,Ensemble,Voices/Ensemble,65,96,90.75,90.875,0.125
+1849,1,Violin II,False,48,Ensemble,Voices/Ensemble,65,96,90.75,90.875,0.125
+1850,2,Viola,False,48,Ensemble,Voices/Ensemble,62,96,90.75,90.875,0.125
+1851,3,Cello,False,48,Ensemble,Voices/Ensemble,50,96,90.75,90.875,0.125
+1852,0,Violin I,False,48,Ensemble,Voices/Ensemble,67,90,90.875,91.0,0.125
+1853,1,Violin II,False,48,Ensemble,Voices/Ensemble,67,90,90.875,91.0,0.125
+1854,2,Viola,False,48,Ensemble,Voices/Ensemble,63,90,90.875,91.125,0.25
+1855,3,Cello,False,48,Ensemble,Voices/Ensemble,51,90,90.875,91.125,0.25
+1856,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,91.0,91.125,0.125
+1857,1,Violin II,False,48,Ensemble,Voices/Ensemble,72,90,91.0,91.125,0.125
+1858,0,Violin I,False,48,Ensemble,Voices/Ensemble,69,96,91.125,91.25,0.125
+1859,1,Violin II,False,48,Ensemble,Voices/Ensemble,69,96,91.125,91.25,0.125
+1860,2,Viola,False,48,Ensemble,Voices/Ensemble,60,90,91.125,91.25,0.125
+1861,3,Cello,False,48,Ensemble,Voices/Ensemble,53,90,91.125,91.25,0.125
+1862,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,91.25,91.375,0.125
+1863,1,Violin II,False,48,Ensemble,Voices/Ensemble,70,90,91.25,91.375,0.125
+1864,2,Viola,False,48,Ensemble,Voices/Ensemble,62,90,91.25,91.375,0.125
+1865,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,91.25,91.375,0.125
+1866,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,91.5,91.625,0.125
+1867,1,Violin II,False,48,Ensemble,Voices/Ensemble,57,90,91.5,91.625,0.125
+1868,2,Viola,False,48,Ensemble,Voices/Ensemble,53,90,91.5,91.625,0.125
+1869,3,Cello,False,48,Ensemble,Voices/Ensemble,41,90,91.5,91.625,0.125
+1870,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,91.625,91.75,0.125
+1871,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,91.625,91.75,0.125
+1872,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,91.625,91.75,0.125
+1873,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,91.625,91.75,0.125
+1874,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,91.875,92.0,0.125
+1875,1,Violin II,False,48,Ensemble,Voices/Ensemble,57,90,91.875,92.0,0.125
+1876,2,Viola,False,48,Ensemble,Voices/Ensemble,53,90,91.875,92.0,0.125
+1877,3,Cello,False,48,Ensemble,Voices/Ensemble,41,90,91.875,92.0,0.125
+1878,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,92.0,92.125,0.125
+1879,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,96,92.0,92.125,0.125
+1880,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,92.0,92.25,0.25
+1881,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,92.0,92.25,0.25
+1882,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,96,92.125,92.25,0.125
+1883,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,96,92.125,92.25,0.125
+1884,0,Violin I,False,48,Ensemble,Voices/Ensemble,72,90,92.25,92.375,0.125
+1885,1,Violin II,False,48,Ensemble,Voices/Ensemble,57,90,92.25,92.375,0.125
+1886,2,Viola,False,48,Ensemble,Voices/Ensemble,53,90,92.25,92.375,0.125
+1887,3,Cello,False,48,Ensemble,Voices/Ensemble,41,90,92.25,92.375,0.125
+1888,0,Violin I,False,48,Ensemble,Voices/Ensemble,70,90,92.375,92.625,0.25
+1889,1,Violin II,False,48,Ensemble,Voices/Ensemble,58,90,92.375,92.625,0.25
+1890,2,Viola,False,48,Ensemble,Voices/Ensemble,58,90,92.375,92.625,0.25
+1891,3,Cello,False,48,Ensemble,Voices/Ensemble,46,90,92.375,92.625,0.25

@@ -1,0 +1,26 @@
+{
+  "input_midi": "data\\corpus_period_dataset\\midis\\haydn__opus1no1__movement2_mxl.mid",
+  "n_notes": 1040,
+  "n_nodes": 1040,
+  "n_edges": 2694,
+  "window_count": 111,
+  "overlap_threshold": 0.2,
+  "near_onset_seconds": 0.03,
+  "window_seconds": 4.0,
+  "hop_seconds": 2.0,
+  "segmentation_method": "pelt",
+  "top_orchestration_families": {
+    "Voices/Ensemble": 1040
+  },
+  "artifacts": {
+    "nodes_csv": "outputs\\corpus_graph_dataset\\haydn__opus1no1__movement2_mxl\\note_nodes.csv",
+    "edges_csv": "outputs\\corpus_graph_dataset\\haydn__opus1no1__movement2_mxl\\note_edges.csv",
+    "graphml": "outputs\\corpus_graph_dataset\\haydn__opus1no1__movement2_mxl\\temporal_graph.graphml",
+    "window_features_csv": "outputs\\corpus_graph_dataset\\haydn__opus1no1__movement2_mxl\\window_features.csv",
+    "family_window_features_csv": "outputs\\corpus_graph_dataset\\haydn__opus1no1__movement2_mxl\\family_window_features.csv",
+    "segmentation_json": "outputs\\corpus_graph_dataset\\haydn__opus1no1__movement2_mxl\\segmentation.json",
+    "boundaries_by_family_json": "outputs\\corpus_graph_dataset\\haydn__opus1no1__movement2_mxl\\boundaries_by_family.json",
+    "trend_plot": "outputs\\corpus_graph_dataset\\haydn__opus1no1__movement2_mxl\\temporal_graph_trends.png",
+    "family_plot": "outputs\\corpus_graph_dataset\\haydn__opus1no1__movement2_mxl\\family_boundaries.png"
+  }
+}
