@@ -1,0 +1,12 @@
+piece_id,period,composer_name,canonical_composer,split,n_segments,n_unique_clusters,recurrent_segment_fraction,recurrence_pair_count,recurrence_density,dominant_cluster_share,cluster_entropy,adjacent_same_cluster_rate,mean_pair_lag_segments,median_pair_lag_segments,mean_pair_lag_seconds,median_pair_lag_seconds,mean_return_lag_segments,mean_return_lag_seconds
+corpus__bach__bwv101_7_mxl,Baroque,Johann Sebastian Bach,Johann Sebastian Bach,train_in_domain,2,1,1.0,1,1.0,1.0,-0.0,1.0,10.0,10.0,20.0,20.0,10.0,20.0
+corpus__bach__bwv102_7_mxl,Baroque,Johann Sebastian Bach,Johann Sebastian Bach,train_in_domain,2,1,1.0,1,1.0,1.0,-0.0,1.0,10.0,10.0,20.0,20.0,10.0,20.0
+corpus__bach__bwv10_7_mxl,Baroque,Johann Sebastian Bach,Johann Sebastian Bach,train_in_domain,2,2,0.0,0,0.0,0.5,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+corpus__bach__bwv1_6_mxl,Baroque,Johann Sebastian Bach,Johann Sebastian Bach,val_in_domain,3,1,1.0,3,1.0,1.0,-0.0,1.0,20.0,16.0,40.0,32.0,15.0,30.0
+corpus__monteverdi__madrigal_3_10_mxl,Baroque,Claudio Monteverdi,Claudio Monteverdi,val_in_domain,7,3,0.8571428571428571,6,0.2857142857142857,0.42857142857142855,1.4488156357251847,0.16666666666666666,37.666666666666664,29.5,75.33333333333333,59.0,28.25,56.5
+corpus__monteverdi__madrigal_3_11_mxl,Baroque,Claudio Monteverdi,Claudio Monteverdi,train_in_domain,6,3,0.8333333333333334,4,0.26666666666666666,0.5,1.4591479170272448,0.2,40.75,34.0,81.5,68.0,41.0,82.0
+corpus__monteverdi__madrigal_3_12_mxl,Baroque,Claudio Monteverdi,Claudio Monteverdi,train_in_domain,6,3,0.8333333333333334,4,0.26666666666666666,0.5,1.4591479170272448,0.2,69.75,74.5,139.5,149.0,54.0,108.0
+corpus__monteverdi__madrigal_3_1_mxl,Baroque,Claudio Monteverdi,Claudio Monteverdi,train_in_domain,6,1,1.0,15,1.0,1.0,-0.0,1.0,43.666666666666664,39.0,87.33333333333333,78.0,20.0,40.0
+corpus__schoenberg__opus19__movement2_mxl,TwentiethCentury,Arnold Schoenberg,Arnold Schoenberg,transfer_TwentiethCentury,2,1,1.0,1,1.0,1.0,-0.0,1.0,7.0,7.0,14.0,14.0,7.0,14.0
+corpus__schoenberg__opus19__movement6_mxl,TwentiethCentury,Arnold Schoenberg,Arnold Schoenberg,transfer_TwentiethCentury,2,1,1.0,1,1.0,1.0,-0.0,1.0,8.0,8.0,16.0,16.0,8.0,16.0
+corpus__webern__dormi_jesu_op16_no2_mxl,TwentiethCentury,Anton Webern,Anton Webern,transfer_TwentiethCentury,2,1,1.0,1,1.0,1.0,-0.0,1.0,11.0,11.0,22.0,22.0,11.0,22.0

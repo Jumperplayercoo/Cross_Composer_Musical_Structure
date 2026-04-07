@@ -1,0 +1,41 @@
+segment_id,piece_id,period,split,composer_name,canonical_composer,level,family,window_start,window_end,start_seconds,end_seconds,n_windows,pca_x,pca_y
+corpus__bach__bwv101_7_mxl::ensemble::000,corpus__bach__bwv101_7_mxl,Baroque,train_in_domain,Johann Sebastian Bach,Johann Sebastian Bach,ensemble,,0,9,0.0,22.0,10,-0.44809356,0.57010823
+corpus__bach__bwv101_7_mxl::ensemble::001,corpus__bach__bwv101_7_mxl,Baroque,train_in_domain,Johann Sebastian Bach,Johann Sebastian Bach,ensemble,,10,10,20.0,24.0,1,-0.94209695,-0.015486408
+corpus__bach__bwv102_7_mxl::ensemble::000,corpus__bach__bwv102_7_mxl,Baroque,train_in_domain,Johann Sebastian Bach,Johann Sebastian Bach,ensemble,,0,9,0.0,22.0,10,-0.600986,0.578625
+corpus__bach__bwv102_7_mxl::ensemble::001,corpus__bach__bwv102_7_mxl,Baroque,train_in_domain,Johann Sebastian Bach,Johann Sebastian Bach,ensemble,,10,10,20.0,24.0,1,-0.9350664,0.019891981
+corpus__bach__bwv10_7_mxl::ensemble::000,corpus__bach__bwv10_7_mxl,Baroque,train_in_domain,Johann Sebastian Bach,Johann Sebastian Bach,ensemble,,0,19,0.0,42.0,20,-0.13389495,-0.31895462
+corpus__bach__bwv10_7_mxl::ensemble::001,corpus__bach__bwv10_7_mxl,Baroque,train_in_domain,Johann Sebastian Bach,Johann Sebastian Bach,ensemble,,20,20,40.0,44.0,1,0.3656663,-0.20710465
+corpus__bach__bwv1_6_mxl::ensemble::000,corpus__bach__bwv1_6_mxl,Baroque,val_in_domain,Johann Sebastian Bach,Johann Sebastian Bach,ensemble,,0,15,0.0,34.0,16,-0.45457697,0.61859214
+corpus__bach__bwv1_6_mxl::ensemble::001,corpus__bach__bwv1_6_mxl,Baroque,val_in_domain,Johann Sebastian Bach,Johann Sebastian Bach,ensemble,,16,29,32.0,62.0,14,-0.67770934,0.49617943
+corpus__bach__bwv1_6_mxl::ensemble::002,corpus__bach__bwv1_6_mxl,Baroque,val_in_domain,Johann Sebastian Bach,Johann Sebastian Bach,ensemble,,30,30,60.0,64.0,1,-0.9065562,0.05420191
+corpus__monteverdi__madrigal_3_10_mxl::ensemble::000,corpus__monteverdi__madrigal_3_10_mxl,Baroque,val_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,0,6,0.0,16.0,7,0.42249474,-0.6363624
+corpus__monteverdi__madrigal_3_10_mxl::ensemble::001,corpus__monteverdi__madrigal_3_10_mxl,Baroque,val_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,7,18,14.0,40.0,12,0.18518317,0.43180695
+corpus__monteverdi__madrigal_3_10_mxl::ensemble::002,corpus__monteverdi__madrigal_3_10_mxl,Baroque,val_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,19,26,38.0,56.0,8,0.27284294,-0.63371295
+corpus__monteverdi__madrigal_3_10_mxl::ensemble::003,corpus__monteverdi__madrigal_3_10_mxl,Baroque,val_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,27,38,54.0,80.0,12,0.4849572,-0.033579703
+corpus__monteverdi__madrigal_3_10_mxl::ensemble::004,corpus__monteverdi__madrigal_3_10_mxl,Baroque,val_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,39,50,78.0,104.0,12,-0.28239495,-0.7285362
+corpus__monteverdi__madrigal_3_10_mxl::ensemble::005,corpus__monteverdi__madrigal_3_10_mxl,Baroque,val_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,51,80,102.0,164.0,30,-0.22372167,-0.2713915
+corpus__monteverdi__madrigal_3_10_mxl::ensemble::006,corpus__monteverdi__madrigal_3_10_mxl,Baroque,val_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,81,81,162.0,166.0,1,0.50516003,-0.0036349925
+corpus__monteverdi__madrigal_3_11_mxl::ensemble::000,corpus__monteverdi__madrigal_3_11_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,0,18,0.0,40.0,19,0.26191908,-0.33883646
+corpus__monteverdi__madrigal_3_11_mxl::ensemble::001,corpus__monteverdi__madrigal_3_11_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,19,34,38.0,72.0,16,0.046176516,0.08176282
+corpus__monteverdi__madrigal_3_11_mxl::ensemble::002,corpus__monteverdi__madrigal_3_11_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,35,46,70.0,96.0,12,0.07468728,0.19043417
+corpus__monteverdi__madrigal_3_11_mxl::ensemble::003,corpus__monteverdi__madrigal_3_11_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,47,58,94.0,120.0,12,-0.107966624,0.05659745
+corpus__monteverdi__madrigal_3_11_mxl::ensemble::004,corpus__monteverdi__madrigal_3_11_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,59,82,118.0,168.0,24,-0.003002813,-0.004961491
+corpus__monteverdi__madrigal_3_11_mxl::ensemble::005,corpus__monteverdi__madrigal_3_11_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,83,83,166.0,170.0,1,0.45999357,0.0064562187
+corpus__monteverdi__madrigal_3_12_mxl::ensemble::000,corpus__monteverdi__madrigal_3_12_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,0,23,0.0,50.0,24,0.5229242,-0.3776787
+corpus__monteverdi__madrigal_3_12_mxl::ensemble::001,corpus__monteverdi__madrigal_3_12_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,24,38,48.0,80.0,15,-0.16528663,-0.13423276
+corpus__monteverdi__madrigal_3_12_mxl::ensemble::002,corpus__monteverdi__madrigal_3_12_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,39,68,78.0,140.0,30,-0.08136439,0.32597122
+corpus__monteverdi__madrigal_3_12_mxl::ensemble::003,corpus__monteverdi__madrigal_3_12_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,69,103,138.0,210.0,35,0.0615692,-0.10447203
+corpus__monteverdi__madrigal_3_12_mxl::ensemble::004,corpus__monteverdi__madrigal_3_12_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,104,116,208.0,236.0,13,0.12361639,-0.1822763
+corpus__monteverdi__madrigal_3_12_mxl::ensemble::005,corpus__monteverdi__madrigal_3_12_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,117,117,234.0,238.0,1,0.37544703,0.13789397
+corpus__monteverdi__madrigal_3_1_mxl::ensemble::000,corpus__monteverdi__madrigal_3_1_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,0,38,0.0,80.0,39,0.29848492,0.047667246
+corpus__monteverdi__madrigal_3_1_mxl::ensemble::001,corpus__monteverdi__madrigal_3_1_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,39,48,78.0,100.0,10,0.2229833,-0.8122553
+corpus__monteverdi__madrigal_3_1_mxl::ensemble::002,corpus__monteverdi__madrigal_3_1_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,49,68,98.0,140.0,20,-0.5388052,-0.6059031
+corpus__monteverdi__madrigal_3_1_mxl::ensemble::003,corpus__monteverdi__madrigal_3_1_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,69,83,138.0,170.0,15,-0.5457614,-0.7667231
+corpus__monteverdi__madrigal_3_1_mxl::ensemble::004,corpus__monteverdi__madrigal_3_1_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,84,99,168.0,202.0,16,-0.25782824,0.12369015
+corpus__monteverdi__madrigal_3_1_mxl::ensemble::005,corpus__monteverdi__madrigal_3_1_mxl,Baroque,train_in_domain,Claudio Monteverdi,Claudio Monteverdi,ensemble,,100,100,200.0,204.0,1,0.046394926,-0.23254061
+corpus__schoenberg__opus19__movement2_mxl::ensemble::000,corpus__schoenberg__opus19__movement2_mxl,TwentiethCentury,transfer_TwentiethCentury,Arnold Schoenberg,Arnold Schoenberg,ensemble,,0,6,0.0,16.0,7,0.37141526,0.4855001
+corpus__schoenberg__opus19__movement2_mxl::ensemble::001,corpus__schoenberg__opus19__movement2_mxl,TwentiethCentury,transfer_TwentiethCentury,Arnold Schoenberg,Arnold Schoenberg,ensemble,,7,7,14.0,18.0,1,0.48301706,0.4269766
+corpus__schoenberg__opus19__movement6_mxl::ensemble::000,corpus__schoenberg__opus19__movement6_mxl,TwentiethCentury,transfer_TwentiethCentury,Arnold Schoenberg,Arnold Schoenberg,ensemble,,0,7,0.0,18.0,8,0.4290748,0.46413317
+corpus__schoenberg__opus19__movement6_mxl::ensemble::001,corpus__schoenberg__opus19__movement6_mxl,TwentiethCentury,transfer_TwentiethCentury,Arnold Schoenberg,Arnold Schoenberg,ensemble,,8,8,16.0,20.0,1,0.48303884,0.40216663
+corpus__webern__dormi_jesu_op16_no2_mxl::ensemble::000,corpus__webern__dormi_jesu_op16_no2_mxl,TwentiethCentury,transfer_TwentiethCentury,Anton Webern,Anton Webern,ensemble,,0,10,0.0,24.0,11,0.3197058,0.45495442
+corpus__webern__dormi_jesu_op16_no2_mxl::ensemble::001,corpus__webern__dormi_jesu_op16_no2_mxl,TwentiethCentury,transfer_TwentiethCentury,Anton Webern,Anton Webern,ensemble,,11,11,22.0,26.0,1,0.48835912,0.4350339

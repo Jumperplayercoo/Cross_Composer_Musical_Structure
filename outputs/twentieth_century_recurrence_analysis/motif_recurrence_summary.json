@@ -1,0 +1,36 @@
+{
+  "piece_count": 11,
+  "composer_count": 4,
+  "period_count": 2,
+  "total_recurrence_pairs": 37,
+  "global_mean_recurrent_segment_fraction": 0.8658008658008658,
+  "global_mean_return_lag_seconds": 37.13636363636363,
+  "periods": {
+    "Baroque": {
+      "mean_recurrent_segment_fraction": 0.8154761904761905,
+      "mean_return_lag_seconds": 44.5625
+    },
+    "TwentiethCentury": {
+      "mean_recurrent_segment_fraction": 1.0,
+      "mean_return_lag_seconds": 17.333333333333332
+    }
+  },
+  "composers": {
+    "Anton Webern": {
+      "mean_recurrent_segment_fraction": 1.0,
+      "mean_return_lag_seconds": 22.0
+    },
+    "Arnold Schoenberg": {
+      "mean_recurrent_segment_fraction": 1.0,
+      "mean_return_lag_seconds": 15.0
+    },
+    "Claudio Monteverdi": {
+      "mean_recurrent_segment_fraction": 0.8809523809523809,
+      "mean_return_lag_seconds": 71.625
+    },
+    "Johann Sebastian Bach": {
+      "mean_recurrent_segment_fraction": 0.75,
+      "mean_return_lag_seconds": 17.5
+    }
+  }
+}

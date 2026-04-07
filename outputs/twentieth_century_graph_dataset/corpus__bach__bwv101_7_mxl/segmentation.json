@@ -1,0 +1,56 @@
+{
+  "method": "pelt",
+  "feature_columns": [
+    "active_notes",
+    "note_onsets",
+    "active_instruments",
+    "active_families",
+    "mean_pitch",
+    "pitch_range",
+    "mean_duration",
+    "mean_velocity",
+    "graph_density",
+    "average_degree",
+    "simultaneity_edges",
+    "near_onset_edges",
+    "succession_edges",
+    "family_share::Keyboard"
+  ],
+  "boundaries": {
+    "windows": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "novelty_peaks": [
+      0,
+      4,
+      7,
+      10
+    ],
+    "pelt": [
+      0,
+      10
+    ]
+  },
+  "novelty": [
+    0.32530047074618046,
+    0.0,
+    0.13368269681338976,
+    0.6943050129322285,
+    0.2820792840395844,
+    0.06063761042121954,
+    0.5955848936880908,
+    0.3920957136852109,
+    0.3361172172935451,
+    1.0
+  ]
+}

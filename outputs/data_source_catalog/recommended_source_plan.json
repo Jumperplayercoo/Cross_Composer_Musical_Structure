@@ -1,0 +1,25 @@
+{
+  "primary": [
+    "PDMX",
+    "OpenScore Collections"
+  ],
+  "orchestration_add_on": [
+    "MCTL Symphony Dataset"
+  ],
+  "validation": [
+    "SLMS"
+  ],
+  "genre_transfer": [
+    "POP909"
+  ],
+  "large_scale_research_only": [
+    "Lakh MIDI Dataset",
+    "GigaMIDI"
+  ],
+  "piano_specific": [
+    "MAESTRO",
+    "GiantMIDI-Piano",
+    "Aria-MIDI",
+    "Classical Piano MIDI Page"
+  ]
+}

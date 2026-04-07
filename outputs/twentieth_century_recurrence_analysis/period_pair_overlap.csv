@@ -1,0 +1,5 @@
+period_left,period_right,distribution_cosine,distribution_js_divergence,cluster_set_jaccard
+Baroque,Baroque,1.0,0.0,1.0
+Baroque,TwentiethCentury,0.5625,0.5319658406367962,0.2
+TwentiethCentury,Baroque,0.5625,0.5319658406367962,0.2
+TwentiethCentury,TwentiethCentury,1.0,0.0,1.0

@@ -1,0 +1,4 @@
+canonical_composer,piece_count,segment_count,mean_recurrent_segment_fraction,mean_recurrence_density,mean_dominant_cluster_share,mean_cluster_entropy,mean_adjacent_same_cluster_rate,mean_return_lag_seconds,median_return_lag_seconds
+Claudio Monteverdi,4,25,0.7142857142857142,0.3047619047619048,0.5238095238095237,1.46759245113883,0.43333333333333335,52.75,46.5
+Johann Sebastian Bach,4,9,0.6666666666666666,0.5833333333333334,0.7916666666666666,0.4795739585136224,0.625,18.0,20.0
+Joseph Haydn,4,16,0.7708333333333334,0.48333333333333334,0.6875,0.9426065103715945,0.5166666666666666,90.08333333333333,83.66666666666666

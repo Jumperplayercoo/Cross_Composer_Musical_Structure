@@ -1,0 +1,32 @@
+{
+  "piece_count": 12,
+  "composer_count": 3,
+  "period_count": 2,
+  "total_recurrence_pairs": 32,
+  "global_mean_recurrent_segment_fraction": 0.7172619047619048,
+  "global_mean_return_lag_seconds": 53.611111111111114,
+  "periods": {
+    "Baroque": {
+      "mean_recurrent_segment_fraction": 0.6904761904761905,
+      "mean_return_lag_seconds": 35.375
+    },
+    "Classical": {
+      "mean_recurrent_segment_fraction": 0.7708333333333334,
+      "mean_return_lag_seconds": 90.08333333333333
+    }
+  },
+  "composers": {
+    "Claudio Monteverdi": {
+      "mean_recurrent_segment_fraction": 0.7142857142857142,
+      "mean_return_lag_seconds": 52.75
+    },
+    "Johann Sebastian Bach": {
+      "mean_recurrent_segment_fraction": 0.6666666666666666,
+      "mean_return_lag_seconds": 18.0
+    },
+    "Joseph Haydn": {
+      "mean_recurrent_segment_fraction": 0.7708333333333334,
+      "mean_return_lag_seconds": 90.08333333333333
+    }
+  }
+}

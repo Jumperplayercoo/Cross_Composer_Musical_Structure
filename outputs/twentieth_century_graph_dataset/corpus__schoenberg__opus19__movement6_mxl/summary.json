@@ -1,0 +1,26 @@
+{
+  "input_midi": "data\\twentieth_century_focus\\midis\\corpus__schoenberg__opus19__movement6_mxl.mid",
+  "n_notes": 69,
+  "n_nodes": 69,
+  "n_edges": 245,
+  "window_count": 9,
+  "overlap_threshold": 0.2,
+  "near_onset_seconds": 0.03,
+  "window_seconds": 4.0,
+  "hop_seconds": 2.0,
+  "segmentation_method": "pelt",
+  "top_orchestration_families": {
+    "Keyboard": 69
+  },
+  "artifacts": {
+    "nodes_csv": "outputs\\twentieth_century_graph_dataset\\corpus__schoenberg__opus19__movement6_mxl\\note_nodes.csv",
+    "edges_csv": "outputs\\twentieth_century_graph_dataset\\corpus__schoenberg__opus19__movement6_mxl\\note_edges.csv",
+    "graphml": "outputs\\twentieth_century_graph_dataset\\corpus__schoenberg__opus19__movement6_mxl\\temporal_graph.graphml",
+    "window_features_csv": "outputs\\twentieth_century_graph_dataset\\corpus__schoenberg__opus19__movement6_mxl\\window_features.csv",
+    "family_window_features_csv": "outputs\\twentieth_century_graph_dataset\\corpus__schoenberg__opus19__movement6_mxl\\family_window_features.csv",
+    "segmentation_json": "outputs\\twentieth_century_graph_dataset\\corpus__schoenberg__opus19__movement6_mxl\\segmentation.json",
+    "boundaries_by_family_json": "outputs\\twentieth_century_graph_dataset\\corpus__schoenberg__opus19__movement6_mxl\\boundaries_by_family.json",
+    "trend_plot": "outputs\\twentieth_century_graph_dataset\\corpus__schoenberg__opus19__movement6_mxl\\temporal_graph_trends.png",
+    "family_plot": "outputs\\twentieth_century_graph_dataset\\corpus__schoenberg__opus19__movement6_mxl\\family_boundaries.png"
+  }
+}

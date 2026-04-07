@@ -1,0 +1,41 @@
+{
+  "train_in_domain": {
+    "n_segments": 24,
+    "mean_distance_to_cluster": 0.6538647413253784,
+    "std_distance_to_cluster": 0.15255434811115265,
+    "cluster_js_divergence_vs_train": 0.0,
+    "cluster_distribution": {
+      "0": 0.25,
+      "1": 0.25,
+      "2": 0.08333333333333333,
+      "3": 0.16666666666666666,
+      "4": 0.25
+    }
+  },
+  "transfer_TwentiethCentury": {
+    "n_segments": 6,
+    "mean_distance_to_cluster": 0.9657480716705322,
+    "std_distance_to_cluster": 0.048732955008745193,
+    "cluster_js_divergence_vs_train": 0.5487949406953986,
+    "cluster_distribution": {
+      "0": 1.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0,
+      "4": 0.0
+    }
+  },
+  "val_in_domain": {
+    "n_segments": 10,
+    "mean_distance_to_cluster": 0.7088750004768372,
+    "std_distance_to_cluster": 0.11061045527458191,
+    "cluster_js_divergence_vs_train": 0.14276389061247227,
+    "cluster_distribution": {
+      "0": 0.3,
+      "1": 0.0,
+      "2": 0.1,
+      "3": 0.3,
+      "4": 0.3
+    }
+  }
+}
