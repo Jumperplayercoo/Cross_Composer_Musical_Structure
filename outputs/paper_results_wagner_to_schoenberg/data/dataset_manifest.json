@@ -1,0 +1,45 @@
+{
+  "output_csv": "outputs\\paper_results_wagner_to_schoenberg\\data\\selected_pieces.csv",
+  "midi_dir": "outputs\\paper_results_wagner_to_schoenberg\\data\\midis",
+  "piece_count": 15,
+  "train_composer_key": "wagner",
+  "train_composer_name": "Richard Wagner",
+  "train_period": "Romantic",
+  "transfer_composer_key": "schoenberg",
+  "transfer_composer_name": "Arnold Schoenberg",
+  "transfer_period": "TwentiethCentury",
+  "train_piece_count": 10,
+  "transfer_piece_count": 5,
+  "period_piece_count": {
+    "Romantic": 10,
+    "TwentiethCentury": 5
+  },
+  "composer_piece_count": {
+    "Arnold Schoenberg": 5,
+    "Richard Wagner": 10
+  },
+  "train_failure_count": 0,
+  "transfer_failure_count": 0,
+  "copy_failure_count": 0,
+  "selected_files_by_composer": {
+    "wagner": [
+      "1490meistrsn.mid",
+      "1491rhine16.mid",
+      "1492tannhsov.mid",
+      "1494rienziov.mid",
+      "3042tristane.mid",
+      "4269lohen3.mid",
+      "4270lohen1.mid",
+      "4843sunrise.mid",
+      "758valkyrie.mid",
+      "759meisters.mid"
+    ],
+    "schoenberg": [
+      "fop1.mid",
+      "fop2.mid",
+      "fop3.mid",
+      "fop4.mid",
+      "fop5.mid"
+    ]
+  }
+}

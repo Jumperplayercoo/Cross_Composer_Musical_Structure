@@ -1,0 +1,2 @@
+canonical_composer,piece_count,segment_count,mean_recurrent_segment_fraction,mean_recurrence_density,mean_dominant_cluster_share,mean_cluster_entropy,mean_adjacent_same_cluster_rate,mean_return_lag_seconds,median_return_lag_seconds
+Arnold Schoenberg,5,152,0.9315055315055314,0.17686759942857505,0.34013949013949013,2.596518821455091,0.17709599005330715,29.39018487394958,27.44

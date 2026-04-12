@@ -1,0 +1,3 @@
+group_type,entity,n_segments,mean_nearest_similarity,same_period_rate,same_composer_rate,cross_period_rate,cross_composer_rate
+period,Romantic,305,0.9397115724985716,1.0,1.0,0.0,0.0
+canonical_composer,Richard Wagner,305,0.9397115724985716,1.0,1.0,0.0,0.0

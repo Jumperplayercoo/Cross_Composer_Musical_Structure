@@ -1,0 +1,2 @@
+canonical_composer,piece_count,segment_count,mean_recurrent_segment_fraction,mean_recurrence_density,mean_dominant_cluster_share,mean_cluster_entropy,mean_adjacent_same_cluster_rate,mean_return_lag_seconds,median_return_lag_seconds
+Johannes Brahms,9,295,0.991111111111111,0.13295167709173336,0.23197836015040318,2.756598513463441,0.05986358554693289,129.50969369741748,117.21739130434783

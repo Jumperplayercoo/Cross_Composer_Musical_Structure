@@ -1,0 +1,29 @@
+{
+  "input_midi": "outputs\\paper_results_wagner_to_schoenberg\\data\\midis\\wagner__1490meistrsn.mid",
+  "n_notes": 20776,
+  "n_nodes": 20776,
+  "n_edges": 243728,
+  "window_count": 277,
+  "overlap_threshold": 0.2,
+  "near_onset_seconds": 0.03,
+  "window_seconds": 4.0,
+  "hop_seconds": 2.0,
+  "segmentation_method": "pelt",
+  "top_orchestration_families": {
+    "Strings": 9392,
+    "Woodwinds": 6686,
+    "Brass": 4289,
+    "Percussion": 409
+  },
+  "artifacts": {
+    "nodes_csv": "outputs\\paper_results_wagner_to_schoenberg\\graphs\\wagner__1490meistrsn\\note_nodes.csv",
+    "edges_csv": "outputs\\paper_results_wagner_to_schoenberg\\graphs\\wagner__1490meistrsn\\note_edges.csv",
+    "graphml": "outputs\\paper_results_wagner_to_schoenberg\\graphs\\wagner__1490meistrsn\\temporal_graph.graphml",
+    "window_features_csv": "outputs\\paper_results_wagner_to_schoenberg\\graphs\\wagner__1490meistrsn\\window_features.csv",
+    "family_window_features_csv": "outputs\\paper_results_wagner_to_schoenberg\\graphs\\wagner__1490meistrsn\\family_window_features.csv",
+    "segmentation_json": "outputs\\paper_results_wagner_to_schoenberg\\graphs\\wagner__1490meistrsn\\segmentation.json",
+    "boundaries_by_family_json": "outputs\\paper_results_wagner_to_schoenberg\\graphs\\wagner__1490meistrsn\\boundaries_by_family.json",
+    "trend_plot": "outputs\\paper_results_wagner_to_schoenberg\\graphs\\wagner__1490meistrsn\\temporal_graph_trends.png",
+    "family_plot": "outputs\\paper_results_wagner_to_schoenberg\\graphs\\wagner__1490meistrsn\\family_boundaries.png"
+  }
+}

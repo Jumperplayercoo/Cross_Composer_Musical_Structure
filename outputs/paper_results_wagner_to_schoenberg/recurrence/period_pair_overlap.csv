@@ -1,0 +1,5 @@
+period_left,period_right,distribution_cosine,distribution_js_divergence,cluster_set_jaccard
+Romantic,Romantic,1.0000000000000002,0.0,1.0
+Romantic,TwentiethCentury,0.9526574796621079,0.04799544030272226,0.875
+TwentiethCentury,Romantic,0.9526574796621079,0.04799544030272226,0.875
+TwentiethCentury,TwentiethCentury,1.0,0.0,1.0

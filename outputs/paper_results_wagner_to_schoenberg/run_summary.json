@@ -1,0 +1,123 @@
+{
+  "run_root": "outputs\\paper_results_wagner_to_schoenberg",
+  "train_composer": "Richard Wagner",
+  "transfer_composer": "Arnold Schoenberg",
+  "dataset": {
+    "output_csv": "outputs\\paper_results_wagner_to_schoenberg\\data\\selected_pieces.csv",
+    "midi_dir": "outputs\\paper_results_wagner_to_schoenberg\\data\\midis",
+    "piece_count": 15,
+    "train_composer_key": "wagner",
+    "train_composer_name": "Richard Wagner",
+    "train_period": "Romantic",
+    "transfer_composer_key": "schoenberg",
+    "transfer_composer_name": "Arnold Schoenberg",
+    "transfer_period": "TwentiethCentury",
+    "train_piece_count": 10,
+    "transfer_piece_count": 5,
+    "period_piece_count": {
+      "Romantic": 10,
+      "TwentiethCentury": 5
+    },
+    "composer_piece_count": {
+      "Arnold Schoenberg": 5,
+      "Richard Wagner": 10
+    },
+    "train_failure_count": 0,
+    "transfer_failure_count": 0,
+    "copy_failure_count": 0,
+    "selected_files_by_composer": {
+      "wagner": [
+        "1490meistrsn.mid",
+        "1491rhine16.mid",
+        "1492tannhsov.mid",
+        "1494rienziov.mid",
+        "3042tristane.mid",
+        "4269lohen3.mid",
+        "4270lohen1.mid",
+        "4843sunrise.mid",
+        "758valkyrie.mid",
+        "759meisters.mid"
+      ],
+      "schoenberg": [
+        "fop1.mid",
+        "fop2.mid",
+        "fop3.mid",
+        "fop4.mid",
+        "fop5.mid"
+      ]
+    }
+  },
+  "graph_piece_count": 15,
+  "next_window": {
+    "train_in_domain": {
+      "model_mse": 0.08063129335641861,
+      "model_mae": 0.16695667803287506,
+      "model_cosine": 0.9515194296836853,
+      "baseline_mse": 0.12702172994613647,
+      "baseline_mae": 0.1566700041294098,
+      "baseline_cosine": 0.9382609724998474,
+      "n_samples": 1993.0
+    },
+    "transfer_TwentiethCentury": {
+      "model_mse": 0.23451562225818634,
+      "model_mae": 0.3171950578689575,
+      "model_cosine": 0.8594935536384583,
+      "baseline_mse": 0.23088519275188446,
+      "baseline_mae": 0.24907195568084717,
+      "baseline_cosine": 0.8728845119476318,
+      "n_samples": 397.0
+    },
+    "val_in_domain": {
+      "model_mse": 0.2799561023712158,
+      "model_mae": 0.3126799464225769,
+      "model_cosine": 0.9161109328269958,
+      "baseline_mse": 0.3110432028770447,
+      "baseline_mae": 0.2560347318649292,
+      "baseline_cosine": 0.9128904342651367,
+      "n_samples": 493.0
+    }
+  },
+  "motif": {
+    "train_in_domain": {
+      "top1_accuracy": 0.7791666666666667,
+      "n_segments": 240.0
+    },
+    "val_in_domain": {
+      "top1_accuracy": 0.8153846153846154,
+      "n_segments": 65.0
+    },
+    "transfer_TwentiethCentury": {
+      "top1_accuracy": 0.8026315789473685,
+      "n_segments": 152.0
+    }
+  },
+  "recurrence": {
+    "piece_count": 15,
+    "composer_count": 2,
+    "period_count": 2,
+    "total_recurrence_pairs": 1321,
+    "global_mean_recurrent_segment_fraction": 0.9722984777218027,
+    "global_mean_return_lag_seconds": 58.295003498130676,
+    "periods": {
+      "Romantic": {
+        "mean_recurrent_segment_fraction": 0.9748137579487454,
+        "mean_return_lag_seconds": 72.02578567047644
+      },
+      "TwentiethCentury": {
+        "mean_recurrent_segment_fraction": 0.9672679172679173,
+        "mean_return_lag_seconds": 30.833439153439155
+      }
+    },
+    "composers": {
+      "Arnold Schoenberg": {
+        "mean_recurrent_segment_fraction": 0.9672679172679173,
+        "mean_return_lag_seconds": 30.833439153439155
+      },
+      "Richard Wagner": {
+        "mean_recurrent_segment_fraction": 0.9748137579487454,
+        "mean_return_lag_seconds": 72.02578567047644
+      }
+    }
+  },
+  "output_manifest": "outputs\\paper_results_wagner_to_schoenberg\\output_manifest.json"
+}

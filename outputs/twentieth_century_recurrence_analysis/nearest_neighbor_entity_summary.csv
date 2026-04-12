@@ -1,7 +1,0 @@
-group_type,entity,n_segments,mean_nearest_similarity,same_period_rate,same_composer_rate,cross_period_rate,cross_composer_rate
-period,Baroque,34,0.8115095408523784,1.0,0.9117647058823529,0.0,0.08823529411764706
-period,TwentiethCentury,6,0.986443817615509,1.0,0.16666666666666666,0.0,0.8333333333333334
-canonical_composer,Anton Webern,2,0.9925937354564667,1.0,0.0,0.0,1.0
-canonical_composer,Arnold Schoenberg,4,0.9833688586950302,1.0,0.25,0.0,0.75
-canonical_composer,Claudio Monteverdi,25,0.7865013670921326,1.0,0.96,0.0,0.04
-canonical_composer,Johann Sebastian Bach,9,0.8809766901863946,1.0,0.7777777777777778,0.0,0.2222222222222222

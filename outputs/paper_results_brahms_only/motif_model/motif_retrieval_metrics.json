@@ -1,0 +1,10 @@
+{
+  "train_in_domain": {
+    "top1_accuracy": 0.6593886462882096,
+    "n_segments": 229.0
+  },
+  "val_in_domain": {
+    "top1_accuracy": 0.8333333333333334,
+    "n_segments": 66.0
+  }
+}

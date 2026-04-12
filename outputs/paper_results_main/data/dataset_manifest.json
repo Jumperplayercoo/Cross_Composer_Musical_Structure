@@ -1,0 +1,30 @@
+{
+  "output_csv": "outputs\\paper_results_main\\data\\selected_pieces.csv",
+  "midi_dir": "outputs\\paper_results_main\\data\\midis",
+  "piece_count": 14,
+  "romantic_piece_count": 9,
+  "twentieth_piece_count": 5,
+  "brahms_piece_count": 9,
+  "schoenberg_piece_count": 5,
+  "brahms_failure_count": 0,
+  "schoenberg_failure_count": 0,
+  "copy_failure_count": 0,
+  "brahms_selected_files": [
+    "1670brahms42.mid",
+    "438SYM~1.MID",
+    "439symph2-2.mid",
+    "440symph2-3.mid",
+    "441SYM~1.MID",
+    "4631brmsreq6.mid",
+    "4632brmsreq2.mid",
+    "4633Brahsy43.mid",
+    "4634Brahsy41.mid"
+  ],
+  "schoenberg_selected_files": [
+    "fop1.mid",
+    "fop2.mid",
+    "fop3.mid",
+    "fop4.mid",
+    "fop5.mid"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "run_root": "outputs\\paper_results_schoenberg_only",
+  "composer": "Arnold Schoenberg",
+  "period": "TwentiethCentury",
+  "piece_count": 5,
+  "next_window": {
+    "graph_index_csv": "outputs\\paper_results_schoenberg_only\\graph_dataset_index.csv",
+    "output_dir": "outputs\\paper_results_schoenberg_only\\next_window_model",
+    "device": "cpu",
+    "feature_count": 18,
+    "train_samples": 339,
+    "val_samples": 58,
+    "epochs": 18,
+    "best_val_loss": 0.6608811616897583
+  },
+  "motif": {
+    "graph_index_csv": "outputs\\paper_results_schoenberg_only\\graph_dataset_index.csv",
+    "output_dir": "outputs\\paper_results_schoenberg_only\\motif_model",
+    "feature_count": 18,
+    "segment_count": 152,
+    "train_segments": 124,
+    "val_segments": 28,
+    "transfer_segments": 0,
+    "n_clusters": 8,
+    "best_val_top1": 0.9642857142857143
+  },
+  "recurrence": {
+    "output_dir": "outputs\\paper_results_schoenberg_only\\recurrence",
+    "piece_count": 5,
+    "recurrence_pairs": 385,
+    "composer_count": 1,
+    "period_count": 1
+  },
+  "continuation": {
+    "output_dir": "outputs\\paper_results_schoenberg_only\\continuation_example",
+    "forecast_horizon": 6,
+    "context_length": 4,
+    "window_features_csv": "outputs\\paper_results_main\\graphs\\schoenberg__fop4\\window_features.csv"
+  }
+}

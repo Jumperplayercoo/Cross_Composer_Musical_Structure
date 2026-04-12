@@ -1,0 +1,109 @@
+{
+  "dataset": {
+    "selection_csv": {
+      "type": "dataset manifest",
+      "path": "outputs\\paper_results_main\\data\\selected_pieces.csv",
+      "description": "List of curated orchestral Brahms and Schoenberg pieces with composer, period, role, family profiles, and copied MIDI filename."
+    },
+    "dataset_manifest_json": {
+      "type": "dataset summary",
+      "path": "outputs\\paper_results_main\\data\\dataset_manifest.json",
+      "description": "Counts of orchestral Brahms and Schoenberg pieces plus the explicit selected file lists and scan/copy status."
+    }
+  },
+  "graph_stage": {
+    "graph_dataset_index_csv": {
+      "type": "graph artifact index",
+      "path": "outputs\\paper_results_main\\graphs\\graph_dataset_index.csv",
+      "description": "Per-piece index of graph outputs and segmentation files."
+    },
+    "per_piece_outputs": {
+      "type": "graph + segmentation artifacts",
+      "path": "outputs\\paper_results_main\\graphs",
+      "description": "Each piece directory contains note_nodes.csv, note_edges.csv, window_features.csv, family_window_features.csv, segmentation.json, boundaries_by_family.json, and plots."
+    }
+  },
+  "forecast_stage": {
+    "eval_metrics_json": {
+      "type": "next-window evaluation",
+      "path": "outputs\\paper_results_main\\next_window_model\\eval_metrics.json",
+      "description": "In-domain and transfer metrics for next-window prediction."
+    },
+    "piece_splits_csv": {
+      "type": "train/val/transfer split map",
+      "path": "outputs\\paper_results_main\\next_window_model\\piece_splits.csv",
+      "description": "Shows which pieces were used for train, validation, and transfer evaluation."
+    },
+    "predictions_sample_csv": {
+      "type": "forecast sample table",
+      "path": "outputs\\paper_results_main\\next_window_model\\predictions_sample.csv",
+      "description": "Predicted vs actual window-level features for a sample of windows."
+    },
+    "continuation_dir": {
+      "type": "piece continuation forecast",
+      "path": "outputs\\paper_results_main\\continuation_examples",
+      "description": "Forecast plots and CSVs for example Brahms and Schoenberg orchestral continuations."
+    }
+  },
+  "motif_stage": {
+    "segment_catalog_csv": {
+      "type": "segment inventory",
+      "path": "outputs\\paper_results_main\\motif_model\\segment_catalog.csv",
+      "description": "Chronological segment list with period/composer metadata."
+    },
+    "segment_embeddings_csv": {
+      "type": "segment embeddings",
+      "path": "outputs\\paper_results_main\\motif_model\\segment_embeddings.csv",
+      "description": "Embedding vector per segment."
+    },
+    "motif_clusters_csv": {
+      "type": "motif cluster assignments",
+      "path": "outputs\\paper_results_main\\motif_model\\motif_clusters.csv",
+      "description": "Cluster id and distance-to-cluster per segment."
+    },
+    "motif_retrieval_metrics_json": {
+      "type": "contrastive retrieval metrics",
+      "path": "outputs\\paper_results_main\\motif_model\\motif_retrieval_metrics.json",
+      "description": "Top-1 retrieval accuracy for train/val/transfer segments."
+    },
+    "motif_timelines_dir": {
+      "type": "motif timeline plots",
+      "path": "outputs\\paper_results_main\\motif_model\\motif_timelines",
+      "description": "Per-piece chronological motif cluster timelines."
+    }
+  },
+  "recurrence_stage": {
+    "motif_recurrence_summary_json": {
+      "type": "high-level recurrence summary",
+      "path": "outputs\\paper_results_main\\recurrence\\motif_recurrence_summary.json",
+      "description": "Composer and period recurrence summary metrics."
+    },
+    "piece_recurrence_summary_csv": {
+      "type": "piece-level recurrence metrics",
+      "path": "outputs\\paper_results_main\\recurrence\\piece_recurrence_summary.csv",
+      "description": "Recurrence fraction, density, lag, entropy, and dominant-cluster share per piece."
+    },
+    "composer_recurrence_summary_csv": {
+      "type": "composer-level recurrence metrics",
+      "path": "outputs\\paper_results_main\\recurrence\\composer_recurrence_summary.csv",
+      "description": "Aggregated recurrence metrics grouped by composer."
+    },
+    "period_recurrence_summary_csv": {
+      "type": "period-level recurrence metrics",
+      "path": "outputs\\paper_results_main\\recurrence\\period_recurrence_summary.csv",
+      "description": "Aggregated recurrence metrics grouped by period."
+    },
+    "pair_overlap_csvs": {
+      "type": "motif-bank overlap tables",
+      "path": "outputs\\paper_results_main\\recurrence",
+      "description": "Pairwise overlap between periods and composers using cluster distributions."
+    }
+  },
+  "source_catalog": {
+    "source_catalog_csv": {
+      "type": "recommended source catalog",
+      "path": "outputs\\paper_results_main\\source_catalog\\source_catalog.csv",
+      "description": "Dataset expansion options derived from the methodology PDF."
+    }
+  }
+}

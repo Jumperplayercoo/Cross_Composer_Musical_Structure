@@ -1,0 +1,7 @@
+{
+  "output_csv": "data\\brahms_only_dataset\\selected_pieces.csv",
+  "midi_dir": "data\\brahms_only_dataset\\midis",
+  "piece_count": 61,
+  "failure_count": 0,
+  "copy_failure_count": 0
+}

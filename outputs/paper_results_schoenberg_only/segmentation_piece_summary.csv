@@ -1,0 +1,6 @@
+piece_id,composer_name,canonical_composer,period,window_count,n_nodes,n_edges,novelty_peak_count,pelt_boundary_count,mean_novelty,max_novelty
+schoenberg__fop1,Arnold Schoenberg,Arnold Schoenberg,TwentiethCentury,59,4259,50034,15,5,0.27646927573410085,1.0
+schoenberg__fop2,Arnold Schoenberg,Arnold Schoenberg,TwentiethCentury,120,2693,18938,18,9,0.25162443839655424,1.0
+schoenberg__fop3,Arnold Schoenberg,Arnold Schoenberg,TwentiethCentury,83,1146,10856,13,7,0.2428889397975563,1.0
+schoenberg__fop4,Arnold Schoenberg,Arnold Schoenberg,TwentiethCentury,62,2602,23291,11,7,0.25298929346875487,1.0
+schoenberg__fop5,Arnold Schoenberg,Arnold Schoenberg,TwentiethCentury,93,3469,31966,10,6,0.21305995817997014,1.0

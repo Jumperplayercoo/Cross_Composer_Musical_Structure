@@ -1,0 +1,28 @@
+{
+  "piece_count": 14,
+  "composer_count": 2,
+  "period_count": 2,
+  "total_recurrence_pairs": 1132,
+  "global_mean_recurrent_segment_fraction": 0.9520262145262144,
+  "global_mean_return_lag_seconds": 88.51439219372078,
+  "periods": {
+    "Romantic": {
+      "mean_recurrent_segment_fraction": 0.9712962962962963,
+      "mean_return_lag_seconds": 122.65247362939961
+    },
+    "TwentiethCentury": {
+      "mean_recurrent_segment_fraction": 0.9173400673400673,
+      "mean_return_lag_seconds": 27.065845609498858
+    }
+  },
+  "composers": {
+    "Arnold Schoenberg": {
+      "mean_recurrent_segment_fraction": 0.9173400673400673,
+      "mean_return_lag_seconds": 27.065845609498858
+    },
+    "Johannes Brahms": {
+      "mean_recurrent_segment_fraction": 0.9712962962962963,
+      "mean_return_lag_seconds": 122.65247362939961
+    }
+  }
+}

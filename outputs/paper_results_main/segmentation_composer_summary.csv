@@ -1,0 +1,3 @@
+canonical_composer,piece_count,mean_window_count,mean_pelt_boundary_count,mean_novelty_peak_count,mean_novelty,mean_max_novelty,mean_nodes,mean_edges
+Arnold Schoenberg,5,83.4,6.8,13.4,0.24740638111538726,1.0,2833.8,27017.0
+Johannes Brahms,9,324.22222222222223,7.888888888888889,23.22222222222222,0.1863797911817657,1.0,14458.333333333334,144258.0

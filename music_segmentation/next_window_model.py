@@ -270,8 +270,11 @@ def _plot_piece_forecast(
         feature for feature in [
             "active_notes",
             "graph_density",
-            "family_share::Strings",
+            "family_share::Brass",
             "family_share::Woodwinds",
+            "family_share::Percussion",
+            "family_share::Strings",
+            "family_share::Other",
         ] if feature in feature_lookup
     ]
     if not tracked:
@@ -491,8 +494,11 @@ def predict_piece_continuation(
         feature for feature in [
             "active_notes",
             "graph_density",
-            "family_share::Strings",
+            "family_share::Brass",
             "family_share::Woodwinds",
+            "family_share::Percussion",
+            "family_share::Strings",
+            "family_share::Other",
         ] if feature in feature_columns
     ]
 

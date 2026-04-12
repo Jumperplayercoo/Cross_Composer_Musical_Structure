@@ -1,0 +1,3 @@
+canonical_composer_left,canonical_composer_right,distribution_cosine,distribution_js_divergence,cluster_set_jaccard
+Arnold Schoenberg,Richard Wagner,0.952657479662108,0.0479954403027222,0.875
+Richard Wagner,Arnold Schoenberg,0.952657479662108,0.0479954403027222,0.875

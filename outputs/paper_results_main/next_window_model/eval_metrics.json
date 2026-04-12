@@ -1,0 +1,29 @@
+{
+  "train_in_domain": {
+    "model_mse": 0.15110523998737335,
+    "model_mae": 0.24261987209320068,
+    "model_cosine": 0.8982878923416138,
+    "baseline_mse": 0.266986221075058,
+    "baseline_mae": 0.26493245363235474,
+    "baseline_cosine": 0.8575445413589478,
+    "n_samples": 2294.0
+  },
+  "transfer_TwentiethCentury": {
+    "model_mse": 3.597402811050415,
+    "model_mae": 0.7194978594779968,
+    "model_cosine": 0.8330669403076172,
+    "baseline_mse": 1.6980862617492676,
+    "baseline_mae": 0.45877042412757874,
+    "baseline_cosine": 0.8552854657173157,
+    "n_samples": 397.0
+  },
+  "val_in_domain": {
+    "model_mse": 0.17354419827461243,
+    "model_mae": 0.27603277564048767,
+    "model_cosine": 0.9037905335426331,
+    "baseline_mse": 0.1720152646303177,
+    "baseline_mae": 0.22002631425857544,
+    "baseline_cosine": 0.9097815155982971,
+    "n_samples": 588.0
+  }
+}

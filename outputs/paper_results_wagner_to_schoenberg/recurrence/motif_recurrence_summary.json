@@ -1,0 +1,28 @@
+{
+  "piece_count": 15,
+  "composer_count": 2,
+  "period_count": 2,
+  "total_recurrence_pairs": 1321,
+  "global_mean_recurrent_segment_fraction": 0.9722984777218027,
+  "global_mean_return_lag_seconds": 58.295003498130676,
+  "periods": {
+    "Romantic": {
+      "mean_recurrent_segment_fraction": 0.9748137579487454,
+      "mean_return_lag_seconds": 72.02578567047644
+    },
+    "TwentiethCentury": {
+      "mean_recurrent_segment_fraction": 0.9672679172679173,
+      "mean_return_lag_seconds": 30.833439153439155
+    }
+  },
+  "composers": {
+    "Arnold Schoenberg": {
+      "mean_recurrent_segment_fraction": 0.9672679172679173,
+      "mean_return_lag_seconds": 30.833439153439155
+    },
+    "Richard Wagner": {
+      "mean_recurrent_segment_fraction": 0.9748137579487454,
+      "mean_return_lag_seconds": 72.02578567047644
+    }
+  }
+}

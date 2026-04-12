@@ -1,0 +1,11 @@
+piece_id,composer_name,canonical_composer,period,window_count,n_nodes,n_edges,novelty_peak_count,pelt_boundary_count,mean_novelty,max_novelty
+wagner__1490meistrsn,Richard Wagner,Richard Wagner,Romantic,277,20776,243728,28,7,0.2178174768595798,1.0
+wagner__1491rhine16,Richard Wagner,Richard Wagner,Romantic,335,20057,244616,28,6,0.18125484744985323,1.0
+wagner__1492tannhsov,Richard Wagner,Richard Wagner,Romantic,420,31020,349652,18,10,0.12927113376903393,1.0
+wagner__1494rienziov,Richard Wagner,Richard Wagner,Romantic,348,31198,401281,23,8,0.14977798630342487,1.0
+wagner__3042tristane,Richard Wagner,Richard Wagner,Romantic,275,3530,33949,17,6,0.15460271775747197,1.0
+wagner__4269lohen3,Richard Wagner,Richard Wagner,Romantic,90,11084,127112,9,7,0.22456375681600066,1.0
+wagner__4270lohen1,Richard Wagner,Richard Wagner,Romantic,255,3547,44606,18,7,0.15118560674892842,1.0
+wagner__4843sunrise,Richard Wagner,Richard Wagner,Romantic,153,3607,56014,12,6,0.1375150012448445,1.0
+wagner__758valkyrie,Richard Wagner,Richard Wagner,Romantic,82,6513,28054,9,6,0.2599404510394368,1.0
+wagner__759meisters,Richard Wagner,Richard Wagner,Romantic,291,6583,21045,20,7,0.195103066994361,1.0

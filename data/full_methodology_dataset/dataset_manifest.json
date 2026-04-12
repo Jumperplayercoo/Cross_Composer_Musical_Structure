@@ -1,0 +1,10 @@
+{
+  "output_csv": "data\\full_methodology_dataset\\selected_pieces.csv",
+  "midi_dir": "data\\full_methodology_dataset\\midis",
+  "baroque_piece_count": 8,
+  "romantic_piece_count": 61,
+  "twentieth_piece_count": 3,
+  "brahms_valid_count": 61,
+  "brahms_failure_count": 0,
+  "copy_failure_count": 0
+}

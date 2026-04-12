@@ -1,0 +1,14 @@
+{
+  "train_in_domain": {
+    "top1_accuracy": 0.7030567685589519,
+    "n_segments": 229.0
+  },
+  "val_in_domain": {
+    "top1_accuracy": 0.8636363636363636,
+    "n_segments": 66.0
+  },
+  "transfer_TwentiethCentury": {
+    "top1_accuracy": 0.8157894736842105,
+    "n_segments": 152.0
+  }
+}

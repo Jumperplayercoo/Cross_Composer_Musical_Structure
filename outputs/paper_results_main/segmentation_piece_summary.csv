@@ -1,0 +1,15 @@
+piece_id,composer_name,canonical_composer,period,window_count,n_nodes,n_edges,novelty_peak_count,pelt_boundary_count,mean_novelty,max_novelty
+brahms__1670brahms42,Johannes Brahms,Johannes Brahms,Romantic,307,6732,44558,14,9,0.11426599554285764,1.0
+brahms__438sym_1,Johannes Brahms,Johannes Brahms,Romantic,554,19647,176345,51,6,0.2285987432063324,1.0
+brahms__439symph2_2,Johannes Brahms,Johannes Brahms,Romantic,275,7063,57175,21,7,0.14929450253348048,1.0
+brahms__440symph2_3,Johannes Brahms,Johannes Brahms,Romantic,162,4421,19882,18,9,0.2536206510727886,1.0
+brahms__441sym_1,Johannes Brahms,Johannes Brahms,Romantic,270,20182,175851,20,6,0.20659230715907,1.0
+brahms__4631brmsreq6,Johannes Brahms,Johannes Brahms,Romantic,324,19838,254803,33,9,0.21099432923608621,1.0
+brahms__4632brmsreq2,Johannes Brahms,Johannes Brahms,Romantic,434,15897,208313,15,7,0.10795082628867639,1.0
+brahms__4633brahsy43,Johannes Brahms,Johannes Brahms,Romantic,168,15324,160300,22,8,0.27611188895128225,1.0
+brahms__4634brahsy41,Johannes Brahms,Johannes Brahms,Romantic,424,21021,201095,15,10,0.12998887664531739,1.0
+schoenberg__fop1,Arnold Schoenberg,Arnold Schoenberg,TwentiethCentury,59,4259,50034,15,5,0.27646927573410085,1.0
+schoenberg__fop2,Arnold Schoenberg,Arnold Schoenberg,TwentiethCentury,120,2693,18938,18,9,0.25162443839655424,1.0
+schoenberg__fop3,Arnold Schoenberg,Arnold Schoenberg,TwentiethCentury,83,1146,10856,13,7,0.2428889397975563,1.0
+schoenberg__fop4,Arnold Schoenberg,Arnold Schoenberg,TwentiethCentury,62,2602,23291,11,7,0.25298929346875487,1.0
+schoenberg__fop5,Arnold Schoenberg,Arnold Schoenberg,TwentiethCentury,93,3469,31966,10,6,0.21305995817997014,1.0

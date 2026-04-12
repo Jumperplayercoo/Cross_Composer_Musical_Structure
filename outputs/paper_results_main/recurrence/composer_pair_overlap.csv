@@ -1,0 +1,5 @@
+canonical_composer_left,canonical_composer_right,distribution_cosine,distribution_js_divergence,cluster_set_jaccard
+Arnold Schoenberg,Arnold Schoenberg,1.0,0.0,1.0
+Arnold Schoenberg,Johannes Brahms,0.7991064172619414,0.09019179436907225,1.0
+Johannes Brahms,Arnold Schoenberg,0.7991064172619414,0.09019179436907225,1.0
+Johannes Brahms,Johannes Brahms,1.0000000000000002,0.0,1.0

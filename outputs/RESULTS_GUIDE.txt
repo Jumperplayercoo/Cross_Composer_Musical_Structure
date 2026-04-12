@@ -1,0 +1,160 @@
+RESULTS GUIDE FOR THE ORCHESTRAL BRAHMS / WAGNER / SCHOENBERG PROJECT
+
+This expanded rerun keeps only orchestral works. Piano sonatas and other non-orchestral files were removed from the modeling corpus, and the new Wagner add-on follows the same phrasing / motif workflow as the earlier Brahms/Schoenberg results.
+
+FINAL OUTPUT COLLECTIONS
+1. Brahms-trained, Schoenberg-tested transfer run: outputs\paper_results_main
+2. Brahms-only orchestral run: outputs\paper_results_brahms_only
+3. Schoenberg-only orchestral run: outputs\paper_results_schoenberg_only
+4. Wagner-trained, Schoenberg-tested transfer run: outputs\paper_results_wagner_to_schoenberg
+5. Wagner-only orchestral run: outputs\paper_results_wagner_only
+
+FAMILY CATEGORIES
+- The temporal graph and family-share outputs use these macro-families:
+  Brass, Woodwinds, Percussion, Strings, and Other.
+- For orchestral works, the first four families are the main focus.
+- Other remains in the tables for instruments that do not fit those four families.
+
+WHAT EACH RUN IS FOR
+- Brahms main run: trains on Brahms orchestral works and evaluates transfer on Schoenberg orchestral works.
+- Brahms-only run: checks whether the phrasing and motif pipeline works inside Brahms alone.
+- Schoenberg-only run: checks the same pipeline inside Schoenberg alone.
+- Wagner main run: trains on Wagner orchestral works and evaluates transfer on Schoenberg orchestral works.
+- Wagner-only run: checks whether the phrasing and motif pipeline works inside Wagner alone.
+
+BRAHMS-TO-SCHOENBERG TRANSFER RUN
+- Dataset manifest: outputs\paper_results_main\data\dataset_manifest.json
+- Piece list: outputs\paper_results_main\data\selected_pieces.csv
+- Graph index: outputs\paper_results_main\graphs\graph_dataset_index.csv
+- Segmentation summary by piece: outputs\paper_results_main\segmentation_piece_summary.csv
+- Segmentation summary by composer: outputs\paper_results_main\segmentation_composer_summary.csv
+- Segmentation summary by period: outputs\paper_results_main\segmentation_period_summary.csv
+- Forecast metrics: outputs\paper_results_main\next_window_model\eval_metrics.json
+- Forecast sample rows: outputs\paper_results_main\next_window_model\predictions_sample.csv
+- Continuation examples: outputs\paper_results_main\continuation_examples
+- Motif retrieval metrics: outputs\paper_results_main\motif_model\motif_retrieval_metrics.json
+- Segment catalog: outputs\paper_results_main\motif_model\segment_catalog.csv
+- Motif clusters: outputs\paper_results_main\motif_model\motif_clusters.csv
+- Recurrence summary: outputs\paper_results_main\recurrence\motif_recurrence_summary.json
+- Cross-composer motif overlap: outputs\paper_results_main\cross_composer_pair_overlap.csv
+
+BRAHMS-ONLY RUN
+- Graph index: outputs\paper_results_brahms_only\graph_dataset_index.csv
+- Segmentation summary: outputs\paper_results_brahms_only\segmentation_piece_summary.csv
+- Forecast metrics: outputs\paper_results_brahms_only\next_window_model\eval_metrics.json
+- Motif retrieval metrics: outputs\paper_results_brahms_only\motif_model\motif_retrieval_metrics.json
+- Recurrence summary: outputs\paper_results_brahms_only\recurrence\motif_recurrence_summary.json
+- Continuation example: outputs\paper_results_brahms_only\continuation_example
+
+SCHOENBERG-ONLY RUN
+- Graph index: outputs\paper_results_schoenberg_only\graph_dataset_index.csv
+- Segmentation summary: outputs\paper_results_schoenberg_only\segmentation_piece_summary.csv
+- Forecast metrics: outputs\paper_results_schoenberg_only\next_window_model\eval_metrics.json
+- Motif retrieval metrics: outputs\paper_results_schoenberg_only\motif_model\motif_retrieval_metrics.json
+- Recurrence summary: outputs\paper_results_schoenberg_only\recurrence\motif_recurrence_summary.json
+- Continuation example: outputs\paper_results_schoenberg_only\continuation_example
+
+WAGNER-TO-SCHOENBERG TRANSFER RUN
+- Dataset manifest: outputs\paper_results_wagner_to_schoenberg\data\dataset_manifest.json
+- Piece list: outputs\paper_results_wagner_to_schoenberg\data\selected_pieces.csv
+- Graph index: outputs\paper_results_wagner_to_schoenberg\graphs\graph_dataset_index.csv
+- Segmentation summary by piece: outputs\paper_results_wagner_to_schoenberg\segmentation_piece_summary.csv
+- Segmentation summary by composer: outputs\paper_results_wagner_to_schoenberg\segmentation_composer_summary.csv
+- Segmentation summary by period: outputs\paper_results_wagner_to_schoenberg\segmentation_period_summary.csv
+- Forecast metrics: outputs\paper_results_wagner_to_schoenberg\next_window_model\eval_metrics.json
+- Forecast sample rows: outputs\paper_results_wagner_to_schoenberg\next_window_model\predictions_sample.csv
+- Continuation examples: outputs\paper_results_wagner_to_schoenberg\continuation_examples
+- Motif retrieval metrics: outputs\paper_results_wagner_to_schoenberg\motif_model\motif_retrieval_metrics.json
+- Segment catalog: outputs\paper_results_wagner_to_schoenberg\motif_model\segment_catalog.csv
+- Motif clusters: outputs\paper_results_wagner_to_schoenberg\motif_model\motif_clusters.csv
+- Recurrence summary: outputs\paper_results_wagner_to_schoenberg\recurrence\motif_recurrence_summary.json
+- Cross-composer motif overlap: outputs\paper_results_wagner_to_schoenberg\cross_composer_pair_overlap.csv
+
+WAGNER-ONLY RUN
+- Graph index: outputs\paper_results_wagner_only\graph_dataset_index.csv
+- Segmentation summary: outputs\paper_results_wagner_only\segmentation_piece_summary.csv
+- Forecast metrics: outputs\paper_results_wagner_only\next_window_model\eval_metrics.json
+- Motif retrieval metrics: outputs\paper_results_wagner_only\motif_model\motif_retrieval_metrics.json
+- Recurrence summary: outputs\paper_results_wagner_only\recurrence\motif_recurrence_summary.json
+- Continuation example: outputs\paper_results_wagner_only\continuation_example
+
+METRICS TESTED
+- Next-window model:
+  MSE = mean squared error between predicted and actual future graph windows.
+  MAE = mean absolute error.
+  Cosine = directional similarity between predicted and actual feature vectors.
+  Baseline = persistence baseline that repeats the previous window.
+- Motif model:
+  Top-1 retrieval accuracy = whether an augmented version of a segment retrieves its matching segment embedding.
+- Segmentation:
+  pelt_boundary_count = number of structural boundaries found by graph-based changepoint detection.
+  novelty_peak_count = number of local novelty peaks.
+  mean_novelty and max_novelty = strength of within-piece structural change signals.
+- Recurrence:
+  recurrent_segment_fraction = fraction of segments whose motif cluster returns later in the piece.
+  recurrence_density = proportion of segment pairs that share a motif cluster.
+  return_lag_seconds = average time until a motif cluster comes back.
+  cluster entropy = diversity of motif clusters used in a piece or composer bank.
+  overlap tables = cosine, Jensen-Shannon divergence, and Jaccard overlap for motif-cluster distributions.
+
+MAIN FINDINGS FROM THE BRAHMS RESULTS
+- Brahms-trained forecast train MSE: 0.1511
+- Brahms-trained forecast val MSE: 0.1735
+- Brahms-trained forecast on Schoenberg MSE: 3.5974
+- Brahms-trained motif retrieval on Schoenberg: 0.8158
+- Brahms-only forecast val MSE: 0.1735
+- Brahms-only motif val top-1: 0.8333
+- Schoenberg-only forecast val MSE: 0.6609
+- Schoenberg-only motif val top-1: 0.8929
+- Brahms recurrent-segment fraction: 0.9911
+- Schoenberg recurrent-segment fraction: 0.9315
+- Brahms versus Schoenberg motif-distribution cosine: 0.7991
+- Brahms versus Schoenberg motif-distribution JS divergence: 0.0902
+- Brahms versus Schoenberg motif-cluster Jaccard overlap: 1.0000
+
+MAIN FINDINGS FROM THE WAGNER ADD-ON
+- Wagner-trained forecast train MSE: 0.0806
+- Wagner-trained forecast val MSE: 0.2800
+- Wagner-trained forecast on Schoenberg MSE: 0.2345
+- Wagner-trained motif retrieval on Schoenberg: 0.8026
+- Wagner-only forecast val MSE: 0.2800
+- Wagner-only motif val top-1: 0.7692
+- Wagner recurrent-segment fraction: 0.9765
+- Wagner versus Schoenberg motif-distribution cosine: 0.9527
+- Wagner versus Schoenberg motif-distribution JS divergence: 0.0480
+- Wagner versus Schoenberg motif-cluster Jaccard overlap: 0.8750
+
+HOW TO READ THE OUTPUTS
+- In each piece graph folder, note_nodes.csv and note_edges.csv show the temporal note graph itself.
+- window_features.csv tracks phrase-scale graph behavior over time.
+- family_window_features.csv breaks those changes into Brass, Woodwinds, Percussion, Strings, and Other.
+- segmentation.json shows the full-ensemble boundaries and novelty curve.
+- boundaries_by_family.json shows which families shift structurally at which windows.
+- segment_catalog.csv is the list of phrase-like candidate motif segments created from the graph boundaries.
+- motif_clusters.csv shows which segments the embedding model considers related.
+- recurrence tables quantify how often motif material returns and how far apart those returns are.
+
+COMMANDS TO OBTAIN MORE RESULTS
+- Re-run the main Brahms-to-Schoenberg transfer pipeline:
+  python scripts\run_full_methodology_pipeline.py --train-composer brahms --transfer-composer schoenberg --brahms-dir Brahms_MIDI --schoenberg-dir Schoenberg_MIDI --run-root outputs\paper_results_main
+- Re-run the Brahms-only orchestral pipeline:
+  python scripts\run_composer_only_pipeline.py --main-graph-index-csv outputs\paper_results_main\graphs\graph_dataset_index.csv --composer "Johannes Brahms" --period Romantic --run-root outputs\paper_results_brahms_only
+- Re-run the Schoenberg-only orchestral pipeline:
+  python scripts\run_composer_only_pipeline.py --main-graph-index-csv outputs\paper_results_main\graphs\graph_dataset_index.csv --composer "Arnold Schoenberg" --period TwentiethCentury --run-root outputs\paper_results_schoenberg_only
+- Re-run the Wagner-to-Schoenberg transfer pipeline:
+  python scripts\run_full_methodology_pipeline.py --train-composer wagner --transfer-composer schoenberg --wagner-dir Wagner_MIDI --schoenberg-dir Schoenberg_MIDI --run-root outputs\paper_results_wagner_to_schoenberg
+- Re-run the Wagner-only orchestral pipeline:
+  python scripts\run_composer_only_pipeline.py --main-graph-index-csv outputs\paper_results_wagner_to_schoenberg\graphs\graph_dataset_index.csv --composer "Richard Wagner" --period Romantic --run-root outputs\paper_results_wagner_only
+- Regenerate this guide:
+  python scripts\generate_project_documentation.py --main-run-root outputs\paper_results_main --brahms-run-root outputs\paper_results_brahms_only --schoenberg-run-root outputs\paper_results_schoenberg_only --wagner-main-run-root outputs\paper_results_wagner_to_schoenberg --wagner-run-root outputs\paper_results_wagner_only --output-txt outputs\RESULTS_GUIDE.txt
+
+DESIGN REFERENCES
+- Killick, Fearnhead, Eckley (2012) for PELT changepoint detection.
+- Hernandez-Olivan et al. for graph-based symbolic structure analysis.
+- Recent contrastive symbolic-music representation papers for the motif embedding stage.
+- The methodology PDF you provided for the multilevel graph-to-motif workflow.
+
+IMPORTANT LIMITATIONS
+- The Brahms, Wagner, and Schoenberg orchestral subsets are still small compared with modern machine-learning datasets.
+- Transfer and motif results should be interpreted as focused case-study evidence, not broad population claims.
+- Some orchestral MIDI files still contain non-core tracks, which is why Other can appear even in orchestral runs.

@@ -1,0 +1,20 @@
+{
+  "piece_count": 9,
+  "composer_count": 1,
+  "period_count": 1,
+  "total_recurrence_pairs": 663,
+  "global_mean_recurrent_segment_fraction": 0.991111111111111,
+  "global_mean_return_lag_seconds": 129.50969369741748,
+  "periods": {
+    "Romantic": {
+      "mean_recurrent_segment_fraction": 0.991111111111111,
+      "mean_return_lag_seconds": 129.50969369741748
+    }
+  },
+  "composers": {
+    "Johannes Brahms": {
+      "mean_recurrent_segment_fraction": 0.991111111111111,
+      "mean_return_lag_seconds": 129.50969369741748
+    }
+  }
+}

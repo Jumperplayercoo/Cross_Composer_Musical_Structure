@@ -1,5 +1,0 @@
-canonical_composer,piece_count,segment_count,mean_recurrent_segment_fraction,mean_recurrence_density,mean_dominant_cluster_share,mean_cluster_entropy,mean_adjacent_same_cluster_rate,mean_return_lag_seconds,median_return_lag_seconds
-Anton Webern,1,2,1.0,1.0,1.0,0.0,1.0,22.0,22.0
-Arnold Schoenberg,2,4,1.0,1.0,1.0,0.0,1.0,15.0,15.0
-Claudio Monteverdi,4,25,0.8809523809523809,0.45476190476190476,0.6071428571428572,1.0917778674449186,0.39166666666666666,71.625,69.25
-Johann Sebastian Bach,4,9,0.75,0.75,0.875,0.25,0.75,17.5,20.0

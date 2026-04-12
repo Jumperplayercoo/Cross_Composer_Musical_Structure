@@ -1,0 +1,3 @@
+canonical_composer,piece_count,segment_count,mean_recurrent_segment_fraction,mean_recurrence_density,mean_dominant_cluster_share,mean_cluster_entropy,mean_adjacent_same_cluster_rate,mean_return_lag_seconds,median_return_lag_seconds
+Arnold Schoenberg,5,152,0.9173400673400673,0.17719356073014608,0.32005772005772004,2.565459509233121,0.238374802704071,27.065845609498858,28.352941176470587
+Johannes Brahms,9,295,0.9712962962962963,0.143346235637761,0.24372353850848474,2.70299404258573,0.1050726126893074,122.65247362939961,121.72727272727273

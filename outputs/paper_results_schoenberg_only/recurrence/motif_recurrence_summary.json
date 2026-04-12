@@ -1,0 +1,20 @@
+{
+  "piece_count": 5,
+  "composer_count": 1,
+  "period_count": 1,
+  "total_recurrence_pairs": 385,
+  "global_mean_recurrent_segment_fraction": 0.9315055315055314,
+  "global_mean_return_lag_seconds": 29.39018487394958,
+  "periods": {
+    "TwentiethCentury": {
+      "mean_recurrent_segment_fraction": 0.9315055315055314,
+      "mean_return_lag_seconds": 29.39018487394958
+    }
+  },
+  "composers": {
+    "Arnold Schoenberg": {
+      "mean_recurrent_segment_fraction": 0.9315055315055314,
+      "mean_return_lag_seconds": 29.39018487394958
+    }
+  }
+}

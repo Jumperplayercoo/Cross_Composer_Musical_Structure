@@ -1,2 +1,0 @@
-piece_id,midi_path,error
-corpus__beethoven__opus133_mxl,data\corpus_period_dataset\midis\corpus__beethoven__opus133_mxl.mid,"MIDI file has a largest tick of 22503601, it is likely corrupt"

@@ -38,24 +38,32 @@ GM_FAMILIES = {
 }
 
 ORCHESTRATION_FAMILIES = {
-    "Piano": "Keyboard",
+    "Piano": "Other",
     "Chromatic Percussion": "Percussion",
-    "Organ": "Keyboard",
-    "Guitar": "Plucked",
-    "Bass": "Bass",
+    "Organ": "Other",
+    "Guitar": "Other",
+    "Bass": "Strings",
     "Strings": "Strings",
-    "Ensemble": "Voices/Ensemble",
+    "Ensemble": "Strings",
     "Brass": "Brass",
     "Reed": "Woodwinds",
     "Pipe": "Woodwinds",
-    "Synth Lead": "Synth",
-    "Synth Pad": "Synth",
-    "Synth Effects": "Synth",
+    "Synth Lead": "Other",
+    "Synth Pad": "Other",
+    "Synth Effects": "Other",
     "Ethnic": "Other",
     "Percussive": "Percussion",
     "Sound Effects": "Other",
     "Drums": "Percussion",
 }
+
+CANONICAL_FAMILY_ORDER = [
+    "Brass",
+    "Woodwinds",
+    "Percussion",
+    "Strings",
+    "Other",
+]
 
 
 @dataclass
@@ -199,14 +207,14 @@ def _active_events(events: Iterable[NoteEvent], start: float, end: float) -> lis
 
 
 def _window_family_columns(active_events: list[NoteEvent]) -> dict[str, float]:
-    counts: dict[str, float] = {}
+    counts: dict[str, float] = {family: 0.0 for family in CANONICAL_FAMILY_ORDER}
     total = max(len(active_events), 1)
     for event in active_events:
         family = event.orchestration_family
         counts[family] = counts.get(family, 0.0) + 1.0
     return {
         f"family_share::{family}": value / total
-        for family, value in sorted(counts.items())
+        for family, value in counts.items()
     }
 
 
@@ -389,8 +397,12 @@ def _plot_trends(
     axes[0].set_title("Temporal Graph Activity")
     axes[0].legend()
 
-    family_columns = [column for column in window_features.columns if column.startswith("family_share::")]
-    for column in family_columns[:6]:
+    family_columns = [
+        f"family_share::{family}"
+        for family in CANONICAL_FAMILY_ORDER
+        if f"family_share::{family}" in window_features.columns
+    ]
+    for column in family_columns:
         axes[1].plot(times, window_features[column], label=column.split("::", 1)[1])
     axes[1].set_title("Orchestration Family Share")
     if family_columns:

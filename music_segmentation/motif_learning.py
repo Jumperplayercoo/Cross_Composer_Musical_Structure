@@ -229,6 +229,7 @@ def _align_segment(segment: RawSegment, feature_columns: list[str]) -> np.ndarra
 
 def fit_sequence_standardizer(segments: Iterable[RawSegment], feature_columns: list[str]) -> SequenceStandardizer:
     stacked = np.vstack([_align_segment(segment, feature_columns) for segment in segments])
+    stacked = np.nan_to_num(stacked, nan=0.0, posinf=0.0, neginf=0.0)
     mean = stacked.mean(axis=0)
     std = stacked.std(axis=0)
     std[std == 0] = 1.0
@@ -450,13 +451,18 @@ def _retrieval_accuracy(
 
 
 def _pca_projection(embeddings: np.ndarray, n_components: int = 2) -> np.ndarray:
-    centered = embeddings - embeddings.mean(axis=0, keepdims=True)
-    _, _, vt = np.linalg.svd(centered, full_matrices=False)
-    components = vt[:n_components].T
-    return centered @ components
+    safe_embeddings = np.nan_to_num(embeddings, nan=0.0, posinf=0.0, neginf=0.0)
+    centered = safe_embeddings - safe_embeddings.mean(axis=0, keepdims=True)
+    try:
+        _, _, vt = np.linalg.svd(centered, full_matrices=False)
+        components = vt[:n_components].T
+        return centered @ components
+    except np.linalg.LinAlgError:
+        return np.zeros((len(safe_embeddings), n_components), dtype=float)
 
 
 def _kmeans(embeddings: np.ndarray, n_clusters: int, seed: int = 42, iterations: int = 50) -> tuple[np.ndarray, np.ndarray]:
+    embeddings = np.nan_to_num(embeddings, nan=0.0, posinf=0.0, neginf=0.0)
     rng = np.random.default_rng(seed)
     n_samples = len(embeddings)
     if n_samples == 0:
@@ -549,7 +555,12 @@ def train_segment_embedding_model(
     metadata: list[dict[str, str | int | float]] = []
     for segment in raw_segments:
         aligned = _align_segment(segment, feature_columns)
-        standardized = standardizer.transform(aligned).astype(np.float32)
+        standardized = np.nan_to_num(
+            standardizer.transform(aligned),
+            nan=0.0,
+            posinf=0.0,
+            neginf=0.0,
+        ).astype(np.float32)
         sequences.append(standardized)
         metadata.append(
             {
@@ -658,6 +669,7 @@ def train_segment_embedding_model(
         metadata=metadata,
         device=device,
     )
+    embeddings = np.nan_to_num(embeddings, nan=0.0, posinf=0.0, neginf=0.0)
     projection = _pca_projection(embeddings, n_components=2)
     projection_frame = pd.DataFrame(metadata_out)
     projection_frame["pca_x"] = projection[:, 0]

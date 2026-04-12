@@ -1,3 +1,0 @@
-period,piece_count,segment_count,mean_recurrent_segment_fraction,mean_recurrence_density,mean_dominant_cluster_share,mean_cluster_entropy,mean_adjacent_same_cluster_rate,mean_return_lag_seconds,median_return_lag_seconds
-Baroque,8,34,0.6904761904761905,0.4440476190476191,0.6577380952380951,0.9735832048262263,0.5291666666666667,35.375,36.0
-Classical,4,16,0.7708333333333334,0.48333333333333334,0.6875,0.9426065103715945,0.5166666666666666,90.08333333333333,83.66666666666666

@@ -1,0 +1,28 @@
+{
+  "input_midi": "outputs\\paper_results_main\\data\\midis\\brahms__1670brahms42.mid",
+  "n_notes": 6732,
+  "n_nodes": 6732,
+  "n_edges": 44558,
+  "window_count": 307,
+  "overlap_threshold": 0.2,
+  "near_onset_seconds": 0.03,
+  "window_seconds": 4.0,
+  "hop_seconds": 2.0,
+  "segmentation_method": "pelt",
+  "top_orchestration_families": {
+    "Strings": 4074,
+    "Woodwinds": 2075,
+    "Brass": 583
+  },
+  "artifacts": {
+    "nodes_csv": "outputs\\paper_results_main\\graphs\\brahms__1670brahms42\\note_nodes.csv",
+    "edges_csv": "outputs\\paper_results_main\\graphs\\brahms__1670brahms42\\note_edges.csv",
+    "graphml": "outputs\\paper_results_main\\graphs\\brahms__1670brahms42\\temporal_graph.graphml",
+    "window_features_csv": "outputs\\paper_results_main\\graphs\\brahms__1670brahms42\\window_features.csv",
+    "family_window_features_csv": "outputs\\paper_results_main\\graphs\\brahms__1670brahms42\\family_window_features.csv",
+    "segmentation_json": "outputs\\paper_results_main\\graphs\\brahms__1670brahms42\\segmentation.json",
+    "boundaries_by_family_json": "outputs\\paper_results_main\\graphs\\brahms__1670brahms42\\boundaries_by_family.json",
+    "trend_plot": "outputs\\paper_results_main\\graphs\\brahms__1670brahms42\\temporal_graph_trends.png",
+    "family_plot": "outputs\\paper_results_main\\graphs\\brahms__1670brahms42\\family_boundaries.png"
+  }
+}

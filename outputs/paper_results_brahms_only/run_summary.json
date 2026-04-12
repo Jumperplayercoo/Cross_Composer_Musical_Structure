@@ -1,0 +1,40 @@
+{
+  "run_root": "outputs\\paper_results_brahms_only",
+  "composer": "Johannes Brahms",
+  "period": "Romantic",
+  "piece_count": 9,
+  "next_window": {
+    "graph_index_csv": "outputs\\paper_results_brahms_only\\graph_dataset_index.csv",
+    "output_dir": "outputs\\paper_results_brahms_only\\next_window_model",
+    "device": "cpu",
+    "feature_count": 18,
+    "train_samples": 2294,
+    "val_samples": 588,
+    "epochs": 18,
+    "best_val_loss": 0.16271919012069702
+  },
+  "motif": {
+    "graph_index_csv": "outputs\\paper_results_brahms_only\\graph_dataset_index.csv",
+    "output_dir": "outputs\\paper_results_brahms_only\\motif_model",
+    "feature_count": 18,
+    "segment_count": 295,
+    "train_segments": 229,
+    "val_segments": 66,
+    "transfer_segments": 0,
+    "n_clusters": 8,
+    "best_val_top1": 0.8333333333333334
+  },
+  "recurrence": {
+    "output_dir": "outputs\\paper_results_brahms_only\\recurrence",
+    "piece_count": 9,
+    "recurrence_pairs": 663,
+    "composer_count": 1,
+    "period_count": 1
+  },
+  "continuation": {
+    "output_dir": "outputs\\paper_results_brahms_only\\continuation_example",
+    "forecast_horizon": 6,
+    "context_length": 4,
+    "window_features_csv": "outputs\\paper_results_main\\graphs\\brahms__440symph2_3\\window_features.csv"
+  }
+}

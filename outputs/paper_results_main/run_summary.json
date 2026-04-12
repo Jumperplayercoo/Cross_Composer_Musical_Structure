@@ -1,0 +1,81 @@
+{
+  "run_root": "outputs\\paper_results_main",
+  "dataset": {
+    "output_csv": "outputs\\paper_results_main\\data\\selected_pieces.csv",
+    "midi_dir": "outputs\\paper_results_main\\data\\midis",
+    "piece_count": 14,
+    "romantic_piece_count": 9,
+    "twentieth_piece_count": 5,
+    "brahms_piece_count": 9,
+    "schoenberg_piece_count": 5,
+    "brahms_failure_count": 0,
+    "schoenberg_failure_count": 0,
+    "copy_failure_count": 0,
+    "brahms_selected_files": [
+      "1670brahms42.mid",
+      "438SYM~1.MID",
+      "439symph2-2.mid",
+      "440symph2-3.mid",
+      "441SYM~1.MID",
+      "4631brmsreq6.mid",
+      "4632brmsreq2.mid",
+      "4633Brahsy43.mid",
+      "4634Brahsy41.mid"
+    ],
+    "schoenberg_selected_files": [
+      "fop1.mid",
+      "fop2.mid",
+      "fop3.mid",
+      "fop4.mid",
+      "fop5.mid"
+    ]
+  },
+  "graph_piece_count": 14,
+  "next_window": {
+    "graph_index_csv": "outputs\\paper_results_main\\graphs\\graph_dataset_index.csv",
+    "output_dir": "outputs\\paper_results_main\\next_window_model",
+    "device": "cpu",
+    "feature_count": 18,
+    "train_samples": 2294,
+    "val_samples": 588,
+    "epochs": 18,
+    "best_val_loss": 0.16271919012069702
+  },
+  "motif": {
+    "graph_index_csv": "outputs\\paper_results_main\\graphs\\graph_dataset_index.csv",
+    "output_dir": "outputs\\paper_results_main\\motif_model",
+    "feature_count": 18,
+    "segment_count": 447,
+    "train_segments": 229,
+    "val_segments": 66,
+    "transfer_segments": 152,
+    "n_clusters": 8,
+    "best_val_top1": 0.9090909090909091
+  },
+  "recurrence": {
+    "output_dir": "outputs\\paper_results_main\\recurrence",
+    "piece_count": 14,
+    "recurrence_pairs": 1132,
+    "composer_count": 2,
+    "period_count": 2
+  },
+  "source_catalog": {
+    "output_dir": "outputs\\paper_results_main\\source_catalog",
+    "source_count": 12
+  },
+  "continuations": {
+    "brahms": {
+      "output_dir": "outputs\\paper_results_main\\continuation_examples\\brahms_example",
+      "forecast_horizon": 6,
+      "context_length": 4,
+      "window_features_csv": "outputs\\paper_results_main\\graphs\\brahms__1670brahms42\\window_features.csv"
+    },
+    "schoenberg": {
+      "output_dir": "outputs\\paper_results_main\\continuation_examples\\schoenberg_example",
+      "forecast_horizon": 4,
+      "context_length": 4,
+      "window_features_csv": "outputs\\paper_results_main\\graphs\\schoenberg__fop1\\window_features.csv"
+    }
+  },
+  "output_manifest": "outputs\\paper_results_main\\output_manifest.json"
+}

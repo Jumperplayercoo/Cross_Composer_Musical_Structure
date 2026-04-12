@@ -1,5 +1,0 @@
-period_left,period_right,distribution_cosine,distribution_js_divergence,cluster_set_jaccard
-Baroque,Baroque,0.9999999999999999,0.0,1.0
-Baroque,Classical,0.8566942566106442,0.1154157191048246,0.8
-Classical,Baroque,0.8566942566106442,0.1154157191048246,0.8
-Classical,Classical,0.9999999999999998,0.0,1.0

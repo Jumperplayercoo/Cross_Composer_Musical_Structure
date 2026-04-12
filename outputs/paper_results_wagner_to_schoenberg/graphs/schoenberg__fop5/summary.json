@@ -1,0 +1,29 @@
+{
+  "input_midi": "outputs\\paper_results_wagner_to_schoenberg\\data\\midis\\schoenberg__fop5.mid",
+  "n_notes": 3469,
+  "n_nodes": 3469,
+  "n_edges": 31966,
+  "window_count": 93,
+  "overlap_threshold": 0.2,
+  "near_onset_seconds": 0.03,
+  "window_seconds": 4.0,
+  "hop_seconds": 2.0,
+  "segmentation_method": "pelt",
+  "top_orchestration_families": {
+    "Strings": 1382,
+    "Woodwinds": 1299,
+    "Brass": 733,
+    "Percussion": 55
+  },
+  "artifacts": {
+    "nodes_csv": "outputs\\paper_results_wagner_to_schoenberg\\graphs\\schoenberg__fop5\\note_nodes.csv",
+    "edges_csv": "outputs\\paper_results_wagner_to_schoenberg\\graphs\\schoenberg__fop5\\note_edges.csv",
+    "graphml": "outputs\\paper_results_wagner_to_schoenberg\\graphs\\schoenberg__fop5\\temporal_graph.graphml",
+    "window_features_csv": "outputs\\paper_results_wagner_to_schoenberg\\graphs\\schoenberg__fop5\\window_features.csv",
+    "family_window_features_csv": "outputs\\paper_results_wagner_to_schoenberg\\graphs\\schoenberg__fop5\\family_window_features.csv",
+    "segmentation_json": "outputs\\paper_results_wagner_to_schoenberg\\graphs\\schoenberg__fop5\\segmentation.json",
+    "boundaries_by_family_json": "outputs\\paper_results_wagner_to_schoenberg\\graphs\\schoenberg__fop5\\boundaries_by_family.json",
+    "trend_plot": "outputs\\paper_results_wagner_to_schoenberg\\graphs\\schoenberg__fop5\\temporal_graph_trends.png",
+    "family_plot": "outputs\\paper_results_wagner_to_schoenberg\\graphs\\schoenberg__fop5\\family_boundaries.png"
+  }
+}
